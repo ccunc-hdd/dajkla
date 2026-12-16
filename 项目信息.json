@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.1",
+  "systemName": "高校教务管理系统",
+  "systemKey": "dajkla",
+  "appId": "373142832254423040",
+  "projectName": "高校教务管理系统",
+  "projectUrl": "https://gitee.com/ccunc-hdd/dajkla",
+  "repoUrl": "https://gitee.com/ccunc-hdd/dajkla.git",
+  "sourceProject": "https://gitee.com/ccunc-hdd/AIcode",
+  "sourceProjectUrl": "https://gitee.com/ccunc-hdd/AIcode",
+  "sourceBranch": "dev",
+  "defaultBranch": "master",
+  "branch": "master",
+  "projectFolder": "dajkla",
+  "version": "V1.0.0",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "releaseTime": "2026-12-16 11:34:16",
+  "provider": "慧点点产品中心",
+  "industry": "高等教育",
+  "summary": "AI + 高校教务管理系统：六个子系统三十五模块覆盖学籍、排课、选课、成绩、考务、毕业与质量评价；智能体先出草稿、人确认后回写。",
+  "description": "高校教务管理系统面向教务处、教师与学生，覆盖学籍、排课、选课、成绩、考务、毕业、质量评价与教务门户六个子系统三十五模块；主数据一份、流程一条链，工作台与看板同口径，四类智能体先出草稿、人确认后回写，具备查询比对与 MCP/Skill/连接器写库办理能力。基于慧点点低代码底座 + AI工作台 + AI中台，电脑端与手机版同源，零代码可配置、套件可复用；双交付两份源码。本仓库只含应用包，需与开源平台 ccunc-hdd/AIcode 的 dev 分支合并后运行。",
+  "credentials": {
+    "sanitized": true,
+    "report": "凭证清理报告.json",
+    "placeholders": {
+      "apiKey": "MOCK_API_KEY_PLACEHOLDER",
+      "dbPassword": "MOCK_DB_PASSWORD_PLACEHOLDER",
+      "shareToken": "MOCK_SHARE_TOKEN_PLACEHOLDER",
+      "userPassword": "MOCK_USER_PASSWORD_PLACEHOLDER",
+      "initPassword": "MOCK_INIT_PASSWORD_PLACEHOLDER",
+      "mcpSecret": "MOCK_MCP_SECRET_PLACEHOLDER",
+      "smsAccount": "MOCK_SMS_ACCOUNT",
+      "smsPassword": "MOCK_SMS_PASSWORD",
+      "credential": "MOCK_CREDENTIAL_PLACEHOLDER"
+    },
+    "note": "MOCK_*（含短信平台账号/密码）均为模拟占位符，不是真实可用凭证；SQL 中占位符附近已加注释，部署时必须替换为真实配置。"
+  },
+  "database": {
+    "file": "database/dajkla.sql",
+    "databaseName": "db_dajkla",
+    "charset": "utf8mb4"
+  },
+  "frontend": {
+    "modules": "frontend/modules/dajkla",
+    "landing": "frontend/landing/dajkla"
+  },
+  "urls": {
+    "company": "http://www.ccunc.com/",
+    "project": "https://gitee.com/ccunc-hdd/dajkla",
+    "landingPc": "http://sopia.cc/libs/dajkla/index.html",
+    "landingMobile": "http://sopia.cc/libs/dajkla/index_m.html",
+    "appMarket": "http://sopia.cc/app/kxltki/portal/dynamic/lc_yysc/visitor-yysc",
+    "suiteMarket": "http://sopia.cc/app/kxltki/portal/dynamic/lc_tjsc/visitor-tjsc",
+    "sourceProject": "https://gitee.com/ccunc-hdd/AIcode",
+    "repo": "https://gitee.com/ccunc-hdd/dajkla.git"
+  },
+  "deployment": {
+    "requires": [
+      "AIcode 开源平台 dev 分支源码",
+      "本应用项目 dajkla"
+    ],
+    "mergeCommand": "git checkout dev && git remote add app https://gitee.com/ccunc-hdd/dajkla.git && git fetch app && git read-tree --prefix=dajkla/ -u app/master",
+    "importCommand": "mysql -u root -p db_dajkla < dajkla/database/dajkla.sql",
+    "frontendCopy": "cp -r dajkla/frontend/modules/dajkla huidiandian-ui/public/modules/"
+  }
+}

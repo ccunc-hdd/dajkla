@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "appKey": "dajkla",
+  "sanitizedAt": "2026-12-16 11:27:47",
+  "sql": "database/dajkla.sql",
+  "before": {
+    "api_key": 1,
+    "db_password": 3,
+    "share_token": 5,
+    "share_url": 4,
+    "config_password": 1,
+    "config_remark": 1,
+    "sms_account": 1,
+    "sms_password": 1,
+    "admin_password": 1,
+    "pwd_update_date": 2,
+    "user_password": 1
+  },
+  "after": [],
+  "filesChanged": [
+    "database/dajkla.sql"
+  ],
+  "placeholders": {
+    "apiKey": "MOCK_API_KEY_PLACEHOLDER",
+    "dbPassword": "MOCK_DB_PASSWORD_PLACEHOLDER",
+    "shareToken": "MOCK_SHARE_TOKEN_PLACEHOLDER",
+    "userPassword": "MOCK_USER_PASSWORD_PLACEHOLDER",
+    "initPassword": "MOCK_INIT_PASSWORD_PLACEHOLDER",
+    "mcpSecret": "MOCK_MCP_SECRET_PLACEHOLDER",
+    "smsAccount": "MOCK_SMS_ACCOUNT",
+    "smsPassword": "MOCK_SMS_PASSWORD",
+    "credential": "MOCK_CREDENTIAL_PLACEHOLDER",
+    "adminPassword": "内置 admin 初始口令 admin123 的 BCrypt 哈希（$2a$10$，首次登录后立即修改；唯一非 MOCK_* 口令）"
+  },
+  "note": "MOCK_*（含短信平台账号/密码）均为模拟占位符，不是真实可用凭证；唯一例外是内置 admin 的口令为 admin123 的 BCrypt 哈希（初始口令，首次登录后立即修改）。SQL 中占位符附近已加注释，部署时必须替换真实配置。"
+}

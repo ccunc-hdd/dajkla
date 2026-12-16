@@ -1,0 +1,242 @@
+
+.mobile-list-container[data-v-7c0e3508] {
+  min-height: 100vh;
+  background: #f7f8fa;
+  padding-bottom: 80px;
+}
+.list-item[data-v-7c0e3508] {
+  position: relative;
+  margin-bottom: 8px;
+  /* 底部预留悬浮操作行，按钮浮于卡片右下角、不占内容横向空间 */
+  padding-bottom: 44px;
+  min-height: 92px;
+}
+.custom-title[data-v-7c0e3508] {
+  display: block;
+  font-weight: 500;
+  font-size: 16px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* flex 子项默认 min-width:auto 会被 nowrap 标题撑破容器，置 0 使省略号生效 */
+.list-item[data-v-7c0e3508] .van-cell__title {
+  min-width: 0;
+}
+.custom-label[data-v-7c0e3508] {
+  color: #969799;
+  font-size: 13px;
+  margin-top: 4px;
+}
+/* 操作按钮悬浮于卡片右下角：脱离文档流、不占内容横向空间（原左右两栏布局标题仅剩半屏） */
+.list-item[data-v-7c0e3508] .van-cell__value {
+  position: absolute;
+  right: 12px;
+  bottom: 6px;
+  top: auto;
+  min-width: 0;
+}
+.item-ops[data-v-7c0e3508] {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+.add-btn[data-v-7c0e3508] {
+  position: fixed !important;
+  right: 20px !important;
+  left: auto !important;
+  bottom: 100px !important;
+  width: 56px !important;
+  height: 56px !important;
+  border-radius: 50% !important;
+  padding: 0 !important;
+  background: linear-gradient(135deg, #1989fa, #0570e1) !important;
+  box-shadow: 0 4px 12px rgba(25, 137, 250, 0.4) !important;
+  border: none !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 2000 !important;
+  cursor: pointer;
+  transition: transform 0.2s cubic-bezier(0.18, 0.89, 0.32, 1.28);
+}
+.add-btn[data-v-7c0e3508]:active {
+  transform: scale(0.9);
+  opacity: 0.9;
+}
+.add-btn[data-v-7c0e3508] .van-icon,
+.add-btn[data-v-7c0e3508] .van-button__icon {
+  font-size: 28px !important;
+  color: #ffffff !important;
+  font-weight: bold !important;
+}
+/* 顶部工具条（搜索框 + 分类/筛选按钮） */
+.ml-topbar[data-v-7c0e3508] {
+  display: flex;
+  align-items: center;
+  background: #fff;
+}
+.ml-topbar[data-v-7c0e3508] .van-search {
+  flex: 1;
+  min-width: 0;
+}
+.ml-topbar-btn[data-v-7c0e3508] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 4px 12px 4px 0;
+  color: #646566;
+  font-size: 11px;
+  flex-shrink: 0;
+}
+.ml-topbar-btn .van-icon[data-v-7c0e3508] {
+  font-size: 20px;
+}
+/* 抽屉头部 */
+.ml-drawer-head[data-v-7c0e3508] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #323233;
+  border-bottom: 1px solid #f2f3f5;
+}
+/* 左侧分类抽屉 */
+.ml-cat-list[data-v-7c0e3508] {
+  padding: 8px 0;
+  overflow-y: auto;
+  height: calc(100% - 57px);
+  box-sizing: border-box;
+}
+.ml-cat-item[data-v-7c0e3508] {
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #323233;
+}
+.ml-cat-item.active[data-v-7c0e3508] {
+  color: #1989fa;
+  font-weight: 600;
+  background: #f0f7ff;
+}
+.ml-cat-empty[data-v-7c0e3508] {
+  padding: 40px 0;
+  text-align: center;
+  color: #969799;
+  font-size: 13px;
+}
+/* 右侧高级查询抽屉 */
+.ml-adv-body[data-v-7c0e3508] {
+  padding: 12px;
+  overflow-y: auto;
+  height: calc(100% - 57px);
+  box-sizing: border-box;
+}
+.ml-adv-field[data-v-7c0e3508] {
+  margin-bottom: 8px;
+}
+.ml-adv-label[data-v-7c0e3508] {
+  font-size: 13px;
+  color: #646566;
+  margin-bottom: 6px;
+}
+.ml-adv-range[data-v-7c0e3508] {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.ml-adv-range[data-v-7c0e3508] .van-field {
+  flex: 1;
+  min-width: 0;
+  border-radius: 6px;
+}
+.ml-adv-sep[data-v-7c0e3508] {
+  color: #969799;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+.ml-adv-actions[data-v-7c0e3508] {
+  display: flex;
+  gap: 10px;
+  padding: 12px 0 4px;
+}
+/* 图文模式：左图右题文 */
+.ml-card-row[data-v-7c0e3508] {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+.ml-thumb[data-v-7c0e3508] {
+  width: 100px;
+  height: 72px;
+  border-radius: 8px;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: #eef2f8;
+}
+.ml-thumb-img[data-v-7c0e3508] {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.ml-thumb-img[data-v-7c0e3508] img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ml-thumb-ph[data-v-7c0e3508] {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ml-thumb-ph-icon[data-v-7c0e3508] {
+  font-size: 26px;
+  color: rgba(255, 255, 255, 0.85);
+}
+.ml-card-main[data-v-7c0e3508] {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+/* 信息行单行展示，超长文本省略，避免撑高卡片 */
+.ml-card-main .custom-label[data-v-7c0e3508] {
+  margin-top: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* 画廊模式：全宽封面 + 下方题文（负 margin 抵消 van-cell 内边距，使封面铺满卡片宽度） */
+.ml-gallery-cover[data-v-7c0e3508] {
+  width: calc(100% + var(--van-cell-horizontal-padding, 16px) * 2);
+  height: 160px;
+  margin: calc(var(--van-cell-vertical-padding, 10px) * -1) 0 10px calc(var(--van-cell-horizontal-padding, 16px) * -1);
+  overflow: hidden;
+  background: #eef2f8;
+}
+.ml-gallery-cover-img[data-v-7c0e3508] {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.ml-gallery-cover-img[data-v-7c0e3508] img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ml-gallery-cover-ph[data-v-7c0e3508] {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ml-gallery-cover-ph-icon[data-v-7c0e3508] {
+  font-size: 40px;
+  color: rgba(255, 255, 255, 0.85);
+}

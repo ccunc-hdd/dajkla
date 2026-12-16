@@ -1,0 +1,3614 @@
+{
+  "schemaVersion": "1.1",
+  "appKey": "dajkla",
+  "appName": "高校教务管理系统",
+  "appId": "373142832254423040",
+  "platformManifest": {
+    "appId": 373142832254423040,
+    "appKey": "dajkla",
+    "appName": "高校教务管理系统",
+    "industryField": "education",
+    "exportTime": "2026-12-16 11:27:36",
+    "dbType": "mysql",
+    "schemaVersion": "v1.4"
+  },
+  "database": {
+    "file": "database/dajkla.sql",
+    "sizeBytes": 26658599,
+    "sha256": "8d7216646d26dd56eb7fc248a0cdfe84b726be7cda993b1747ef2eeb568686ae"
+  },
+  "frontend": {
+    "root": "frontend",
+    "fileCount": 692,
+    "modulesFileCount": 666,
+    "modulesTreeSha256": "4f8a73b90c0da1e2d2a230edd99773ce4750371a08166ba2737547456b2bd4c7"
+  },
+  "generatedAt": "2026-12-16T11:34:17+0800",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sizeBytes": 1090,
+      "sha256": "571725696f0247f9219dff276098d5422ab42fad8dfb282253904d96e907b8d0"
+    },
+    {
+      "path": "README.md",
+      "sizeBytes": 12803,
+      "sha256": "6238f83e0c1637f94b02c6eef09a7252b0931774a2f432560c98ae002b78f612"
+    },
+    {
+      "path": "_export/dajkla.zip",
+      "sizeBytes": 4379159,
+      "sha256": "85ff5c7d2bad4435febb381ef2a6463c58e0b1623d0d021cf8dcfd6600ebca01"
+    },
+    {
+      "path": "_export/unpacked/app_manifest.json",
+      "sizeBytes": 186,
+      "sha256": "3079d6efdaac4ccbe79ea9ebc83da2cf087fdab11a5580c4274de7c6c593f016"
+    },
+    {
+      "path": "_export/unpacked/dajkla.sql",
+      "sizeBytes": 26657246,
+      "sha256": "a20a538deb855c7eaaf6b517119097d479bca45dd6f19fe5e37f56212dae73c1"
+    },
+    {
+      "path": "app_manifest.json",
+      "sizeBytes": 186,
+      "sha256": "3079d6efdaac4ccbe79ea9ebc83da2cf087fdab11a5580c4274de7c6c593f016"
+    },
+    {
+      "path": "database/dajkla.sql",
+      "sizeBytes": 26658599,
+      "sha256": "8d7216646d26dd56eb7fc248a0cdfe84b726be7cda993b1747ef2eeb568686ae"
+    },
+    {
+      "path": "frontend/landing/dajkla/01/index.html",
+      "sizeBytes": 125790,
+      "sha256": "71b3252d4e54e446476f5f49a509c50656339a3d8f673e7d6f9d72fe1d89d31d"
+    },
+    {
+      "path": "frontend/landing/dajkla/01/index_m.html",
+      "sizeBytes": 92256,
+      "sha256": "5fbb424d5f518658b6ad94de2d38ae6c0a95ddb6c0080a8b1cd10443f3bd3645"
+    },
+    {
+      "path": "frontend/landing/dajkla/02/index.html",
+      "sizeBytes": 125707,
+      "sha256": "cd20f4234d37876011a3eb73433f46898b54bf879d1e8ad6249b16d8152255ce"
+    },
+    {
+      "path": "frontend/landing/dajkla/02/index_m.html",
+      "sizeBytes": 92287,
+      "sha256": "e571a8a97576af934b58bd3c74876cf3c75170eae2b749182ba45b90340ae614"
+    },
+    {
+      "path": "frontend/landing/dajkla/03/index.html",
+      "sizeBytes": 125387,
+      "sha256": "8dfa069a4356ccfb600da53b0c32f4f13017ecca7a6a25aecab9249779f160c6"
+    },
+    {
+      "path": "frontend/landing/dajkla/03/index_m.html",
+      "sizeBytes": 92000,
+      "sha256": "79e0375387ad39168944ba350fbf5f81f776dde1d9d5d02cd7344c9b03b05aa2"
+    },
+    {
+      "path": "frontend/landing/dajkla/04/index.html",
+      "sizeBytes": 125226,
+      "sha256": "e9caa874e7612e10c24b7a13f7fcf54fed7a1fa88bab06110d49f367499e2012"
+    },
+    {
+      "path": "frontend/landing/dajkla/04/index_m.html",
+      "sizeBytes": 91912,
+      "sha256": "2ec163b8c61455b627c72684b1959ad27670cf9044f3dd585fb586ea9c453b04"
+    },
+    {
+      "path": "frontend/landing/dajkla/05/index.html",
+      "sizeBytes": 125541,
+      "sha256": "6c263ac393a428779254a1f833271ea9673f5b0bb4e643887733c0c8a2c3d470"
+    },
+    {
+      "path": "frontend/landing/dajkla/05/index_m.html",
+      "sizeBytes": 92169,
+      "sha256": "ef4ac257217c145d8829aea9cf2b9ff29b989b7f68cf80beeb14c2820af42152"
+    },
+    {
+      "path": "frontend/landing/dajkla/06/index.html",
+      "sizeBytes": 125551,
+      "sha256": "8ea18e6fe8326dd6964a5e0f3b552ada9f645d6d2dd0ec9bcbd4e2e46b5e819b"
+    },
+    {
+      "path": "frontend/landing/dajkla/06/index_m.html",
+      "sizeBytes": 92071,
+      "sha256": "102d0767de48e3ab2dedd363ceeff32e5ec70ca0c6351d1154fdee44998d30ad"
+    },
+    {
+      "path": "frontend/landing/dajkla/index.html",
+      "sizeBytes": 132982,
+      "sha256": "e5504cf8a88b4268f7b999b2730e25d0cca9b7e3eb9447f132d62f3d4c394263"
+    },
+    {
+      "path": "frontend/landing/dajkla/index_m.html",
+      "sizeBytes": 112024,
+      "sha256": "a12ad368bb52c5b39c5557013e07999c4b0590b934084a6dfcd5620a50c9ae3b"
+    },
+    {
+      "path": "frontend/landing/dajkla/学籍与基础数据/index.html",
+      "sizeBytes": 52158,
+      "sha256": "d2c25f5e16b80044db8c056e05eb599ac2782ab7d953b1012acd81179a1280a0"
+    },
+    {
+      "path": "frontend/landing/dajkla/学籍与基础数据/index_m.html",
+      "sizeBytes": 38827,
+      "sha256": "c0e31c3d58fc605bb412ec581d633fd1d81ea3eab6ed887956ef32a76e0a769c"
+    },
+    {
+      "path": "frontend/landing/dajkla/教务服务门户/index.html",
+      "sizeBytes": 51165,
+      "sha256": "56c9eff23331516cf8dae562ce8ad938cc804e985454cd86fb7e46d8360f23f0"
+    },
+    {
+      "path": "frontend/landing/dajkla/教务服务门户/index_m.html",
+      "sizeBytes": 38006,
+      "sha256": "1dedbb712965297c4fb689a062f38b57e87f950a71f4db6fb9ccf8efbfa9fa7d"
+    },
+    {
+      "path": "frontend/landing/dajkla/教学计划与排课/index.html",
+      "sizeBytes": 51746,
+      "sha256": "eef58d4d8ea4eaf3c577423f69de0868277fbcf870f6d47a32ebe9c61c399077"
+    },
+    {
+      "path": "frontend/landing/dajkla/教学计划与排课/index_m.html",
+      "sizeBytes": 38436,
+      "sha256": "c1a7e98be5df2ec9a4d7b2ac880e7a2a4e37183cb3266c257d3360597fcc626b"
+    },
+    {
+      "path": "frontend/landing/dajkla/教学质量与评价/index.html",
+      "sizeBytes": 51443,
+      "sha256": "859510e93cf010802f471baeed7412017f3a8454c207fc2945705defcd5cd7a9"
+    },
+    {
+      "path": "frontend/landing/dajkla/教学质量与评价/index_m.html",
+      "sizeBytes": 38124,
+      "sha256": "e458a47d3dd457c91f5c9e7001ebd37c492912b53e6965a1a104c434e7da3f52"
+    },
+    {
+      "path": "frontend/landing/dajkla/考务与毕业/index.html",
+      "sizeBytes": 51396,
+      "sha256": "1db0ffc68e0d22f2a701f899853ebd69b7b2a8783bbfdb50901d8b91526cc862"
+    },
+    {
+      "path": "frontend/landing/dajkla/考务与毕业/index_m.html",
+      "sizeBytes": 38095,
+      "sha256": "34c468bf9096351b6b0d320ddea072f8e4ed23b8b7c84fb587f8e1b4546ede69"
+    },
+    {
+      "path": "frontend/landing/dajkla/选课与成绩/index.html",
+      "sizeBytes": 51463,
+      "sha256": "6d16d0b80b947162db4cccf4d1d0b10286632cbf575d27775a11069afaa29f5a"
+    },
+    {
+      "path": "frontend/landing/dajkla/选课与成绩/index_m.html",
+      "sizeBytes": 38150,
+      "sha256": "0b1c7696d74254d91f40a81922ccab8343b8208117299116d97840058814a2bd"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_adjust/form/v1.0.0/373145199918059520/page.css",
+      "sizeBytes": 16127,
+      "sha256": "cf96c374894be00c260e4abaf71153b690f19dc3f520a4ac1c54c8247b20d378"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_adjust/form/v1.0.0/373145199918059520/page.js",
+      "sizeBytes": 55890,
+      "sha256": "8dd8ac1bb317e39c6041a2b7b8f309bac0d62449d88a0729b23df357c44931f0"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_adjust/form/v1.0.0/373145199918059520/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_adjust/jw_adjust_audit/v1.0.0/373146859914530816/page.css",
+      "sizeBytes": 10421,
+      "sha256": "bcde705312bd0488222e69818b0d34b9b25e09e5144f37b26753d4f161786597"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_adjust/jw_adjust_audit/v1.0.0/373146859914530816/page.js",
+      "sizeBytes": 34226,
+      "sha256": "2a042675686d0e871c5520901d47d9aae97da564cb7c267f1c2a66fba40d18dd"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_adjust/jw_adjust_audit/v1.0.0/373146859914530816/remoteEntry.js",
+      "sizeBytes": 299,
+      "sha256": "c817cae155b9df2b86cd82c51fe2c5e4637243eed06165a65bb5c8193239d3ed"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_adjust/list/v1.0.0/373145199569932288/page.css",
+      "sizeBytes": 3559,
+      "sha256": "e62af5f8c37731fce68ddcf0c9c3ecc61e39889a334cd4f4cbcee5e90cab359e"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_adjust/list/v1.0.0/373145199569932288/page.js",
+      "sizeBytes": 57638,
+      "sha256": "128044dfefaed82b692983cf1b5ed3c81ff83e183708f623c7293185a1128b61"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_adjust/list/v1.0.0/373145199569932288/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_booking/form/v1.0.0/373145233103392768/page.css",
+      "sizeBytes": 16127,
+      "sha256": "81cd37eb63b097ba09fe7ff0f4880e91148a6340cc1be0010391fe571e064c12"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_booking/form/v1.0.0/373145233103392768/page.js",
+      "sizeBytes": 57685,
+      "sha256": "baeddfeb0f31046c19054007e4264c6a8d2d5ff38db0b53e2be0c031dd43bdbf"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_booking/form/v1.0.0/373145233103392768/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_booking/list/v1.0.0/373145232717516800/page.css",
+      "sizeBytes": 3559,
+      "sha256": "137a889937570097519d2fde0f46d09ae64d967cfb4c9f45baf2fec0c0e28139"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_booking/list/v1.0.0/373145232717516800/page.js",
+      "sizeBytes": 68436,
+      "sha256": "586dbda16995cf5be9ca268481114100f745c0f145c354fbe5ee76cea310330c"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_booking/list/v1.0.0/373145232717516800/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_borrow/form/v1.0.0/373145201046327296/page.css",
+      "sizeBytes": 16127,
+      "sha256": "0b90e2a582c066732d34135410dbe7478af0d9d1862bb4bfbe9e10e5f72aa845"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_borrow/form/v1.0.0/373145201046327296/page.js",
+      "sizeBytes": 50907,
+      "sha256": "984167c4080a3bec558f8595a34f06d376600f721f19a654753514fe83f791f0"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_borrow/form/v1.0.0/373145201046327296/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_borrow/list/v1.0.0/373145200807251968/page.css",
+      "sizeBytes": 2105,
+      "sha256": "823121c62058750e39970d62aec63879016bf607cc7576451b34478e52e53c77"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_borrow/list/v1.0.0/373145200807251968/page.js",
+      "sizeBytes": 40846,
+      "sha256": "948fcdd886c8e40f32f6b963579867a14cc9aa79c8ecc810320a951597169ff7"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_borrow/list/v1.0.0/373145200807251968/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_certificate/form/v1.0.0/373145214816227328/page.css",
+      "sizeBytes": 15130,
+      "sha256": "8dcfa6c7f6561232092e71a378be5670f71712fe15f999960fb0f47562db6b12"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_certificate/form/v1.0.0/373145214816227328/page.js",
+      "sizeBytes": 27889,
+      "sha256": "827d7d8d9ee93becd97a0c34aa0475c734be3619dd84a5a2ed4d4ddcf7514653"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_certificate/form/v1.0.0/373145214816227328/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_certificate/list/v1.0.0/373145214581346304/page.css",
+      "sizeBytes": 3559,
+      "sha256": "ca230e09b849c9c48d0e9e06dd9027850498b57e5459d836d97b120f9e187a79"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_certificate/list/v1.0.0/373145214581346304/page.js",
+      "sizeBytes": 51735,
+      "sha256": "0c6a467f57238b303211e943275eaa878bebb2a63008ba61e64da908898bb51f"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_certificate/list/v1.0.0/373145214581346304/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_class/form/v1.0.0/373144879850721280/page.css",
+      "sizeBytes": 15130,
+      "sha256": "a47d7e4b19100d7c4278de701a8179fd547fa725c5caa616207f6fbacfdb1cab"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_class/form/v1.0.0/373144879850721280/page.js",
+      "sizeBytes": 30168,
+      "sha256": "54dbe3b668947b2f76467398b0de91453c97ba04606347629de2f6adc9a6f800"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_class/form/v1.0.0/373144879850721280/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_class/list/v1.0.0/373144879590674432/page.css",
+      "sizeBytes": 3559,
+      "sha256": "afc369edf591b432f18c27c7c882d432f14c88fc7ba149d1a870aae1ef8494d1"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_class/list/v1.0.0/373144879590674432/page.js",
+      "sizeBytes": 61041,
+      "sha256": "a7868d71dc430debb192618354b28d7294bcb9ba2ec95ee5701cd8f4cf209d08"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_class/list/v1.0.0/373144879590674432/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_course/form/v1.0.0/373144886070874112/page.css",
+      "sizeBytes": 15130,
+      "sha256": "9b292aec44d69a3a3e5cb0af7c3b2f1abc47b762dd0328e1d4d8998ed5146cbb"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_course/form/v1.0.0/373144886070874112/page.js",
+      "sizeBytes": 32205,
+      "sha256": "fbe40f44076a3b223cf85397348288b0504d30105e319f8b2a13b96d202d6c4a"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_course/form/v1.0.0/373144886070874112/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_course/list/v1.0.0/373144880991571968/page.css",
+      "sizeBytes": 3559,
+      "sha256": "cd2e65d6bf47b9def801c23c7777f18103e3085cbf0080a805aee5ec870f16ba"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_course/list/v1.0.0/373144880991571968/page.js",
+      "sizeBytes": 55029,
+      "sha256": "db8558b5e4ecb09e4054d5bee3fdf7c22457faede2ffceccc9024dd30889f598"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_course/list/v1.0.0/373144880991571968/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_credit/form/v1.0.0/373145206918352896/page.css",
+      "sizeBytes": 16127,
+      "sha256": "e99f6090f10d09b5140c15cf45943cb08736a596a6f18ce32bd48e595a4e1c15"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_credit/form/v1.0.0/373145206918352896/page.js",
+      "sizeBytes": 52888,
+      "sha256": "c4a30a39af73dd11a47529819f3069866d04c8722a1e8486f668dabdcf282e42"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_credit/form/v1.0.0/373145206918352896/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_credit/list/v1.0.0/373145206662500352/page.css",
+      "sizeBytes": 3559,
+      "sha256": "58eae144dcb1053476b09cd2d560cad158d9b32c3c1455149c89ad6e69796297"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_credit/list/v1.0.0/373145206662500352/page.js",
+      "sizeBytes": 57744,
+      "sha256": "1da7bd6d161c1d37ef7e53dc11d0d2b7b6aa8cb3919915495ec33edd7aa8407d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_credit/list/v1.0.0/373145206662500352/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_degree/form/v1.0.0/373145213767651328/page.css",
+      "sizeBytes": 16127,
+      "sha256": "9b28fa959f99982a6de4be1d7d5b3f8c2e56858d5393552f6c9926f855bec46f"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_degree/form/v1.0.0/373145213767651328/page.js",
+      "sizeBytes": 52917,
+      "sha256": "91141a46ab1f140dba618f461e61c7947e0a2cb3433c32a4d60315712b069faf"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_degree/form/v1.0.0/373145213767651328/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_degree/list/v1.0.0/373145213490827264/page.css",
+      "sizeBytes": 3559,
+      "sha256": "2134e8e9828dbda8dd1b8c1c32daf83fe7d6f922529e4149cac5e1d1c1308ec8"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_degree/list/v1.0.0/373145213490827264/page.js",
+      "sizeBytes": 57569,
+      "sha256": "71f07687a5a702618e819c1709c9c15c4d14d296bd0d137c3011868165bc6bf9"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_degree/list/v1.0.0/373145213490827264/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_develop/form/v1.0.0/373145226291843072/page.css",
+      "sizeBytes": 15130,
+      "sha256": "f974936f329874098bcbf0164c57470a0c6c47b1b6b8918305cabf966cea0fb0"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_develop/form/v1.0.0/373145226291843072/page.js",
+      "sizeBytes": 27230,
+      "sha256": "bfe3936213b097bcdaf5c3496c2e2fabe5f20f2e2360ff4a733e7ff1c17d0705"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_develop/form/v1.0.0/373145226291843072/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_develop/list/v1.0.0/373145225981464576/page.css",
+      "sizeBytes": 3559,
+      "sha256": "69cb4b51e1e86dab4d42c5f1def3209f9e7f790fff4f8665f37fc2dcfb35b86e"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_develop/list/v1.0.0/373145225981464576/page.js",
+      "sizeBytes": 48840,
+      "sha256": "cece0660a9fa3fd8ceb0e576c6578cfe4d29e3c7013643880b0732aed2ac7f58"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_develop/list/v1.0.0/373145225981464576/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_enroll/form/v1.0.0/373145203625824256/page.css",
+      "sizeBytes": 15130,
+      "sha256": "63d380c628d249767bc45e3f25ce41b7d54706030d734a37ffdea6a505a8fd5a"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_enroll/form/v1.0.0/373145203625824256/page.js",
+      "sizeBytes": 28272,
+      "sha256": "d3487352ca60435c64f3c1f6a3ceb8f7cd62833a7360bef44d6da0db175145db"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_enroll/form/v1.0.0/373145203625824256/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_enroll/jw_enroll_desk/v1.0.0/373146860594008064/page.css",
+      "sizeBytes": 10421,
+      "sha256": "da8b6416d22201340176f94a9697f4a22d5f38bf3e55de92b413f9c69c3dd8de"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_enroll/jw_enroll_desk/v1.0.0/373146860594008064/page.js",
+      "sizeBytes": 33921,
+      "sha256": "a1af47214931316d9ac95a9c7a57551cf239fb93ef309c6cc57427e2de822945"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_enroll/jw_enroll_desk/v1.0.0/373146860594008064/remoteEntry.js",
+      "sizeBytes": 298,
+      "sha256": "08b01aef67ba8cee8eb4016d25c2547d5199cddeabd408c284c723b39c8b0e56"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_enroll/list/v1.0.0/373145203332222976/page.css",
+      "sizeBytes": 3559,
+      "sha256": "08eadcb4731b10352c542eb6da194145dc56b7af10d40e0c422f49f7ede0275d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_enroll/list/v1.0.0/373145203332222976/page.js",
+      "sizeBytes": 47176,
+      "sha256": "4c612f9b1c85dd3469e07c4fde7086a7eccb5cb01552c798ad5a4ab1a0a53db0"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_enroll/list/v1.0.0/373145203332222976/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval/form/v1.0.0/373145217173426176/page.css",
+      "sizeBytes": 15130,
+      "sha256": "d255a5378a4cbde03b843fd85be229361127ec7432fb5a3af2c7a2124d560259"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval/form/v1.0.0/373145217173426176/page.js",
+      "sizeBytes": 29602,
+      "sha256": "b3bd564701416d399ffefcf2e780a12bd97214d8e9975583622c7b969604ded3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval/form/v1.0.0/373145217173426176/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval/jw_eval_board/v1.0.0/373146864410824704/page.css",
+      "sizeBytes": 10421,
+      "sha256": "cc8b01d20266d44bae04e24c11505fd1e3dafff576354fd47a6eb6df988aef0e"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval/jw_eval_board/v1.0.0/373146864410824704/page.js",
+      "sizeBytes": 34169,
+      "sha256": "5ba26b15f1c11ac45b46d04b75a0b9fbc13d21142b71d782f02c06888f0d116d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval/jw_eval_board/v1.0.0/373146864410824704/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "370116f4668d5b9ce7fa9a18555be2ffdb285cc06acc93699cd4e745c4ad4513"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval/list/v1.0.0/373145216925962240/page.css",
+      "sizeBytes": 2105,
+      "sha256": "0809e958a41590ea4b32dbdd786f70e6f08b5a1a77f6d44b3c60c3d01336502d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval/list/v1.0.0/373145216925962240/page.js",
+      "sizeBytes": 34194,
+      "sha256": "616dac2f001857228c42ed84d9945f6f229d1bd673d047a14ae9c2ee7f5965d6"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval/list/v1.0.0/373145216925962240/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval_task/form/v1.0.0/373145216191959040/page.css",
+      "sizeBytes": 15130,
+      "sha256": "59bb369c00f9dd307147efaea16dd8658ed4a30bf0d0f3164fcf4f68d1153b7a"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval_task/form/v1.0.0/373145216191959040/page.js",
+      "sizeBytes": 33162,
+      "sha256": "e8e49cf18265753c0f94e80e5a80f7bd94bc03f068760cdfcdd1603c67f5dbd8"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval_task/form/v1.0.0/373145216191959040/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval_task/list/v1.0.0/373145215969660928/page.css",
+      "sizeBytes": 3559,
+      "sha256": "b6299c9ddf25fff9ae2f842700014998d7329c4f2f817ece74fd1977f105b1b5"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval_task/list/v1.0.0/373145215969660928/page.js",
+      "sizeBytes": 48591,
+      "sha256": "f2deaaa8875d2fa1ecd8de5c6dff7c7ac0ebff64eabfaf8343c2b76d560fba30"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval_task/list/v1.0.0/373145215969660928/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval_task/workbench_373145384970752000/v1.0.0/373145385260158976/page.css",
+      "sizeBytes": 10423,
+      "sha256": "5fdc19ef93eec85b96bc1d76b67469f371053af8e232a8a7972044858eb91244"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval_task/workbench_373145384970752000/v1.0.0/373145385260158976/page.js",
+      "sizeBytes": 41230,
+      "sha256": "be817cf72e3664fd7ef1804167bdb1c92697bd78636c3b19a9d5e66aa04c943c"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval_task/workbench_373145384970752000/v1.0.0/373145385260158976/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "92c78361e4c0c5424e8077bfaea33602dd94fd1d7f7b9bbdbc33f857e85243ad"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval_task/workbench_373145384970752000/v1.0.1/373149271815491584/page.css",
+      "sizeBytes": 10423,
+      "sha256": "5fdc19ef93eec85b96bc1d76b67469f371053af8e232a8a7972044858eb91244"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval_task/workbench_373145384970752000/v1.0.1/373149271815491584/page.js",
+      "sizeBytes": 41230,
+      "sha256": "be817cf72e3664fd7ef1804167bdb1c92697bd78636c3b19a9d5e66aa04c943c"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval_task/workbench_373145384970752000/v1.0.1/373149271815491584/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "3b0bc06be82f2768fbaf147ee96c37948417ba3f1f10ce5829c1e2bba2d2e47a"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval_task/wp_373145386795274240/v1.0.0/373145387155984384/page.css",
+      "sizeBytes": 6750,
+      "sha256": "183559549008918ed3a080c9968ea73c62d1372d1ce92ff7546d57af531785ba"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval_task/wp_373145386795274240/v1.0.0/373145387155984384/page.js",
+      "sizeBytes": 70307,
+      "sha256": "24bf74c9227dc01b72721a8d605eb3f87e82cf42e180b4596b1fc5048ad3d524"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_eval_task/wp_373145386795274240/v1.0.0/373145387155984384/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "47c1b1f212dfa6956cfa24433432dca4eca23223631fcf360772fdc7f42d18d8"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/form/v1.0.0/373145209472684032/page.css",
+      "sizeBytes": 15130,
+      "sha256": "54d2f0a100e330f44bef7ead13f757f838fdeb5cbddf28b9a89ae426c5f1811f"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/form/v1.0.0/373145209472684032/page.js",
+      "sizeBytes": 35377,
+      "sha256": "a67ae5a655a01d29fc37a57ac30e9fde8b7a33364557f2735a69792db58f5371"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/form/v1.0.0/373145209472684032/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/jw_exam_board/v1.0.0/373146863785873408/page.css",
+      "sizeBytes": 10421,
+      "sha256": "c3dcd07b3981bcf478d5490a812a4f273b7895ccd0dd39d5c45eed15e1d86f03"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/jw_exam_board/v1.0.0/373146863785873408/page.js",
+      "sizeBytes": 34486,
+      "sha256": "06fe68915846335f03580b455c576e6af5b9b23824b2b94c94e23b70711329f4"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/jw_exam_board/v1.0.0/373146863785873408/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "ade4855a96766e050f106fe7568250d99423119acb6db0a8b87d4f046220c0d8"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/jw_exam_desk/v1.0.0/373146862590496768/page.css",
+      "sizeBytes": 10421,
+      "sha256": "a57092287f8dab00222f347e0d70e45b567b0f34952f43ab6574b45b40e694d1"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/jw_exam_desk/v1.0.0/373146862590496768/page.js",
+      "sizeBytes": 34347,
+      "sha256": "d83624e875dc257f78b1502eb66a7677fb8c94d937bc7827720e2d322194c0be"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/jw_exam_desk/v1.0.0/373146862590496768/remoteEntry.js",
+      "sizeBytes": 296,
+      "sha256": "d325746c5f9e02b17d31c148e1a26ecf86a0c715260f05bd0e4d8a16f9b0022e"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/list/v1.0.0/373145209187471360/page.css",
+      "sizeBytes": 3559,
+      "sha256": "7f0e5d91bd06290881a19c469d28bfcc82cd53000212e7463194728af2ee0a62"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/list/v1.0.0/373145209187471360/page.js",
+      "sizeBytes": 51543,
+      "sha256": "6c46b86e09e2796162c40640d95637d7d2ccbfc8a5f1fa81cfd238e0909f76aa"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/list/v1.0.0/373145209187471360/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/workbench_373145381845995521/v1.0.0/373145382152179712/page.css",
+      "sizeBytes": 10423,
+      "sha256": "a4e133486bffff49c527f995ead3de6f948b3e6ccd7dfdf797ff0fdb8a344f4d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/workbench_373145381845995521/v1.0.0/373145382152179712/page.js",
+      "sizeBytes": 41371,
+      "sha256": "10a88d1d6f5908b946a673a67fb4d049bce09ca1d9ed1df74a585936c7e8ba91"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/workbench_373145381845995521/v1.0.0/373145382152179712/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "eec65ee2042f25522e44fe34a2de12bc83114c0a863fbce14e91f96cdc8cbb61"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/workbench_373145381845995521/v1.0.1/373149250483261440/page.css",
+      "sizeBytes": 10423,
+      "sha256": "a4e133486bffff49c527f995ead3de6f948b3e6ccd7dfdf797ff0fdb8a344f4d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/workbench_373145381845995521/v1.0.1/373149250483261440/page.js",
+      "sizeBytes": 41371,
+      "sha256": "10a88d1d6f5908b946a673a67fb4d049bce09ca1d9ed1df74a585936c7e8ba91"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/workbench_373145381845995521/v1.0.1/373149250483261440/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "c4c213ae5727a7cd83760552e50878edf084cae2e17afa8008c81dbd2a06cfb6"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/wp_373145383645351936/v1.0.0/373145383997673472/page.css",
+      "sizeBytes": 6750,
+      "sha256": "a11321f010252a62423b8d23e8d3ff971063a2f03566d00f3ac5cbed863ccc20"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/wp_373145383645351936/v1.0.0/373145383997673472/page.js",
+      "sizeBytes": 69679,
+      "sha256": "53a8e59b2e7a3753bcc6d2100fd5d2fe5c5348c9503c75ee75e864ab257748c5"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_exam/wp_373145383645351936/v1.0.0/373145383997673472/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "18643a8d2ceea05e61a04f6f095dd9375f05051343193a51cb85e80ebe2ea677"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_faq/form/v1.0.0/373145231941570560/page.css",
+      "sizeBytes": 15130,
+      "sha256": "aa73ada65ba4ec8d57ba8f48c167e0beab3495f582384116e6dc0b22bed61666"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_faq/form/v1.0.0/373145231941570560/page.js",
+      "sizeBytes": 26614,
+      "sha256": "ad15397ff422b7a1d4c99fc515576bde521275805693ecfac55bb18c159d2a76"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_faq/form/v1.0.0/373145231941570560/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_faq/list/v1.0.0/373145231656357888/page.css",
+      "sizeBytes": 3559,
+      "sha256": "786e289df47c317cdc7b62ab59f647953df70048f2b1c0a4cfecb4e2dbc14c8c"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_faq/list/v1.0.0/373145231656357888/page.js",
+      "sizeBytes": 50193,
+      "sha256": "ebaaf16185fdbabed6e872512993c7532a8b3b2027750a101576a464977e544f"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_faq/list/v1.0.0/373145231656357888/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_graduate/form/v1.0.0/373145212656160768/page.css",
+      "sizeBytes": 16127,
+      "sha256": "c13c774327ec574df0ced8d2b17c8952ea005c6d0d5fa48407882177302eafd9"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_graduate/form/v1.0.0/373145212656160768/page.js",
+      "sizeBytes": 64820,
+      "sha256": "2f09496b38413288ddfb0f2d7583c19571a872aa18a08a8b8dc5857128aae71e"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_graduate/form/v1.0.0/373145212656160768/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_graduate/jw_graduate_audit/v1.0.0/373146863177699328/page.css",
+      "sizeBytes": 10421,
+      "sha256": "e3a0fb1f508ae4d5b28d9f63c5a84f1b0b5c33a050b46f710f56cda4ee3e190c"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_graduate/jw_graduate_audit/v1.0.0/373146863177699328/page.js",
+      "sizeBytes": 34301,
+      "sha256": "26ab48fde4d6aae211ee6f6d87cc42980f53bff92af394856a0ce032db06641d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_graduate/jw_graduate_audit/v1.0.0/373146863177699328/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "5d20e7b8503a5e53b76f9636d69d419125c7337d1e37fe4ee301a23a2709b04c"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_graduate/list/v1.0.0/373145212391919616/page.css",
+      "sizeBytes": 3559,
+      "sha256": "4b2d812944dfd7f671acede6846b2f29b7c87527ad8cac9777f8a35f2e545b8b"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_graduate/list/v1.0.0/373145212391919616/page.js",
+      "sizeBytes": 66613,
+      "sha256": "926d2aca6648e1ad098f0ca34e37ae9a4780bc83d85b65b39c5109a34c19b610"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_graduate/list/v1.0.0/373145212391919616/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_guide/form/v1.0.0/373145229836029952/page.css",
+      "sizeBytes": 15130,
+      "sha256": "a6a07ab2e249d9ead98b5f4d32f0a72eaf6303677e67d497754fe1b273aa71fa"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_guide/form/v1.0.0/373145229836029952/page.js",
+      "sizeBytes": 28003,
+      "sha256": "cb2f5f06e92f2f0c6e05e2b24adad0095f6d792b9c87b34fefec01d69f3af17d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_guide/form/v1.0.0/373145229836029952/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_guide/list/v1.0.0/373145229596954624/page.css",
+      "sizeBytes": 3559,
+      "sha256": "a60d6aea282a4e7d14f8859fc9c016d489dee00c7a6370e746acc74452a64ed9"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_guide/list/v1.0.0/373145229596954624/page.js",
+      "sizeBytes": 48643,
+      "sha256": "0dfb9f3ff2baff4fe5e89ef27693e34086bf9e413204e0356c00591fb1a89abd"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_guide/list/v1.0.0/373145229596954624/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_inspect/form/v1.0.0/373145225218101249/page.css",
+      "sizeBytes": 15130,
+      "sha256": "6b5baa178745abc527278a4e79db54832698caf770b3c5f1b9af57ca4ec00fde"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_inspect/form/v1.0.0/373145225218101249/page.js",
+      "sizeBytes": 27001,
+      "sha256": "67cc6a8bb08ca5a1c70a1a872b37622865e041dc0b94278254dc6eb8533e096d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_inspect/form/v1.0.0/373145225218101249/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_inspect/list/v1.0.0/373145224823836672/page.css",
+      "sizeBytes": 3559,
+      "sha256": "50476e6dc9dab2362c54b1f260df3a6a6a3aca3c1e3b36be43f7b958acbdeeb8"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_inspect/list/v1.0.0/373145224823836672/page.js",
+      "sizeBytes": 51892,
+      "sha256": "cf6969edf4b5ab6487799255567cea45a39b3635994923d3f0b53c8824ad4082"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_inspect/list/v1.0.0/373145224823836672/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_invigilate/form/v1.0.0/373145210491899904/page.css",
+      "sizeBytes": 15130,
+      "sha256": "77a243ccbfdbf36dee544088d3bda67e2a70288e57aeb472a948b9c6bee30a8a"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_invigilate/form/v1.0.0/373145210491899904/page.js",
+      "sizeBytes": 25492,
+      "sha256": "0f90e85ef9017833094de428919bb6e2c15ef293404da42810231b0ba0d013d6"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_invigilate/form/v1.0.0/373145210491899904/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_invigilate/list/v1.0.0/373145210210881536/page.css",
+      "sizeBytes": 3559,
+      "sha256": "20ca584cb6145c57fdd444c1a231b01905b93828b061e55d571b1bc33b575f3d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_invigilate/list/v1.0.0/373145210210881536/page.js",
+      "sizeBytes": 47216,
+      "sha256": "83a2b80596a75fa2612fa776c5dc9b4a85c26071af12907fb3c6cf236a5c41c2"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_invigilate/list/v1.0.0/373145210210881536/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/form/v1.0.0/373145228816814080/page.css",
+      "sizeBytes": 15130,
+      "sha256": "7f71ed9bccd7fc0bdd4d3317e5471591dd0bd7ae33b82e48e54b01860fab8c6a"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/form/v1.0.0/373145228816814080/page.js",
+      "sizeBytes": 29240,
+      "sha256": "99abacb7c5bcd998e81b0deb9e86e41053f6ce50489a79a665bec97f43f06c18"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/form/v1.0.0/373145228816814080/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/list/v1.0.0/373145228510629888/page.css",
+      "sizeBytes": 3559,
+      "sha256": "3f0901ae3aa9c25d4f1051fb12db299b5fcfc19a5a9f7b334f8ce2633ad346fb"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/list/v1.0.0/373145228510629888/page.js",
+      "sizeBytes": 53353,
+      "sha256": "e4b4fa794c3daecc8c03e3b5486f01cd5db91518053689b7e8a1b11967ab7827"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/list/v1.0.0/373145228510629888/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/visitor-jw-home/v1.0.0/373147235904524288/page.css",
+      "sizeBytes": 12949,
+      "sha256": "5b860e409c4ab536da0af30f79c95598851de60db091c9b97319629ad1fdcfbf"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/visitor-jw-home/v1.0.0/373147235904524288/page.js",
+      "sizeBytes": 19676,
+      "sha256": "a81807c306c16ae550784faf84c2de32c574d96d0d94c16e30feeb80b919b4b0"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/visitor-jw-home/v1.0.0/373147235904524288/remoteEntry.js",
+      "sizeBytes": 299,
+      "sha256": "703e9fcffb1d3fe00718cd072e4265fd3ba02a380694f933865d31022adc9086"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/visitor-jw-notice/v1.0.0/373147237343170560/page.css",
+      "sizeBytes": 12949,
+      "sha256": "e1d549ab25e068517b7e6bf514387eb10b5ed29eacb2fd96a16f9b2d8b67680e"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/visitor-jw-notice/v1.0.0/373147237343170560/page.js",
+      "sizeBytes": 15516,
+      "sha256": "ad2617c50b86ed30a0c65588134a8f4ed29dcb5782ecc247ed644ff49877a344"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/visitor-jw-notice/v1.0.0/373147237343170560/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "ac60e358ef120d2e9ccfb3c9258881aa8ba9b7d1b9b24f57e363cf0171ebaf56"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/visitor-jw-notice-detail/v1.0.0/373147238723096576/page.css",
+      "sizeBytes": 12949,
+      "sha256": "93bd68c4869c130a07cb898c98ca71b5285fa84edffc281a0bbf0b3eea8ce2a3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/visitor-jw-notice-detail/v1.0.0/373147238723096576/page.js",
+      "sizeBytes": 15522,
+      "sha256": "e7fad6215abe86a24001c6aadba11bdef7ed6588a51a616929eb2eb88730dc32"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/visitor-jw-notice-detail/v1.0.0/373147238723096576/remoteEntry.js",
+      "sizeBytes": 308,
+      "sha256": "89541ec2d0416243f13e1853eabc2707bb593fa7dc33e2adb0b08a4a481fdddd"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/workbench_373145388120674304/v1.0.0/373145388397498368/page.css",
+      "sizeBytes": 10423,
+      "sha256": "7c0d81345a1fb16b031106f258f4c3161fdb8f64068774eb71c55a7994e59bfa"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/workbench_373145388120674304/v1.0.0/373145388397498368/page.js",
+      "sizeBytes": 40333,
+      "sha256": "90fc268dd30831acce800b0c64d4bcf23fb9c4f4d44826044c3a3d69945d588f"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/workbench_373145388120674304/v1.0.0/373145388397498368/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "46c6c646280ff9beeba0395a01ea5325006f13d8c00b4de00d47699aeaa035e5"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/workbench_373145388120674304/v1.0.1/373149305655136256/page.css",
+      "sizeBytes": 10423,
+      "sha256": "7c0d81345a1fb16b031106f258f4c3161fdb8f64068774eb71c55a7994e59bfa"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/workbench_373145388120674304/v1.0.1/373149305655136256/page.js",
+      "sizeBytes": 40333,
+      "sha256": "90fc268dd30831acce800b0c64d4bcf23fb9c4f4d44826044c3a3d69945d588f"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/workbench_373145388120674304/v1.0.1/373149305655136256/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "093c8de9129b5f864e67fa266a4b59b5d511af09f0d159f042440be7490a7c39"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/wp_373145389781618688/v1.0.0/373145390154911744/page.css",
+      "sizeBytes": 6750,
+      "sha256": "437f7cd364a011769d5310c631393b6184fe961e8133b798ba0fccf43ffa58ac"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/wp_373145389781618688/v1.0.0/373145390154911744/page.js",
+      "sizeBytes": 67366,
+      "sha256": "fc73fd580d2a4f1a0375c91d51eb6bf7999864cd14cd7ce5ff160342d2ef32fc"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_notice/wp_373145389781618688/v1.0.0/373145390154911744/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "85d06f2dce2f5d834a221025ad47d7bd47b6dde7a343bdd629e3bbdbb457f1bb"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_plan/form/v1.0.0/373145197573443584/page.css",
+      "sizeBytes": 16127,
+      "sha256": "9e7c9c6373f1ca31ee8170901840f3f80b014050c7e57a30dc942d6f131e676e"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_plan/form/v1.0.0/373145197573443584/page.js",
+      "sizeBytes": 62432,
+      "sha256": "6ae4f9c461f4029de5b2f05d1860df3c6def305b4fcc3b1f4a67b2c1851d8645"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_plan/form/v1.0.0/373145197573443584/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_plan/jw_plan_board/v1.0.0/373146859348299776/page.css",
+      "sizeBytes": 10421,
+      "sha256": "43dce13a7cfdf9e4e9208423220133e50597d953537908fa472c14c80bc9cd89"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_plan/jw_plan_board/v1.0.0/373146859348299776/page.js",
+      "sizeBytes": 34297,
+      "sha256": "b55db47fa2536e2e21474d30e479e63b95752d8bc0f62969b889fe150c64680e"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_plan/jw_plan_board/v1.0.0/373146859348299776/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "fa24924e7bad4a53d6f5de7a1d2ccfc65f3d5bd0c2616ca64bb327b8c8397b84"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_plan/list/v1.0.0/373145197233704960/page.css",
+      "sizeBytes": 3559,
+      "sha256": "79657d72270ff59a76316a953f3afa6e36913b758ed0604e3f51c0d6e94bb3b0"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_plan/list/v1.0.0/373145197233704960/page.js",
+      "sizeBytes": 68327,
+      "sha256": "9ee7fe523fe98c27b9f910b9bdc6112427a2ccb355965f08bd34e06a7b57ac62"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_plan/list/v1.0.0/373145197233704960/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program/form/v1.0.0/373145195375628288/page.css",
+      "sizeBytes": 15130,
+      "sha256": "2b7d790d8c8743492e998d3ff84a6f5de65b618b069ad00ccfb16311aed2139d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program/form/v1.0.0/373145195375628288/page.js",
+      "sizeBytes": 31831,
+      "sha256": "5164c4d476b65a247bd602ec1043a24ee8f9d6a046a694fb1a0fd09229aafc89"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program/form/v1.0.0/373145195375628288/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program/list/v1.0.0/373145195056861184/page.css",
+      "sizeBytes": 3559,
+      "sha256": "ca72605a34b433bc01f99cc8fc39e486f88966e8e9a5d9021ca60aa1f5ae9359"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program/list/v1.0.0/373145195056861184/page.js",
+      "sizeBytes": 45604,
+      "sha256": "35c57fed1b4cd611e0be5a3d2b353f937c0e217fab3d0ca040e77eafd66c0ef1"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program/list/v1.0.0/373145195056861184/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program/workbench_373145375177052160/v1.0.0/373145375470653440/page.css",
+      "sizeBytes": 10423,
+      "sha256": "26a2c0555c071bde3a6b8a560182f45096959a4755bfa6349852b805c2300522"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program/workbench_373145375177052160/v1.0.0/373145375470653440/page.js",
+      "sizeBytes": 42820,
+      "sha256": "869936c80d2e3d3fda91943441b434fbdf8bd6894af34d9e4831bd3e03afeeb0"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program/workbench_373145375177052160/v1.0.0/373145375470653440/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "1ebe7b57d4b65fd5478301739e001e6141b97a873d79574d72acbd0e5766c9ff"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program/workbench_373145375177052160/v1.0.1/373149186956333056/page.css",
+      "sizeBytes": 10423,
+      "sha256": "26a2c0555c071bde3a6b8a560182f45096959a4755bfa6349852b805c2300522"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program/workbench_373145375177052160/v1.0.1/373149186956333056/page.js",
+      "sizeBytes": 42820,
+      "sha256": "869936c80d2e3d3fda91943441b434fbdf8bd6894af34d9e4831bd3e03afeeb0"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program/workbench_373145375177052160/v1.0.1/373149186956333056/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "0dcc579f206151b44432fc5f3a78723050528efebfa921fd344ef2df2476cc23"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program/wp_373145377139986432/v1.0.0/373145377534251008/page.css",
+      "sizeBytes": 6750,
+      "sha256": "5975190c418e5cba2071363fe855f8a655067bdceec2704848bae0983cc63a2e"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program/wp_373145377139986432/v1.0.0/373145377534251008/page.js",
+      "sizeBytes": 69617,
+      "sha256": "3f4c8b90701522b139888f91c810d4e71f03312408cf1c6386fc0af3af6a8a77"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program/wp_373145377139986432/v1.0.0/373145377534251008/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "1be01fa6bfee235867167005ab6fa0ab09c7d3d0a64f6d7c3ce074d6f0ab8186"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program_course/form/v1.0.0/373145196461953024/page.css",
+      "sizeBytes": 15130,
+      "sha256": "3bec00796c1fbba52c8d35f6a20efd1917d002ecc1f782040dca777145136b2d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program_course/form/v1.0.0/373145196461953024/page.js",
+      "sizeBytes": 29029,
+      "sha256": "fd7374715d436686b13786e045e9ae09391f8e33637769c24e6a84eeb883709e"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program_course/form/v1.0.0/373145196461953024/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program_course/list/v1.0.0/373145196193517568/page.css",
+      "sizeBytes": 3559,
+      "sha256": "6500c92290a17c287ff4f6a838ff0afe490eefd3c4a3a494027db2e373645235"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program_course/list/v1.0.0/373145196193517568/page.js",
+      "sizeBytes": 51270,
+      "sha256": "1ef1c2bfb43ddce813c7e2a1a1c3111bc05d44c54ff6cd4e3f30d9d3f70b91ca"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_program_course/list/v1.0.0/373145196193517568/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_public/form/v1.0.0/373145230876217344/page.css",
+      "sizeBytes": 15130,
+      "sha256": "0a2a13c6826b841b05c236219d54a919e396be77fbff55bb4a76fdace5731e30"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_public/form/v1.0.0/373145230876217344/page.js",
+      "sizeBytes": 26555,
+      "sha256": "cfe0c96c2700e03d8493bb53e0468c05d249c783ec89517973ba016b32c800ae"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_public/form/v1.0.0/373145230876217344/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_public/list/v1.0.0/373145230628753408/page.css",
+      "sizeBytes": 3559,
+      "sha256": "cc3d2759f375bf8931b26af25abb79ce16b18a19d02b1434137e335dcbf18fe7"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_public/list/v1.0.0/373145230628753408/page.js",
+      "sizeBytes": 48757,
+      "sha256": "eb45ba9e0108b841165cfe5ebb0f2077240e5e95c676852dd68203d259b53541"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_public/list/v1.0.0/373145230628753408/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_recheck/form/v1.0.0/373145211557253120/page.css",
+      "sizeBytes": 16127,
+      "sha256": "f7a1a688165d6b076271d97d5fa112ba231fec34b2236e35335ea45eb8f78ace"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_recheck/form/v1.0.0/373145211557253120/page.js",
+      "sizeBytes": 54065,
+      "sha256": "9cead8f4097443e1f04c6302e0427f722010bc49a2ab8b067681ce8a78216e79"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_recheck/form/v1.0.0/373145211557253120/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_recheck/list/v1.0.0/373145211313983488/page.css",
+      "sizeBytes": 3559,
+      "sha256": "2d87313e34407318e52c56937df9332076c3fafbaabb115a4f833fedab7acf11"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_recheck/list/v1.0.0/373145211313983488/page.js",
+      "sizeBytes": 53202,
+      "sha256": "af897f882e7a2435ef3f42484133058d08f01b4236f812d5b46165a974113fec"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_recheck/list/v1.0.0/373145211313983488/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_report/form/v1.0.0/373145227344613376/page.css",
+      "sizeBytes": 15130,
+      "sha256": "cd97e9d4916c4194d577054a15b2c321cb5d92d0ad28a4b2e7b8c854262dbe2e"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_report/form/v1.0.0/373145227344613376/page.js",
+      "sizeBytes": 31350,
+      "sha256": "ce5756b184e3ec609a1738a9f18eead42f9ba8a97d50432508fbdd14ed579840"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_report/form/v1.0.0/373145227344613376/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_report/jw_report_center/v1.0.0/373146865681698816/page.css",
+      "sizeBytes": 10421,
+      "sha256": "89a80d9b8b43d0df7806a4b69e0ea20288093bbc4e3aca311496c793f36ca638"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_report/jw_report_center/v1.0.0/373146865681698816/page.js",
+      "sizeBytes": 33982,
+      "sha256": "65b0688a158de7aa6208ea55f84618b5eda7f77e7ae522f059d1f2cc9705ce94"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_report/jw_report_center/v1.0.0/373146865681698816/remoteEntry.js",
+      "sizeBytes": 300,
+      "sha256": "b03f02a64c16f06a568d92d2961b980c4fe458a8715210e370513d825953bc19"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_report/list/v1.0.0/373145227080372224/page.css",
+      "sizeBytes": 3559,
+      "sha256": "e1da0b9e7cde14488ad56a6e62780299019d7d22d106106819ac45af3f656566"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_report/list/v1.0.0/373145227080372224/page.js",
+      "sizeBytes": 53396,
+      "sha256": "5a4238a4fb935489820af5ee397e5c8f2ff5c884ccf23952101747c1f7fb9afc"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_report/list/v1.0.0/373145227080372224/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_retake/form/v1.0.0/373145205769113601/page.css",
+      "sizeBytes": 16127,
+      "sha256": "386a87f3452c66f5c7890eaa6f248776f063c33219e7cac6739732766a734beb"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_retake/form/v1.0.0/373145205769113601/page.js",
+      "sizeBytes": 55171,
+      "sha256": "478e56d57aeb1caef4d7f7db8ccdbdc4076958ff266d314923eb1f472835277c"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_retake/form/v1.0.0/373145205769113601/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_retake/jw_retake_audit/v1.0.0/373146861890048000/page.css",
+      "sizeBytes": 10421,
+      "sha256": "97da3fdb21f2a8b0818ab0035a374b0ee63a14013537a2f38b07f5c89b25e28e"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_retake/jw_retake_audit/v1.0.0/373146861890048000/page.js",
+      "sizeBytes": 34203,
+      "sha256": "c93f37cc259ad45c67320f4c53146e0e16e0c45eb0dec978e958807d358505df"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_retake/jw_retake_audit/v1.0.0/373146861890048000/remoteEntry.js",
+      "sizeBytes": 299,
+      "sha256": "74f70a8c8bde81337b71349c50fcf2909efbb531f7f6d2b89fdb6888ed0edb0f"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_retake/list/v1.0.0/373145205513261056/page.css",
+      "sizeBytes": 3559,
+      "sha256": "586c1fd5b61983f498597ffbb2ed306a8b3514ac49736693795aa92f70bf0f95"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_retake/list/v1.0.0/373145205513261056/page.js",
+      "sizeBytes": 57470,
+      "sha256": "587c710c461ecd1ab37cc84fd5dc098b454c2a699e9bcf9742e0f55a86fbd042"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_retake/list/v1.0.0/373145205513261056/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_room/form/v1.0.0/373144887744401408/page.css",
+      "sizeBytes": 15130,
+      "sha256": "e2947b386fae7a7518fb0ec150bd762394fa92aa39d87eca1a53979ece759a07"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_room/form/v1.0.0/373144887744401408/page.js",
+      "sizeBytes": 27469,
+      "sha256": "1f07a5f9ecc9d30e47ac21397a3dc69fddb98d155b2b9a46571dd673d2a95c86"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_room/form/v1.0.0/373144887744401408/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_room/list/v1.0.0/373144887408857088/page.css",
+      "sizeBytes": 3559,
+      "sha256": "75775ffed773fd54d3b54198dc5d4302af7bfee3d8251dc162b5fce2ada5b3d8"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_room/list/v1.0.0/373144887408857088/page.js",
+      "sizeBytes": 53163,
+      "sha256": "658f5c8be1b33c671ec9b882ce98d25980be01612f28b26e5493d1dab153586e"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_room/list/v1.0.0/373144887408857088/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_round/form/v1.0.0/373145202543693824/page.css",
+      "sizeBytes": 15130,
+      "sha256": "3e87234e5024b18ab5bd9d433848978bf0d9d7c0a92cd4db20a421f82a5a7b37"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_round/form/v1.0.0/373145202543693824/page.js",
+      "sizeBytes": 28142,
+      "sha256": "903e19d21d7ea07d1a7d7f98dc803ffcca81c6a496e4b914746627d017cfc346"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_round/form/v1.0.0/373145202543693824/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_round/list/v1.0.0/373145202292035584/page.css",
+      "sizeBytes": 3559,
+      "sha256": "64e8603e0965b7d664cb875b476215fc643b8de8083b6059aabd5d04969a2538"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_round/list/v1.0.0/373145202292035584/page.js",
+      "sizeBytes": 51687,
+      "sha256": "5a57dfbd587551c457acf1f56b5ded46198e9fc856a14ddf6a684b96a320767f"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_round/list/v1.0.0/373145202292035584/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_round/workbench_373145378570244096/v1.0.0/373145378847068160/page.css",
+      "sizeBytes": 10423,
+      "sha256": "4aecd7fdd0e6d4869ccdce12bf2e4df7ca092caf37c3592c15fb25014314008b"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_round/workbench_373145378570244096/v1.0.0/373145378847068160/page.js",
+      "sizeBytes": 40139,
+      "sha256": "77358f5e00a815f145263ac64b720525dbfe1f05915d039f4c546cbb1c79e5d5"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_round/workbench_373145378570244096/v1.0.0/373145378847068160/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "97082b6a5e926849decf51b55acb7b38f2cd0cad2e60662ae12eb4b60aac0268"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_round/workbench_373145378570244096/v1.0.1/373149214986866688/page.css",
+      "sizeBytes": 10423,
+      "sha256": "4aecd7fdd0e6d4869ccdce12bf2e4df7ca092caf37c3592c15fb25014314008b"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_round/workbench_373145378570244096/v1.0.1/373149214986866688/page.js",
+      "sizeBytes": 40139,
+      "sha256": "77358f5e00a815f145263ac64b720525dbfe1f05915d039f4c546cbb1c79e5d5"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_round/workbench_373145378570244096/v1.0.1/373149214986866688/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "770c4b1aa4811f56533292255d764351bbbdacf2d13f22fa1f0ea155b9aad12b"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_round/wp_373145380440903680/v1.0.0/373145380814196736/page.css",
+      "sizeBytes": 6750,
+      "sha256": "8a0c442289c182c356163c53337569cc7367940f5f584947429f30811dce5149"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_round/wp_373145380440903680/v1.0.0/373145380814196736/page.js",
+      "sizeBytes": 69912,
+      "sha256": "99b25941945b8ed3831c7115f936138222c5a025ae7c9f0bc8df1ebd66c39057"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_round/wp_373145380440903680/v1.0.0/373145380814196736/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "cc097b30e2f67111b94b7ce2a99b67ac568d4213a0aa76dbbdc8752f37b5aa6f"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/form/v1.0.0/373145198781403136/page.css",
+      "sizeBytes": 15130,
+      "sha256": "1550a7853d42a5f46327a8b1b87fcbb036f16c2d16441c71eaa4d80c9616d3e0"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/form/v1.0.0/373145198781403136/page.js",
+      "sizeBytes": 31078,
+      "sha256": "fdf728336bf473406ca430480f966e5db99aa6516c39e7d3e0ed3cef83e4ae31"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/form/v1.0.0/373145198781403136/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_schedule_desk/v1.0.0/373146858584936448/page.css",
+      "sizeBytes": 10421,
+      "sha256": "5f746703e562ec0e2c9786af4d5f516e02605a11d0a22d63f4252f00ff59a17e"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_schedule_desk/v1.0.0/373146858584936448/page.js",
+      "sizeBytes": 33915,
+      "sha256": "8e1d700508159e4043b93e83248af5603e0dd3cde2020cf04ed388e167463be7"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_schedule_desk/v1.0.0/373146858584936448/remoteEntry.js",
+      "sizeBytes": 300,
+      "sha256": "3ee4b1b7b77f8c1c94d8c418777c6bb699a9f370c6f86562fb4f7ff678ca2deb"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.0/387964909264179200/page.css",
+      "sizeBytes": 10848,
+      "sha256": "956935c50ecd5ca2da4f063e0cd85e1fac9c04ae1bffe305fe14f91ff5c53adf"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.0/387964909264179200/page.js",
+      "sizeBytes": 28583,
+      "sha256": "d17d0cf682636508e4885623b0a91be0585a4808c86565a566b64ddc12a5f61d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.0/387964909264179200/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "4a210030e6f50231bbbcf3798cdbdbd6f57fc3c02276e2737d3a012597f3f321"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.1/387965183185784832/page.css",
+      "sizeBytes": 10935,
+      "sha256": "3a688e2a412795f23a3b36b8e27b31cdfab3bbfe4d0e648c8e6a48fa5ac6faca"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.1/387965183185784832/page.js",
+      "sizeBytes": 28735,
+      "sha256": "80a0a20e192a7d4e3a9f39043342a7f3d06b23e8c92d38cf86856233cc8c68bc"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.1/387965183185784832/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "43c1a73939ad8a85e710f062bd3beb9917b85196d01e6f6addfab880afb99c8c"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.2/387966823326420992/page.css",
+      "sizeBytes": 10978,
+      "sha256": "8f8004fb72ed1d740fdfd8bf46a8ec85a7c1cbaba0a622420d080381857b318f"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.2/387966823326420992/page.js",
+      "sizeBytes": 28735,
+      "sha256": "5c03066b95ea3bcce5d1ca99b9d98351b6a7df074238ab6fb4a624d69863f674"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.2/387966823326420992/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "3d2bc51b909ae9eadc629445412bf04af0deb76e367690c19200c7095704fdcd"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.3/387969616133099520/page.css",
+      "sizeBytes": 11437,
+      "sha256": "ec047dcf72cd9220eca83845c3588e050e357b6e4afce8997d6f6f13da54e87b"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.3/387969616133099520/page.js",
+      "sizeBytes": 32248,
+      "sha256": "ba7082c4fa4855a97279878b6b130581a8147d1ad99e9db11dc8c2bf7a920b7d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.3/387969616133099520/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "cde87a26994bc8412d6fa1d51cc6ac606edfea8325fa37ea388a72e0736b2faa"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.4/387969958732238848/page.css",
+      "sizeBytes": 11437,
+      "sha256": "0e6c25e90dd78b7eea35cec1b156f3ec8164a493c114d47215e9cd409229eb88"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.4/387969958732238848/page.js",
+      "sizeBytes": 32343,
+      "sha256": "2723be87feeff349b462bc03d65a8ba52bcfdd1b07c20decd2dae85da10696ca"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.4/387969958732238848/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "35a4ab9f1a00103f73bbc3ad8db8b11b62f03794f56f29f162817245b2e784e2"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.5/387970566382030848/page.css",
+      "sizeBytes": 11437,
+      "sha256": "ef0400563528f2c3d5759b2592eeeb9abdc7b122279016ded14fa329bf651163"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.5/387970566382030848/page.js",
+      "sizeBytes": 126704,
+      "sha256": "c1f9d4ce73b96965e070b7c0fe8bb52be1d37fcd96947e2d16bc4b938b112ae5"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.5/387970566382030848/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "fad74ba89b602ba527ae80ba36c42589b06962251db90db349bd191e3ca681d7"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.6/387971711288610816/page.css",
+      "sizeBytes": 11437,
+      "sha256": "bb111b11568446ae7a39b0c29e963584ecbbfb54bed716521b95809b76d1cb1e"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.6/387971711288610816/page.js",
+      "sizeBytes": 126710,
+      "sha256": "0f2af55ed5cb68384a4e1fe8c1e34337a0aad100a09f9ab200541f7fae8e417f"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.6/387971711288610816/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "920f5d4b947c0f5a72308b5d356fe280339ba5adc36ae2dec90d583511ed8dfd"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.7/387972652058415104/page.css",
+      "sizeBytes": 11638,
+      "sha256": "629702552a2d795cd7b1bd8596f0344d6558830443cd605a5d5084b4ae0ae2ab"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.7/387972652058415104/page.js",
+      "sizeBytes": 126791,
+      "sha256": "89b45a4ec5bc0f0bd07b5e316c9765b54d1aa595fc646cd1cdfa1a466ddc668f"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/jw_smart_schedule/v1.0.7/387972652058415104/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "bfc8a9b64cd07697756b7189d1a911439d18f8c29b7c43b6b81d666bd39ce9cb"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/list/v1.0.0/373145198437470208/page.css",
+      "sizeBytes": 3559,
+      "sha256": "42b1c7bb8403d1c602bb197ff8dbd88606d913f81520e7e56c3c097b05d05fd7"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/list/v1.0.0/373145198437470208/page.js",
+      "sizeBytes": 63901,
+      "sha256": "5789926b0ebc0bbefa05437f1720b3a1b55b7e7684e94097dcf9eb1940be74d6"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_schedule/list/v1.0.0/373145198437470208/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_score/form/v1.0.0/373145204733120512/page.css",
+      "sizeBytes": 15130,
+      "sha256": "7f19c703a19161a8e5ba5cfdf5a040fc77d58448c964d5c6d9dee04f42a4f3f4"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_score/form/v1.0.0/373145204733120512/page.js",
+      "sizeBytes": 29305,
+      "sha256": "be3cd2dade40c70d31b15d3737f0e21555e49957a34c598f94f9af874bf7edc6"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_score/form/v1.0.0/373145204733120512/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_score/jw_score_board/v1.0.0/373146861181210624/page.css",
+      "sizeBytes": 10421,
+      "sha256": "6bab32753a4d3187cff51e72dca9b9756ea3048666c68cb6048bb6617c10072d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_score/jw_score_board/v1.0.0/373146861181210624/page.js",
+      "sizeBytes": 34174,
+      "sha256": "6b23274996519edccd76769601f96b208ad00eddd7c3ad59be269150a7bf4c5f"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_score/jw_score_board/v1.0.0/373146861181210624/remoteEntry.js",
+      "sizeBytes": 298,
+      "sha256": "4d465027df77b33594695a5b85f6c11656a7a0aa1d2edde4ad58a6cee479c90a"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_score/list/v1.0.0/373145204422742016/page.css",
+      "sizeBytes": 3559,
+      "sha256": "211f60846dcd952b19f3b9f559bb14e205bea99afbc6a0cf94e9445c832a48e4"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_score/list/v1.0.0/373145204422742016/page.js",
+      "sizeBytes": 44233,
+      "sha256": "cacd1407cc61ecf1674662116156f57109abb87527bb9516f691fcef854ab891"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_score/list/v1.0.0/373145204422742016/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/form/v1.0.0/373144876679827456/page.css",
+      "sizeBytes": 15130,
+      "sha256": "68c9b1866787bf7bcf06a7ea59037247897644feb61c25f71c1ed99d4acb61ab"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/form/v1.0.0/373144876679827456/page.js",
+      "sizeBytes": 43100,
+      "sha256": "21846bd5a21e85f0083d52782a7770e3909b813baab8b3eff84674ff21bdfb77"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/form/v1.0.0/373144876679827456/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/jw_student_board/v1.0.0/373146857112735744/page.css",
+      "sizeBytes": 10421,
+      "sha256": "0c92fae9a1e754bec98a4a5de79e4101bd250e44b71c572d411d67572fc89fea"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/jw_student_board/v1.0.0/373146857112735744/page.js",
+      "sizeBytes": 34843,
+      "sha256": "6b146c711b0e794b5b61c71f3c231d5953f26dc859d18381d8538c6663596ae5"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/jw_student_board/v1.0.0/373146857112735744/remoteEntry.js",
+      "sizeBytes": 300,
+      "sha256": "51112601f2618a1107ab373e1411d3dcb625d698ab398ed7a13fe27c5b7d89d0"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/jw_student_desk/v1.0.0/373146856022216704/page.css",
+      "sizeBytes": 10421,
+      "sha256": "ea0fa4944fc5005140e50e963a267ed1739915d03b97eee750c85dd257aad426"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/jw_student_desk/v1.0.0/373146856022216704/page.js",
+      "sizeBytes": 34516,
+      "sha256": "ce2bb60e73675567ffe0c5f5c195e986c2ff30e63def4cfc2fddec0860ea8655"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/jw_student_desk/v1.0.0/373146856022216704/remoteEntry.js",
+      "sizeBytes": 299,
+      "sha256": "3c71a7167bac61661d676a6763e583a3f6980dca0fa7ecdb014b96cdd295b7ad"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/list/v1.0.0/373144876382031872/page.css",
+      "sizeBytes": 3559,
+      "sha256": "a36418161e2b69ed8feed13518932bd5c6a19ca0b49f144e00ec6e714447797b"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/list/v1.0.0/373144876382031872/page.js",
+      "sizeBytes": 62560,
+      "sha256": "ac23f1c162ea189cc045341cc1407474be29c63551668cb3f87d19fa9d63ae71"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/list/v1.0.0/373144876382031872/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/workbench_373145371720945664/v1.0.0/373145372043907072/page.css",
+      "sizeBytes": 10423,
+      "sha256": "fb35a5793381ded7a7388ade2acfcc3a2189c72f6eaa778198bea7ed53bb372d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/workbench_373145371720945664/v1.0.0/373145372043907072/page.js",
+      "sizeBytes": 43382,
+      "sha256": "4226099ea8d3bf1be426f2b7512253a30e88b89dfb61f61e4305f947292b643d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/workbench_373145371720945664/v1.0.0/373145372043907072/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "f9fa69cb3b9b4a0658bc90287c700460eba6d7e6c0ad78dee154d6f3ebf86d9b"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/workbench_373145371720945664/v1.0.1/373149142064697344/page.css",
+      "sizeBytes": 10423,
+      "sha256": "fb35a5793381ded7a7388ade2acfcc3a2189c72f6eaa778198bea7ed53bb372d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/workbench_373145371720945664/v1.0.1/373149142064697344/page.js",
+      "sizeBytes": 43382,
+      "sha256": "4226099ea8d3bf1be426f2b7512253a30e88b89dfb61f61e4305f947292b643d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/workbench_373145371720945664/v1.0.1/373149142064697344/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "484181ca04279868f222a71eb6627496593e53011a26b34f0a61c3ace8e0b435"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/wp_373145373792931840/v1.0.0/373145374199779328/page.css",
+      "sizeBytes": 6750,
+      "sha256": "85922b7fbf330bfeb8bc6c1392f02e53d5285ed826d458c731776ac891984a29"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/wp_373145373792931840/v1.0.0/373145374199779328/page.js",
+      "sizeBytes": 72324,
+      "sha256": "e4d50f1b8f0ab22c6acf0f1968d745990d7435c46bc789a50151a793d1f519dd"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student/wp_373145373792931840/v1.0.0/373145374199779328/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "81467cf0c560ffc6a89832d2bac2edc84726f709a9ca6a40007f79f3fa4d44c9"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student_change/form/v1.0.0/373144877782929408/page.css",
+      "sizeBytes": 16127,
+      "sha256": "3f416c997605cb933a1f3660e19d1638d2069dc47d89920dd05a191a27253da2"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student_change/form/v1.0.0/373144877782929408/page.js",
+      "sizeBytes": 58721,
+      "sha256": "43a5d2b9e59c5e7dd7db87bfa031933be9bd9b45ef49652fa041d46adb1aba16"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student_change/form/v1.0.0/373144877782929408/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student_change/jw_change_audit/v1.0.0/373146857959985152/page.css",
+      "sizeBytes": 10421,
+      "sha256": "8f6d2ca740144d2f875951bebb27fc8f1a9314edfdeba0e487a9355dcbba9e00"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student_change/jw_change_audit/v1.0.0/373146857959985152/page.js",
+      "sizeBytes": 34265,
+      "sha256": "20f153f13406b9f16ff5c26b0381fb4caa0b32a4d8da706ae1d375488f49adbe"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student_change/jw_change_audit/v1.0.0/373146857959985152/remoteEntry.js",
+      "sizeBytes": 299,
+      "sha256": "1c05727e97a2a2292fb8cf3bbbfde07af2a80b69abb4fe340e72663f6e40784c"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student_change/list/v1.0.0/373144877497716736/page.css",
+      "sizeBytes": 3559,
+      "sha256": "3f540f2fde2d5ba56fa5976112490c1cb04a80a96dde0c688966bcdd21a93498"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student_change/list/v1.0.0/373144877497716736/page.js",
+      "sizeBytes": 58145,
+      "sha256": "b0ca2a286d48f3c45f18e9f8c2fb8ea02704bbc9aae42d09310755a13cced5b4"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_student_change/list/v1.0.0/373144877497716736/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_supervise/form/v1.0.0/373145222345003008/page.css",
+      "sizeBytes": 15130,
+      "sha256": "79e46e2b4b614b883f394062f7adc8b6c1ac87a91ffc3613453c7f6c47887073"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_supervise/form/v1.0.0/373145222345003008/page.js",
+      "sizeBytes": 27278,
+      "sha256": "7446d6f6d835ff828a5689608fe75261116392d6af7bdf623a9d463929c36a03"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_supervise/form/v1.0.0/373145222345003008/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_supervise/jw_supervise_desk/v1.0.0/373146865094496256/page.css",
+      "sizeBytes": 10421,
+      "sha256": "e5aa9eafc7db03b709aeeee786c7b2e260867bf822aeaa5d55135abd84fcc755"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_supervise/jw_supervise_desk/v1.0.0/373146865094496256/page.js",
+      "sizeBytes": 33982,
+      "sha256": "f0e62d01194329640eeef9cd41a048488186e0201695c061056f774e175ccb42"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_supervise/jw_supervise_desk/v1.0.0/373146865094496256/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "f3ee38181aaa672337096bd7e6cf601d9cf389ddb9243be868958a4c3781282d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_supervise/list/v1.0.0/373145217907429376/page.css",
+      "sizeBytes": 3559,
+      "sha256": "2db206aacf13566db40b868ebd43040da3b6d8ef5dcde995c2c70513b648fc62"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_supervise/list/v1.0.0/373145217907429376/page.js",
+      "sizeBytes": 47363,
+      "sha256": "9b359d098e2f3451194c8dbb528d3cd275554fa52aacce098310dfd2f7f41acb"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_supervise/list/v1.0.0/373145217907429376/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_teacher/form/v1.0.0/373144878810533888/page.css",
+      "sizeBytes": 15130,
+      "sha256": "ed5d4d3a5f0b1f48fd08d28c8469cbb513d2ddee0d52c3f06ae7b6f965abad46"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_teacher/form/v1.0.0/373144878810533888/page.js",
+      "sizeBytes": 31134,
+      "sha256": "ba2b8577af32b8213883f720f675d2912193b6304f55b4a4220f6840ec1a0b62"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_teacher/form/v1.0.0/373144878810533888/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_teacher/list/v1.0.0/373144878554681344/page.css",
+      "sizeBytes": 3559,
+      "sha256": "bc589d1dfb8b21fd3578331d22fbfbf7cd699cc6b105b1c753b80ad9fad58cac"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_teacher/list/v1.0.0/373144878554681344/page.js",
+      "sizeBytes": 52151,
+      "sha256": "d332c6450a6328f9fd2cf10c15253b4ae89f9d621efd79f96714aa986b6a1470"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_teacher/list/v1.0.0/373144878554681344/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_warning/form/v1.0.0/373145208034037760/page.css",
+      "sizeBytes": 15130,
+      "sha256": "2c7f4db1422850dbff22b13d41b194cc34a911b21cfe26d11748b97a1829cf89"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_warning/form/v1.0.0/373145208034037760/page.js",
+      "sizeBytes": 27992,
+      "sha256": "7953baea8a61ac139ff3150ee19e5cc71846fcf89d09670e67b7f1d838a68ea5"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_warning/form/v1.0.0/373145208034037760/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_warning/list/v1.0.0/373145207786573824/page.css",
+      "sizeBytes": 3559,
+      "sha256": "6ffb3f040b4febf7bf228f6e2e0068bef1b1669bb450d3060f2acd8ba890f353"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_warning/list/v1.0.0/373145207786573824/page.js",
+      "sizeBytes": 51696,
+      "sha256": "39b08c33e2da5445019afeea589e80f3a7c60a02c4e4df09d174a129dab8927d"
+    },
+    {
+      "path": "frontend/modules/dajkla/lc_jw_warning/list/v1.0.0/373145207786573824/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_adjust/form/v1.0.0/373147553451085824/page.css",
+      "sizeBytes": 8063,
+      "sha256": "62247a0f09d4aed8f1af315b68bf9b9c1bb33219c357ab5465acf2fcf177682c"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_adjust/form/v1.0.0/373147553451085824/page.js",
+      "sizeBytes": 20146,
+      "sha256": "01888b786b0da14c4a91822f07805fb711aafe26488a2ccea4f6095caab18394"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_adjust/form/v1.0.0/373147553451085824/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_adjust/jw_adjust_audit/v1.0.0/373146929246375936/page.css",
+      "sizeBytes": 6744,
+      "sha256": "a9924890e5fb18003db671f28019a683d67c4713195e2ffcc434873f13afe110"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_adjust/jw_adjust_audit/v1.0.0/373146929246375936/page.js",
+      "sizeBytes": 24650,
+      "sha256": "ad4f8794f78b3307a6d2401a2c70cddf798d9d52ecfc17593f8fcdf80f3473a1"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_adjust/jw_adjust_audit/v1.0.0/373146929246375936/remoteEntry.js",
+      "sizeBytes": 299,
+      "sha256": "c817cae155b9df2b86cd82c51fe2c5e4637243eed06165a65bb5c8193239d3ed"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_adjust/list/v1.0.0/373147553107152896/page.css",
+      "sizeBytes": 5666,
+      "sha256": "0eeb7cd3e04f0fc5ce2b4dfc9b9d4ac57f5109a2793e3c15e9503c441b9650e6"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_adjust/list/v1.0.0/373147553107152896/page.js",
+      "sizeBytes": 22050,
+      "sha256": "67efa121fbdc74e3efaa3cc7b36722e70b2a99215d809db99eebb68a2f921f56"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_adjust/list/v1.0.0/373147553107152896/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_booking/form/v1.0.0/373147591690555392/page.css",
+      "sizeBytes": 8063,
+      "sha256": "9b6d4556d7ff1c61db73338846caafedd48152e87b5f6422881528983767fc3a"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_booking/form/v1.0.0/373147591690555392/page.js",
+      "sizeBytes": 21565,
+      "sha256": "3ce72b67405645fe67394fb05a000f11c412d25c07912c44d69f323863b0eeca"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_booking/form/v1.0.0/373147591690555392/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_booking/list/v1.0.0/373147591304679424/page.css",
+      "sizeBytes": 5666,
+      "sha256": "a191b6e22708b6e9af017fcdd4a1181389166fda7f42c645397987f2693a6e20"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_booking/list/v1.0.0/373147591304679424/page.js",
+      "sizeBytes": 24264,
+      "sha256": "aa50acfbcc6fe52a0fd998ae115491ce81c350d479e0f4fae23783539ede3a28"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_booking/list/v1.0.0/373147591304679424/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_borrow/form/v1.0.0/373147554386415616/page.css",
+      "sizeBytes": 8063,
+      "sha256": "37219afb05ff1e3a14de9125d82e4efe4eaf0bc824b379d6d640933a0374fb30"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_borrow/form/v1.0.0/373147554386415616/page.js",
+      "sizeBytes": 16816,
+      "sha256": "5de286b805f2f1ab6a75a1c48b34acd2dc843b3e990aabe177f10616845b93cf"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_borrow/form/v1.0.0/373147554386415616/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_borrow/list/v1.0.0/373147554000539648/page.css",
+      "sizeBytes": 5666,
+      "sha256": "0306613b839ae3915ab20c0b6658be241b3ba0b41a8a634dd30346195237bb99"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_borrow/list/v1.0.0/373147554000539648/page.js",
+      "sizeBytes": 14068,
+      "sha256": "da3902f9dcb51acb9821451fd43e96d964f9765dba9a0aed6459ba9b9c6cae8f"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_borrow/list/v1.0.0/373147554000539648/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_certificate/form/v1.0.0/373147572811993088/page.css",
+      "sizeBytes": 8063,
+      "sha256": "f1bdbff83f2d99eaf2d1fb73d7997f45fb31b5849cff14f3ddb2021980e1c890"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_certificate/form/v1.0.0/373147572811993088/page.js",
+      "sizeBytes": 21173,
+      "sha256": "1803d47a79e658fe087abf917ba78698122b531eafd6db96e45694a830116635"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_certificate/form/v1.0.0/373147572811993088/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_certificate/list/v1.0.0/373147572409339904/page.css",
+      "sizeBytes": 5666,
+      "sha256": "e2a3810699b8009d3fc4c3c216c7a58c54a0f18ad6613677c239341d01ecf59b"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_certificate/list/v1.0.0/373147572409339904/page.js",
+      "sizeBytes": 23031,
+      "sha256": "c65245bdc1eb70f3b22834f14e577fdc5cc80ef2444a21b5fd791b6420bb3612"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_certificate/list/v1.0.0/373147572409339904/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_class/form/v1.0.0/373147493438984192/page.css",
+      "sizeBytes": 8063,
+      "sha256": "2942d299997eb867b7c88b6ddea15bb76c1fea48534d60ced525f4fb1b9b4572"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_class/form/v1.0.0/373147493438984192/page.js",
+      "sizeBytes": 22062,
+      "sha256": "19eac51a6b0e55bdf2288eeab18a3a98f99ab4d356a48992c2e731574b2c1a50"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_class/form/v1.0.0/373147493438984192/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_class/list/v1.0.0/373147492155527168/page.css",
+      "sizeBytes": 5666,
+      "sha256": "b70909bd5cbb581320ee1425d0f6ad5ab2fee7d1976b3fe971c138901488a9f4"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_class/list/v1.0.0/373147492155527168/page.js",
+      "sizeBytes": 23979,
+      "sha256": "3cc3e12fe574d73c728a3fd39e14b8cf8f8c6216bdcd9c779b5f96aced8ddda6"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_class/list/v1.0.0/373147492155527168/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_course/form/v1.0.0/373147500015652864/page.css",
+      "sizeBytes": 8063,
+      "sha256": "9ec3dd02fca36809ebe3c15955032caadee71c08d0b80d2e20986fa215a8099e"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_course/form/v1.0.0/373147500015652864/page.js",
+      "sizeBytes": 23784,
+      "sha256": "e26386ab7c477d28265a135e90efc1bc328579abcdb14197df42aafeaed2cb07"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_course/form/v1.0.0/373147500015652864/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_course/list/v1.0.0/373147499357147136/page.css",
+      "sizeBytes": 5666,
+      "sha256": "c6e9a04f88d679185c0b73d6795eb6fdcec3221de9ae160a8e2d8dad5f5883f5"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_course/list/v1.0.0/373147499357147136/page.js",
+      "sizeBytes": 23510,
+      "sha256": "01d7a3d23985db98fcd132cc065ba71f94d78830ef9faa9652a4145853e81b82"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_course/list/v1.0.0/373147499357147136/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_credit/form/v1.0.0/373147559440551936/page.css",
+      "sizeBytes": 8063,
+      "sha256": "c8ecf6d531ee6d153abff7b7bd67c0ee2f55b403a73ed7ffc8fc4e976aa99b25"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_credit/form/v1.0.0/373147559440551936/page.js",
+      "sizeBytes": 23221,
+      "sha256": "53e21fa0eb24642537ac60422c83b554f0acdfbe00090a6e2c2bbe330ebc0a8c"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_credit/form/v1.0.0/373147559440551936/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_credit/list/v1.0.0/373147559079841792/page.css",
+      "sizeBytes": 5666,
+      "sha256": "a76f6b601e1bd280fd746c06564da308269889aa3116c9a6c93dd538055a02b6"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_credit/list/v1.0.0/373147559079841792/page.js",
+      "sizeBytes": 22303,
+      "sha256": "c159695afac24db1ee6daf1b093266515d2b78b7bbf43788c960f963ba057509"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_credit/list/v1.0.0/373147559079841792/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_degree/form/v1.0.0/373147571755028480/page.css",
+      "sizeBytes": 8063,
+      "sha256": "ddd8ab6edc7b010a3966c0a7d319f7497923d88d30cdd1e38f9fb7df0512d2c7"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_degree/form/v1.0.0/373147571755028480/page.js",
+      "sizeBytes": 19556,
+      "sha256": "93d276dcd578979ff57af4bee9c0d179862094d99835215bff98a253e6233cb7"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_degree/form/v1.0.0/373147571755028480/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_degree/list/v1.0.0/373147571398512640/page.css",
+      "sizeBytes": 5666,
+      "sha256": "cf087b81eaa0d0c8fab0ba985fbda0b397b61098733034b0e2cbb08629fb51cc"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_degree/list/v1.0.0/373147571398512640/page.js",
+      "sizeBytes": 22124,
+      "sha256": "685c9bfe5ed90d3f77f82f5545488f7aca7ed8921db8f11ffe2efc59136a8e0f"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_degree/list/v1.0.0/373147571398512640/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_develop/form/v1.0.0/373147578713378816/page.css",
+      "sizeBytes": 8063,
+      "sha256": "f97ab0f0ff344655d04cf4d379d42637e9ed1f955e53a16ca22dd176f0874298"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_develop/form/v1.0.0/373147578713378816/page.js",
+      "sizeBytes": 21200,
+      "sha256": "7752ba61fe9af0ff74ae11220247ced34f8c4095e310a081d5d3b7f161a387a1"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_develop/form/v1.0.0/373147578713378816/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_develop/list/v1.0.0/373147578289754112/page.css",
+      "sizeBytes": 5666,
+      "sha256": "d8ffbab4d4d7d74f7e85e77e0f6c7aeaca1c45df11868c3daec251885134cbf5"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_develop/list/v1.0.0/373147578289754112/page.js",
+      "sizeBytes": 21084,
+      "sha256": "e4f3802ff261c8c1a613f805e6014b193370e4301b81f1bd3047f9dabadeb5ac"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_develop/list/v1.0.0/373147578289754112/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_enroll/form/v1.0.0/373147556701671424/page.css",
+      "sizeBytes": 8063,
+      "sha256": "4db5ca04550340650a61b91e3135cdfaac7ceedc1c8bf40427f7484074526862"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_enroll/form/v1.0.0/373147556701671424/page.js",
+      "sizeBytes": 19240,
+      "sha256": "b9272f8c3a03bcc0b9b4e3ef0087f1bb6276a5320ae630b017bcd7f1fb13e754"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_enroll/form/v1.0.0/373147556701671424/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_enroll/jw_enroll_desk/v1.0.0/373146929737109504/page.css",
+      "sizeBytes": 6744,
+      "sha256": "73c39a237ff6fa685fd8042e8b1eb63385923042da966607ac56a0d61718e804"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_enroll/jw_enroll_desk/v1.0.0/373146929737109504/page.js",
+      "sizeBytes": 24345,
+      "sha256": "32bcc21229d45781dc822a8a785779b203d86ed9cc275666ed77491ca8cd6866"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_enroll/jw_enroll_desk/v1.0.0/373146929737109504/remoteEntry.js",
+      "sizeBytes": 298,
+      "sha256": "08b01aef67ba8cee8eb4016d25c2547d5199cddeabd408c284c723b39c8b0e56"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_enroll/list/v1.0.0/373147556299018240/page.css",
+      "sizeBytes": 5666,
+      "sha256": "0110e7156aa151606d7ae21237994013f10573bd544290bae5babf88a727e231"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_enroll/list/v1.0.0/373147556299018240/page.js",
+      "sizeBytes": 20844,
+      "sha256": "5b4d7aa6383b7532b7620c64272e78d3557105d9fa8667310364b7d2e47aba73"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_enroll/list/v1.0.0/373147556299018240/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval/form/v1.0.0/373147575349547008/page.css",
+      "sizeBytes": 8063,
+      "sha256": "7f3481cc06b22d0d379ca7613afac9dec83571e1ec345496dcb700d9aa952260"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval/form/v1.0.0/373147575349547008/page.js",
+      "sizeBytes": 18849,
+      "sha256": "00f4ad411536a98ff02c3e09dcc3b7a9002ba50c4aacbf7a689d45555fe52e54"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval/form/v1.0.0/373147575349547008/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval/jw_eval_board/v1.0.0/373146932719259648/page.css",
+      "sizeBytes": 6744,
+      "sha256": "b8c596af97738b5cac7c06c33316d04c0608c9fa8c2fc688fbe93ed38c08c46a"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval/jw_eval_board/v1.0.0/373146932719259648/page.js",
+      "sizeBytes": 24593,
+      "sha256": "02fb8b3860acc1fd310c0eb781c392631eb642b9ca0c545ff8ab5400010e2c68"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval/jw_eval_board/v1.0.0/373146932719259648/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "370116f4668d5b9ce7fa9a18555be2ffdb285cc06acc93699cd4e745c4ad4513"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval/list/v1.0.0/373147574967865344/page.css",
+      "sizeBytes": 5666,
+      "sha256": "7c1f4da2b3420b0726f717a7013b0975a01121cd390e8586f3e8612faa6afd75"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval/list/v1.0.0/373147574967865344/page.js",
+      "sizeBytes": 12978,
+      "sha256": "47dff3d6334e92256916d6ef9cc72ee6e54a9931cd70898600a7f98d31ed40f7"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval/list/v1.0.0/373147574967865344/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval_task/form/v1.0.0/373147574259027968/page.css",
+      "sizeBytes": 8063,
+      "sha256": "df6cb487ac62b3edf2143f3e0f5aa74384d6c7326d3502450988abd11da96dfc"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval_task/form/v1.0.0/373147574259027968/page.js",
+      "sizeBytes": 19726,
+      "sha256": "09ca01cbc63cbbe6f3e360d49550bda25893cc93c87f37d971bd4ec7370d63e6"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval_task/form/v1.0.0/373147574259027968/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval_task/list/v1.0.0/373147573822820352/page.css",
+      "sizeBytes": 5666,
+      "sha256": "b56a2cbe3a5f028d1c9907fa54eeea9a5b76d3b9c6abb90e4a765b8e5e6eda05"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval_task/list/v1.0.0/373147573822820352/page.js",
+      "sizeBytes": 20837,
+      "sha256": "9473220f3e0afdc2a191ff8399be1c780fc81a2cfc2fb172b4392287cf0848fb"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval_task/list/v1.0.0/373147573822820352/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval_task/workbench_373145384970752000/v1.0.0/373145495717154816/page.css",
+      "sizeBytes": 6159,
+      "sha256": "20267a19279a100c2b300b773d02860e25dddcec862b81b7cfe32a29901283ba"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval_task/workbench_373145384970752000/v1.0.0/373145495717154816/page.js",
+      "sizeBytes": 54282,
+      "sha256": "5396d35559e9d45a3a512d2514a5964ff196ebc977a02c2012a33cd3a1fecdf5"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval_task/workbench_373145384970752000/v1.0.0/373145495717154816/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "92c78361e4c0c5424e8077bfaea33602dd94fd1d7f7b9bbdbc33f857e85243ad"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval_task/workbench_373145384970752000/v1.0.1/373149272692101120/page.css",
+      "sizeBytes": 6159,
+      "sha256": "20267a19279a100c2b300b773d02860e25dddcec862b81b7cfe32a29901283ba"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval_task/workbench_373145384970752000/v1.0.1/373149272692101120/page.js",
+      "sizeBytes": 54282,
+      "sha256": "5396d35559e9d45a3a512d2514a5964ff196ebc977a02c2012a33cd3a1fecdf5"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval_task/workbench_373145384970752000/v1.0.1/373149272692101120/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "3b0bc06be82f2768fbaf147ee96c37948417ba3f1f10ce5829c1e2bba2d2e47a"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval_task/wp_373145386795274240/v1.0.0/373145496807673856/page.css",
+      "sizeBytes": 7222,
+      "sha256": "8a7ccf2751905c2fbe130ba2d908fb795edc2423d8a71d2bc5046b2a9bab0abe"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval_task/wp_373145386795274240/v1.0.0/373145496807673856/page.js",
+      "sizeBytes": 54321,
+      "sha256": "d3e523dc7eace7091be2dcd8a2fbd6f609a27d98fd4c4318394b724dc048e909"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_eval_task/wp_373145386795274240/v1.0.0/373145496807673856/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "47c1b1f212dfa6956cfa24433432dca4eca23223631fcf360772fdc7f42d18d8"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/form/v1.0.0/373147567594278912/page.css",
+      "sizeBytes": 8063,
+      "sha256": "2f568e25996865aed090686cebc2088d75e3ac8975e98672ff9d354e607b9a33"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/form/v1.0.0/373147567594278912/page.js",
+      "sizeBytes": 22623,
+      "sha256": "6f72565479f7a9d599cafafec5fc99259902837440e3c9f0fa099bbec4d8e527"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/form/v1.0.0/373147567594278912/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/jw_exam_board/v1.0.0/373146932211748864/page.css",
+      "sizeBytes": 6744,
+      "sha256": "bc66449da2fa629b3eea4287540410ea79354aead2ad036c9311ecd97acdc484"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/jw_exam_board/v1.0.0/373146932211748864/page.js",
+      "sizeBytes": 24910,
+      "sha256": "8a247e9c62af6a68ddc0f53dab5a70369379ffb2a9ec5d4a2345fefea38ea093"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/jw_exam_board/v1.0.0/373146932211748864/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "ade4855a96766e050f106fe7568250d99423119acb6db0a8b87d4f046220c0d8"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/jw_exam_desk/v1.0.0/373146931209310208/page.css",
+      "sizeBytes": 6744,
+      "sha256": "9e00832ce0c2d09cb295a266cbd2b0903f8fd7bb217471c3be37d643ba8bcb3f"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/jw_exam_desk/v1.0.0/373146931209310208/page.js",
+      "sizeBytes": 24771,
+      "sha256": "c88f9fb7858e38cc99bfc227be774e39d8f379cdec4ae87386d44e55e2e794b2"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/jw_exam_desk/v1.0.0/373146931209310208/remoteEntry.js",
+      "sizeBytes": 296,
+      "sha256": "d325746c5f9e02b17d31c148e1a26ecf86a0c715260f05bd0e4d8a16f9b0022e"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/list/v1.0.0/373147565438406656/page.css",
+      "sizeBytes": 5666,
+      "sha256": "e5eedd02eb6aa8f5810425bd633428284d9828454d77d6637f32b75be41034ad"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/list/v1.0.0/373147565438406656/page.js",
+      "sizeBytes": 22828,
+      "sha256": "d9bf0cc71697d6a18ae5a387fda64590b1c7e368de8a3a2d5cde1efc706a7f4a"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/list/v1.0.0/373147565438406656/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/workbench_373145381845995521/v1.0.0/373145488477786112/page.css",
+      "sizeBytes": 6159,
+      "sha256": "c4a2c73a2a7ff2c2b3ef89977a954bf70fbf4de894fd522fafc0df0a412e1e39"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/workbench_373145381845995521/v1.0.0/373145488477786112/page.js",
+      "sizeBytes": 53964,
+      "sha256": "dca341aa5718f02d8a27b1e1c4bcf980b2838e1ed47cd0ced9e06b94982eb4db"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/workbench_373145381845995521/v1.0.0/373145488477786112/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "eec65ee2042f25522e44fe34a2de12bc83114c0a863fbce14e91f96cdc8cbb61"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/workbench_373145381845995521/v1.0.1/373149251322122240/page.css",
+      "sizeBytes": 6159,
+      "sha256": "c4a2c73a2a7ff2c2b3ef89977a954bf70fbf4de894fd522fafc0df0a412e1e39"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/workbench_373145381845995521/v1.0.1/373149251322122240/page.js",
+      "sizeBytes": 53964,
+      "sha256": "dca341aa5718f02d8a27b1e1c4bcf980b2838e1ed47cd0ced9e06b94982eb4db"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/workbench_373145381845995521/v1.0.1/373149251322122240/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "c4c213ae5727a7cd83760552e50878edf084cae2e17afa8008c81dbd2a06cfb6"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/wp_373145383645351936/v1.0.0/373145489446670336/page.css",
+      "sizeBytes": 7222,
+      "sha256": "e79f313dabf8725a8780b5f33c9b716abd8717ce71d06fcc4b7837d153875541"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/wp_373145383645351936/v1.0.0/373145489446670336/page.js",
+      "sizeBytes": 53693,
+      "sha256": "fecf328aa7b1eb635dbc69a12aa0b60f2e29658eb06986c2c9e9750ababcb2dd"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_exam/wp_373145383645351936/v1.0.0/373145489446670336/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "18643a8d2ceea05e61a04f6f095dd9375f05051343193a51cb85e80ebe2ea677"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_faq/form/v1.0.0/373147590709088256/page.css",
+      "sizeBytes": 8063,
+      "sha256": "3ba3288e448b9155e380f675d3cd7feb423302c15a307b8e7900012b55a77855"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_faq/form/v1.0.0/373147590709088256/page.js",
+      "sizeBytes": 20811,
+      "sha256": "7c5a47d932a47ac7dc0de7a54e4aefb71037931acd33f694c90616e56ee96569"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_faq/form/v1.0.0/373147590709088256/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_faq/list/v1.0.0/373147590310629376/page.css",
+      "sizeBytes": 5666,
+      "sha256": "b6e754687f22469eb75f74dda2e5e6b557466f8665aae174cdacf1dd88e4a578"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_faq/list/v1.0.0/373147590310629376/page.js",
+      "sizeBytes": 20945,
+      "sha256": "64364c47e14f89826667bd2f84a936797f12b7a6b68a0731521c3d5b54cffa60"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_faq/list/v1.0.0/373147590310629376/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_graduate/form/v1.0.0/373147570811310080/page.css",
+      "sizeBytes": 8063,
+      "sha256": "07eb83e6a07c5fefa949f80dd69bb10b54cec3b2f95d8651b5094c0afc082e9d"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_graduate/form/v1.0.0/373147570811310080/page.js",
+      "sizeBytes": 22543,
+      "sha256": "44a236936d7a7c00694f2e2431c618462a201b7bf6fcf82aef0ceaa9bea5d182"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_graduate/form/v1.0.0/373147570811310080/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_graduate/jw_graduate_audit/v1.0.0/373146931679072256/page.css",
+      "sizeBytes": 6744,
+      "sha256": "e82f1a7503364e501f47f8a45e55e7616b2c8dfdfa48eee40186c8b783319538"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_graduate/jw_graduate_audit/v1.0.0/373146931679072256/page.js",
+      "sizeBytes": 24725,
+      "sha256": "d53e3193e6572997fe9ea6747ca28d56eb8aba1dc9fd2f7ab65ff9ce15a5403d"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_graduate/jw_graduate_audit/v1.0.0/373146931679072256/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "5d20e7b8503a5e53b76f9636d69d419125c7337d1e37fe4ee301a23a2709b04c"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_graduate/list/v1.0.0/373147570391879680/page.css",
+      "sizeBytes": 5666,
+      "sha256": "e57056547451310bcac47a2527b93dc937f817e31bf00535a87e38b8fa55b4dc"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_graduate/list/v1.0.0/373147570391879680/page.js",
+      "sizeBytes": 23975,
+      "sha256": "a326690322db079c7caa8d60291de558215703a35585458f31e3bf2ecafb81e4"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_graduate/list/v1.0.0/373147570391879680/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_guide/form/v1.0.0/373147588104425472/page.css",
+      "sizeBytes": 8063,
+      "sha256": "2c169374d7da9c9075a404a616ce0fce953d4afdd1b77b82233c68551c4b2fd2"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_guide/form/v1.0.0/373147588104425472/page.js",
+      "sizeBytes": 21180,
+      "sha256": "a23678f52370889a80dac7cce301450f77dbb7879dec071d87f3b91d7b29720e"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_guide/form/v1.0.0/373147588104425472/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_guide/list/v1.0.0/373147581733277696/page.css",
+      "sizeBytes": 5666,
+      "sha256": "7bd48beb4cecc34b0a7706e896822d04b65a447975b33cc47733002b94af9c81"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_guide/list/v1.0.0/373147581733277696/page.js",
+      "sizeBytes": 20863,
+      "sha256": "0b8dcce222618caaf9f172565a8ab84a93845f0f0c892b3ce44d8b87be0e2421"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_guide/list/v1.0.0/373147581733277696/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_inspect/form/v1.0.0/373147577723523072/page.css",
+      "sizeBytes": 8063,
+      "sha256": "69c29c6deb363eb22a4afe6f527aea528e487b6d46a506962f82c2115dedc71f"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_inspect/form/v1.0.0/373147577723523072/page.js",
+      "sizeBytes": 21109,
+      "sha256": "e4e553b1658d2fe09423778c0809fbcaabc91b6cd56f1bcf7ac4877e822df382"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_inspect/form/v1.0.0/373147577723523072/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_inspect/list/v1.0.0/373147577287315456/page.css",
+      "sizeBytes": 5666,
+      "sha256": "ce41e296672fa753ac87c0e2b92cd89ef5b5790f0de3b10c73a2824ea39a988e"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_inspect/list/v1.0.0/373147577287315456/page.js",
+      "sizeBytes": 23000,
+      "sha256": "5600b179ce26f83ec83403191052434a6977ecd8caa629cb9ec05c7cf201d3dd"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_inspect/list/v1.0.0/373147577287315456/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_invigilate/form/v1.0.0/373147568839987200/page.css",
+      "sizeBytes": 8063,
+      "sha256": "3df52be1b961b47d76ac511c50336f2bcf9c3819244531a215db4276ca01f20f"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_invigilate/form/v1.0.0/373147568839987200/page.js",
+      "sizeBytes": 18314,
+      "sha256": "4c57e5bcb0f59109b6bca427d5d83c46a4c1b59f2a4e0256e6a563edf4fd87fc"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_invigilate/form/v1.0.0/373147568839987200/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_invigilate/list/v1.0.0/373147568424751104/page.css",
+      "sizeBytes": 5666,
+      "sha256": "3c5ecf3c66f3315752fdf7394e5f3e89aa8d87e0980aa330801e8f04c1a0f1eb"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_invigilate/list/v1.0.0/373147568424751104/page.js",
+      "sizeBytes": 20841,
+      "sha256": "55d87806bddbd81ef0ff290f60c8502fbca83ce155368a29ec3424e5855cc911"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_invigilate/list/v1.0.0/373147568424751104/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/form/v1.0.0/373147581120909312/page.css",
+      "sizeBytes": 8063,
+      "sha256": "58ec109a9bac95f22636b5e57bd55530f1a135f77f8abf104df77e3407be4ca6"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/form/v1.0.0/373147581120909312/page.js",
+      "sizeBytes": 22139,
+      "sha256": "a4f1d45ca97a487e85e0f8cb759b3bfe5771118fe2f6e54dd49118e686edb711"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/form/v1.0.0/373147581120909312/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/list/v1.0.0/373147580693090304/page.css",
+      "sizeBytes": 5666,
+      "sha256": "072187a14c3425d270721e4b1a3ddf52bd8586fd7a9765d640c49d538ba1e31f"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/list/v1.0.0/373147580693090304/page.js",
+      "sizeBytes": 23184,
+      "sha256": "9ca5656ac510457f88f3a24f75cc34b892062dae0129d2290e7703558b1fd477"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/list/v1.0.0/373147580693090304/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/visitor-jw-home/v1.0.0/373147236688859136/page.css",
+      "sizeBytes": 12949,
+      "sha256": "5b860e409c4ab536da0af30f79c95598851de60db091c9b97319629ad1fdcfbf"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/visitor-jw-home/v1.0.0/373147236688859136/page.js",
+      "sizeBytes": 19676,
+      "sha256": "a81807c306c16ae550784faf84c2de32c574d96d0d94c16e30feeb80b919b4b0"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/visitor-jw-home/v1.0.0/373147236688859136/remoteEntry.js",
+      "sizeBytes": 299,
+      "sha256": "703e9fcffb1d3fe00718cd072e4265fd3ba02a380694f933865d31022adc9086"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/visitor-jw-notice/v1.0.0/373147237997481984/page.css",
+      "sizeBytes": 12949,
+      "sha256": "e1d549ab25e068517b7e6bf514387eb10b5ed29eacb2fd96a16f9b2d8b67680e"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/visitor-jw-notice/v1.0.0/373147237997481984/page.js",
+      "sizeBytes": 15516,
+      "sha256": "ad2617c50b86ed30a0c65588134a8f4ed29dcb5782ecc247ed644ff49877a344"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/visitor-jw-notice/v1.0.0/373147237997481984/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "ac60e358ef120d2e9ccfb3c9258881aa8ba9b7d1b9b24f57e363cf0171ebaf56"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/visitor-jw-notice-detail/v1.0.0/373147239339659264/page.css",
+      "sizeBytes": 12949,
+      "sha256": "93bd68c4869c130a07cb898c98ca71b5285fa84edffc281a0bbf0b3eea8ce2a3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/visitor-jw-notice-detail/v1.0.0/373147239339659264/page.js",
+      "sizeBytes": 15522,
+      "sha256": "e7fad6215abe86a24001c6aadba11bdef7ed6588a51a616929eb2eb88730dc32"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/visitor-jw-notice-detail/v1.0.0/373147239339659264/remoteEntry.js",
+      "sizeBytes": 308,
+      "sha256": "89541ec2d0416243f13e1853eabc2707bb593fa7dc33e2adb0b08a4a481fdddd"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/workbench_373145388120674304/v1.0.0/373145497420042240/page.css",
+      "sizeBytes": 6159,
+      "sha256": "3d5f08b9e43d4bae702d5f736896622ae78a618713fb9080ff9305f717595807"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/workbench_373145388120674304/v1.0.0/373145497420042240/page.js",
+      "sizeBytes": 54869,
+      "sha256": "0ea0eca0fd4a4b0aa548f3cdfe95a1ab0584ebecbc4d7ddf212ae7c7d629438d"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/workbench_373145388120674304/v1.0.0/373145497420042240/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "46c6c646280ff9beeba0395a01ea5325006f13d8c00b4de00d47699aeaa035e5"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/workbench_373145388120674304/v1.0.1/373149307219611648/page.css",
+      "sizeBytes": 6159,
+      "sha256": "3d5f08b9e43d4bae702d5f736896622ae78a618713fb9080ff9305f717595807"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/workbench_373145388120674304/v1.0.1/373149307219611648/page.js",
+      "sizeBytes": 54869,
+      "sha256": "0ea0eca0fd4a4b0aa548f3cdfe95a1ab0584ebecbc4d7ddf212ae7c7d629438d"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/workbench_373145388120674304/v1.0.1/373149307219611648/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "093c8de9129b5f864e67fa266a4b59b5d511af09f0d159f042440be7490a7c39"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/wp_373145389781618688/v1.0.0/373145498103713792/page.css",
+      "sizeBytes": 7222,
+      "sha256": "2fb80ce034c70fdbbd431233c826f0d6931673626b165705f5b8fd948fa90650"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/wp_373145389781618688/v1.0.0/373145498103713792/page.js",
+      "sizeBytes": 51461,
+      "sha256": "49d4d50b34a66832214a2df47b71de40fa19cab88d8e6e2d6849531458394b61"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_notice/wp_373145389781618688/v1.0.0/373145498103713792/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "85d06f2dce2f5d834a221025ad47d7bd47b6dde7a343bdd629e3bbdbb457f1bb"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_plan/form/v1.0.0/373147551530094592/page.css",
+      "sizeBytes": 8063,
+      "sha256": "ceed4c58fd2fa5616eb0d096f397055e846885e2fee7df9de8d76fd8c7a9a09f"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_plan/form/v1.0.0/373147551530094592/page.js",
+      "sizeBytes": 21329,
+      "sha256": "1cea7fe86d07aea812402a148e364e4de78f11ecb16878414128a8bd991b26f8"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_plan/form/v1.0.0/373147551530094592/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_plan/jw_plan_board/v1.0.0/373146928768225280/page.css",
+      "sizeBytes": 6744,
+      "sha256": "4e93734512303d5ab960bd39263128210e8d1019331974b0e9848f3245c9ca87"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_plan/jw_plan_board/v1.0.0/373146928768225280/page.js",
+      "sizeBytes": 24721,
+      "sha256": "54d95b14f64e3b221bcfe0225b0b51a912cf10ac97bee8aa0c53dc762dfa7e4c"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_plan/jw_plan_board/v1.0.0/373146928768225280/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "fa24924e7bad4a53d6f5de7a1d2ccfc65f3d5bd0c2616ca64bb327b8c8397b84"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_plan/list/v1.0.0/373147551152607232/page.css",
+      "sizeBytes": 5666,
+      "sha256": "adfb0a250a00a8054c5c148c95d26970b3ea4473afb52cc9cd65da3f91f78b8e"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_plan/list/v1.0.0/373147551152607232/page.js",
+      "sizeBytes": 24334,
+      "sha256": "bc102116d1df01077dcb17f749e36faf16252e2424aa5f7b8f8a62fc6baf17c9"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_plan/list/v1.0.0/373147551152607232/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program/form/v1.0.0/373147549634269184/page.css",
+      "sizeBytes": 8063,
+      "sha256": "25244fc189dfc40da62f4dbbead13bf5764166d4f1b848c6ccb778f993383059"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program/form/v1.0.0/373147549634269184/page.js",
+      "sizeBytes": 19607,
+      "sha256": "ddb963f84ed3de3cb66011ee3472ab0f6eee7fac3558460cbd54d8d84ca8166b"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program/form/v1.0.0/373147549634269184/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program/list/v1.0.0/373147549298724864/page.css",
+      "sizeBytes": 5666,
+      "sha256": "dc490f8a26a05b99ac3a2ed8d2ca28af14aea582e5744772bee4b004a3856993"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program/list/v1.0.0/373147549298724864/page.js",
+      "sizeBytes": 16613,
+      "sha256": "a4fec278813939469ca2ed0fc5166ca837cac362c540214acc2cadffa814f6fa"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program/list/v1.0.0/373147549298724864/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program/workbench_373145375177052160/v1.0.0/373145486040895488/page.css",
+      "sizeBytes": 6159,
+      "sha256": "d31b8e4b22864b3d49baaa7d4aef7135e6c9cbc7c0e160d3aa55b23d4c42b147"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program/workbench_373145375177052160/v1.0.0/373145486040895488/page.js",
+      "sizeBytes": 55961,
+      "sha256": "926cc10ea08b36c6b8a2c3e205980b229c792fc2902992d518ca3cc12bf49f09"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program/workbench_373145375177052160/v1.0.0/373145486040895488/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "1ebe7b57d4b65fd5478301739e001e6141b97a873d79574d72acbd0e5766c9ff"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program/workbench_373145375177052160/v1.0.1/373149187782610944/page.css",
+      "sizeBytes": 6159,
+      "sha256": "d31b8e4b22864b3d49baaa7d4aef7135e6c9cbc7c0e160d3aa55b23d4c42b147"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program/workbench_373145375177052160/v1.0.1/373149187782610944/page.js",
+      "sizeBytes": 55961,
+      "sha256": "926cc10ea08b36c6b8a2c3e205980b229c792fc2902992d518ca3cc12bf49f09"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program/workbench_373145375177052160/v1.0.1/373149187782610944/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "0dcc579f206151b44432fc5f3a78723050528efebfa921fd344ef2df2476cc23"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program/wp_373145377139986432/v1.0.0/373145486724567040/page.css",
+      "sizeBytes": 7222,
+      "sha256": "b46c59ec7ea74987dc4fce398de85715a2016fc594ad19d254ca1215e104a62a"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program/wp_373145377139986432/v1.0.0/373145486724567040/page.js",
+      "sizeBytes": 53649,
+      "sha256": "5db6a688b622a4ee1023e8a2ccabc7010dc0e193045026dbdc4f5019e69275fc"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program/wp_373145377139986432/v1.0.0/373145486724567040/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "1be01fa6bfee235867167005ab6fa0ab09c7d3d0a64f6d7c3ce074d6f0ab8186"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program_course/form/v1.0.0/373147550598959104/page.css",
+      "sizeBytes": 8063,
+      "sha256": "bb61ba83709d41d9ba99f52270caf150e6d3ccd667f78d3eb724ec4fe01088ac"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program_course/form/v1.0.0/373147550598959104/page.js",
+      "sizeBytes": 21572,
+      "sha256": "ae86aff1dea44032bbae940b7a95f500deb05ae878ebc6ba4d54840de0f423f5"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program_course/form/v1.0.0/373147550598959104/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program_course/list/v1.0.0/373147550200500224/page.css",
+      "sizeBytes": 5666,
+      "sha256": "4f639295d115e6875a47149c54f6433867402e78222cf3fc7b7d4c78eae1c29a"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program_course/list/v1.0.0/373147550200500224/page.js",
+      "sizeBytes": 17677,
+      "sha256": "fead7e35aad167b3989aa45306a980682df89a6717af3fa82394784a83265603"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_program_course/list/v1.0.0/373147550200500224/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_public/form/v1.0.0/373147589702455296/page.css",
+      "sizeBytes": 8063,
+      "sha256": "da9180b869fc1cd8f81979c6ba5479b7b524d57b272c0fb8ac63bd88ea2fb2bc"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_public/form/v1.0.0/373147589702455296/page.js",
+      "sizeBytes": 25991,
+      "sha256": "796ade90f2153219edbedfe30023bb0243f0c9749d5a08a2dfd6d82450809d34"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_public/form/v1.0.0/373147589702455296/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_public/list/v1.0.0/373147589303996416/page.css",
+      "sizeBytes": 5666,
+      "sha256": "6d67bc3ceaa14a70afc4b9c4d1251374b202fc41a3a6ad050d3c68ea35386c13"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_public/list/v1.0.0/373147589303996416/page.js",
+      "sizeBytes": 20992,
+      "sha256": "998843f89ec252782c4aeec40fc8adba3561208f8edb45f107de38089d6432c2"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_public/list/v1.0.0/373147589303996416/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_recheck/form/v1.0.0/373147569779511296/page.css",
+      "sizeBytes": 8063,
+      "sha256": "834e56f9ba1194243c79e9efbb09f8b7d4cbbf85da16edcc858202d1c46ecc47"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_recheck/form/v1.0.0/373147569779511296/page.js",
+      "sizeBytes": 18952,
+      "sha256": "89e81456e5c71a8f18a4f1781c784aebaa577dd3bbe53bfb51802c5dfaf95795"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_recheck/form/v1.0.0/373147569779511296/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_recheck/list/v1.0.0/373147569397829632/page.css",
+      "sizeBytes": 5666,
+      "sha256": "abf6057a1c67842e980b51445f640d3159d864bf32e2015029188fabf1802bfd"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_recheck/list/v1.0.0/373147569397829632/page.js",
+      "sizeBytes": 17385,
+      "sha256": "e2dfe2bfee67b38227ac699f3ef397a39f7bfbc7261548258f16b37c6272977b"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_recheck/list/v1.0.0/373147569397829632/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_report/form/v1.0.0/373147579724206080/page.css",
+      "sizeBytes": 8063,
+      "sha256": "963edfefc6f9afa1eecf3e0745d69f3337229140ba0a7d7e8e2e47f29801452d"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_report/form/v1.0.0/373147579724206080/page.js",
+      "sizeBytes": 23770,
+      "sha256": "82eba7a6b20a3d17c7c1cc68c9d9ccc8bc62237d3d4891725c505d246ce711ba"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_report/form/v1.0.0/373147579724206080/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_report/jw_report_center/v1.0.0/373146937622401024/page.css",
+      "sizeBytes": 6744,
+      "sha256": "256df797ca60038a6c62d64a87e35aaf03a982358b46daabc82dc98bd35125db"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_report/jw_report_center/v1.0.0/373146937622401024/page.js",
+      "sizeBytes": 24406,
+      "sha256": "6303aaf8b08fe420ab3bafedefac14a1421c9f6378bd3aed521b3e91cf1caea6"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_report/jw_report_center/v1.0.0/373146937622401024/remoteEntry.js",
+      "sizeBytes": 300,
+      "sha256": "b03f02a64c16f06a568d92d2961b980c4fe458a8715210e370513d825953bc19"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_report/list/v1.0.0/373147579283804160/page.css",
+      "sizeBytes": 5666,
+      "sha256": "b466f955de3b3c2aad14341837aabb8dba10762f0ade29e682930cff0682d10a"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_report/list/v1.0.0/373147579283804160/page.js",
+      "sizeBytes": 23271,
+      "sha256": "5caab917a289718be68a622ca7ef223bc565b38d06ef36f1db8c15af99acb176"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_report/list/v1.0.0/373147579283804160/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_retake/form/v1.0.0/373147558475862016/page.css",
+      "sizeBytes": 8063,
+      "sha256": "c4a4ee7c71f5b7ae39d161dc006eadf1a028dac14e93bd4f0fc81203055d98c2"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_retake/form/v1.0.0/373147558475862016/page.js",
+      "sizeBytes": 18911,
+      "sha256": "739e211b95106bae4d268f77c9739e3e51f20322941b3aa1012649a2986ff025"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_retake/form/v1.0.0/373147558475862016/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_retake/jw_retake_audit/v1.0.0/373146930726965248/page.css",
+      "sizeBytes": 6744,
+      "sha256": "e0683e780e8151c51d665830dce53c51ee1512e0a4b68dd071cf10057eb7a71d"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_retake/jw_retake_audit/v1.0.0/373146930726965248/page.js",
+      "sizeBytes": 24627,
+      "sha256": "93f343e2fca2ab62434d973d93a557468de8cf310a5455049a6b5211f376f907"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_retake/jw_retake_audit/v1.0.0/373146930726965248/remoteEntry.js",
+      "sizeBytes": 299,
+      "sha256": "74f70a8c8bde81337b71349c50fcf2909efbb531f7f6d2b89fdb6888ed0edb0f"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_retake/list/v1.0.0/373147558123540480/page.css",
+      "sizeBytes": 5666,
+      "sha256": "3a85ff503c6f5d1bf59c9bd89091e785286d3653982d82789b794de7942280a8"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_retake/list/v1.0.0/373147558123540480/page.js",
+      "sizeBytes": 21917,
+      "sha256": "27697643a31f10cb00384bbab87aa9bb6b1148a06042576722e5993d7ed7afdd"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_retake/list/v1.0.0/373147558123540480/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_room/form/v1.0.0/373147501022285824/page.css",
+      "sizeBytes": 8063,
+      "sha256": "8c0719726a78a07bc9bc722bad883a39590de5754ceb456d7259040762450563"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_room/form/v1.0.0/373147501022285824/page.js",
+      "sizeBytes": 20716,
+      "sha256": "6ca1f1279ca890cfb44def53f80e1343369015a45519949542c7ed8907492b39"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_room/form/v1.0.0/373147501022285824/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_room/list/v1.0.0/373147500615438336/page.css",
+      "sizeBytes": 5666,
+      "sha256": "56613abf96efc4faac1cc349a0504992dbba15a3f94ba55b83cbd50a4c00edc4"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_room/list/v1.0.0/373147500615438336/page.js",
+      "sizeBytes": 22996,
+      "sha256": "acb5bfcf83dce335001e53cf55d59d786c60644bc322891af0cdb81d26b0bbc7"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_room/list/v1.0.0/373147500615438336/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_round/form/v1.0.0/373147555736981504/page.css",
+      "sizeBytes": 8063,
+      "sha256": "e0eafc16b3f5e5cf25d5940be41cb474e268e07c2191a951d82ae3a6f81592bc"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_round/form/v1.0.0/373147555736981504/page.js",
+      "sizeBytes": 20037,
+      "sha256": "c0a4b752bdef30246ad4b97f49788083d4bda307d8c12ecda21e23b90ddad2c4"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_round/form/v1.0.0/373147555736981504/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_round/list/v1.0.0/373147555325939712/page.css",
+      "sizeBytes": 5666,
+      "sha256": "eb2632b3dae1ae2bb09b2c430155c59d3bccb4e1d1a1c9cc52cad68da5174511"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_round/list/v1.0.0/373147555325939712/page.js",
+      "sizeBytes": 22863,
+      "sha256": "8d6c6e14e8b9e59b9c9fc8d41e7d020aa87f9f118b33b6cfdc56135aafeb63f7"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_round/list/v1.0.0/373147555325939712/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_round/workbench_373145378570244096/v1.0.0/373145487248855040/page.css",
+      "sizeBytes": 6159,
+      "sha256": "65a1fb596e75ac8d5d054f6021859e972e5ccb15acc6b89166f131e8352ecd39"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_round/workbench_373145378570244096/v1.0.0/373145487248855040/page.js",
+      "sizeBytes": 54220,
+      "sha256": "2477f2bb2aa3164e56607500b729ca9306ed4e369195f1c16b286482813be561"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_round/workbench_373145378570244096/v1.0.0/373145487248855040/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "97082b6a5e926849decf51b55acb7b38f2cd0cad2e60662ae12eb4b60aac0268"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_round/workbench_373145378570244096/v1.0.1/373149222977015808/page.css",
+      "sizeBytes": 6159,
+      "sha256": "65a1fb596e75ac8d5d054f6021859e972e5ccb15acc6b89166f131e8352ecd39"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_round/workbench_373145378570244096/v1.0.1/373149222977015808/page.js",
+      "sizeBytes": 54220,
+      "sha256": "2477f2bb2aa3164e56607500b729ca9306ed4e369195f1c16b286482813be561"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_round/workbench_373145378570244096/v1.0.1/373149222977015808/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "770c4b1aa4811f56533292255d764351bbbdacf2d13f22fa1f0ea155b9aad12b"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_round/wp_373145380440903680/v1.0.0/373145487949303808/page.css",
+      "sizeBytes": 7222,
+      "sha256": "5dcc29db2d9ad13eba6bd9bfd6599971c8ac53e7d6dfd4810ed108c89c714377"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_round/wp_373145380440903680/v1.0.0/373145487949303808/page.js",
+      "sizeBytes": 53929,
+      "sha256": "2e217557bd04cc15bbc0c8933490dad9570b275a93d2e03f650865f8e069dffd"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_round/wp_373145380440903680/v1.0.0/373145487949303808/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "cc097b30e2f67111b94b7ce2a99b67ac568d4213a0aa76dbbdc8752f37b5aa6f"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_schedule/form/v1.0.0/373147552511561728/page.css",
+      "sizeBytes": 8063,
+      "sha256": "b23ef140f9b7287a644488485d8eb9c5ad2f833f15dbf8fa1729eb5f02e1d5a8"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_schedule/form/v1.0.0/373147552511561728/page.js",
+      "sizeBytes": 23112,
+      "sha256": "0fd706d6b58115fb8ea3d81e7348077ec81e39d00c13d44f2a864a8fb2f5b354"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_schedule/form/v1.0.0/373147552511561728/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_schedule/jw_schedule_desk/v1.0.0/373146928248131584/page.css",
+      "sizeBytes": 6744,
+      "sha256": "7dd9e6c290b2a7dd0b2bb67e08b84c93483c337d215c0c87bd7c86734cd89c8b"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_schedule/jw_schedule_desk/v1.0.0/373146928248131584/page.js",
+      "sizeBytes": 24339,
+      "sha256": "0b0b75a99511e507538b1e80ac88db34ebf1fb03de8e15d91da412e3e33a2e3a"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_schedule/jw_schedule_desk/v1.0.0/373146928248131584/remoteEntry.js",
+      "sizeBytes": 300,
+      "sha256": "3ee4b1b7b77f8c1c94d8c418777c6bb699a9f370c6f86562fb4f7ff678ca2deb"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_schedule/jw_smart_schedule/v1.0.0/387965650682908672/page.css",
+      "sizeBytes": 6468,
+      "sha256": "8433735f27321bafffad27713497636ae5d25fcbc1c8330dbb8713c2e7d480f5"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_schedule/jw_smart_schedule/v1.0.0/387965650682908672/page.js",
+      "sizeBytes": 21834,
+      "sha256": "99c06057b7cf2551ff2efe9f6704c8ce961d99fe56b95c2140c5546a3c115c17"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_schedule/jw_smart_schedule/v1.0.0/387965650682908672/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "4a210030e6f50231bbbcf3798cdbdbd6f57fc3c02276e2737d3a012597f3f321"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_schedule/jw_smart_schedule/v1.0.1/387974319793377280/page.css",
+      "sizeBytes": 6652,
+      "sha256": "2bf707f7fd65453d0cc06498246f38ddb997fdf22040b4a49f34e08edb3a300f"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_schedule/jw_smart_schedule/v1.0.1/387974319793377280/page.js",
+      "sizeBytes": 23410,
+      "sha256": "61779edb3ac0f828206dae83b7bec3ca1b23aef81f92bffbc84864de5b71c28c"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_schedule/jw_smart_schedule/v1.0.1/387974319793377280/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "43c1a73939ad8a85e710f062bd3beb9917b85196d01e6f6addfab880afb99c8c"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_schedule/list/v1.0.0/373147552092131328/page.css",
+      "sizeBytes": 5666,
+      "sha256": "86c3d1dc1f63097c2d2b5cbb81d230d0a901325695aeb9e4ccfec02ce76cc0a4"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_schedule/list/v1.0.0/373147552092131328/page.js",
+      "sizeBytes": 25327,
+      "sha256": "98f42b7148a7b7db42bb031fa3e27712e11abf27e8df1982bbb476ce9bea9931"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_schedule/list/v1.0.0/373147552092131328/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_score/form/v1.0.0/373147557586669568/page.css",
+      "sizeBytes": 8063,
+      "sha256": "f0f50ead9fc970c070fa15faa1f525b1ad6d1276513950daaef9912cbeeddf79"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_score/form/v1.0.0/373147557586669568/page.js",
+      "sizeBytes": 18935,
+      "sha256": "0f9e1535a773456392d0964b2248e660b194376e3db313a196d0222a80901d16"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_score/form/v1.0.0/373147557586669568/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_score/jw_score_board/v1.0.0/373146930211065856/page.css",
+      "sizeBytes": 6744,
+      "sha256": "b1eea3c8afa934852518d558255edbd999b5fb92e2d2b7d751346aa920a7b87c"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_score/jw_score_board/v1.0.0/373146930211065856/page.js",
+      "sizeBytes": 24598,
+      "sha256": "31c654243139801f1ddd4ac2b6eefda7ba97a2fbfa78335bd58ff297b71271d3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_score/jw_score_board/v1.0.0/373146930211065856/remoteEntry.js",
+      "sizeBytes": 298,
+      "sha256": "4d465027df77b33594695a5b85f6c11656a7a0aa1d2edde4ad58a6cee479c90a"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_score/list/v1.0.0/373147557246930944/page.css",
+      "sizeBytes": 5666,
+      "sha256": "3b96c9dd767b0b0ee1870d9cfa5febff7962dc80eeeb6d58d9b8bfd923f93bb3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_score/list/v1.0.0/373147557246930944/page.js",
+      "sizeBytes": 16103,
+      "sha256": "e101abb72c6446f6f80e8882de00219ebe27381970569c4e8cc2fa60eabe8ffa"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_score/list/v1.0.0/373147557246930944/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/form/v1.0.0/373147489420840960/page.css",
+      "sizeBytes": 8063,
+      "sha256": "5735291d19679d9f0d29c587acb1296cd313293af636115984a57c2764aa769a"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/form/v1.0.0/373147489420840960/page.js",
+      "sizeBytes": 29932,
+      "sha256": "d5ce0d267d2849e108eb69841e31c8d2f018d38e4648e07cbc5774c9dea6a3ca"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/form/v1.0.0/373147489420840960/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/jw_student_board/v1.0.0/373146927283441664/page.css",
+      "sizeBytes": 6744,
+      "sha256": "14a53909f7336eaccb9d3bfeab3e4bbbea5da9fb4959aa4e6a3bf21c48e101d6"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/jw_student_board/v1.0.0/373146927283441664/page.js",
+      "sizeBytes": 25267,
+      "sha256": "0513e3f2c7e880e081c6b230abcdd7a77c1ffdd9b7a786873c881e1fb023c0b9"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/jw_student_board/v1.0.0/373146927283441664/remoteEntry.js",
+      "sizeBytes": 300,
+      "sha256": "51112601f2618a1107ab373e1411d3dcb625d698ab398ed7a13fe27c5b7d89d0"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/jw_student_desk/v1.0.0/373146926809485312/page.css",
+      "sizeBytes": 6744,
+      "sha256": "1ce37d3f33f0535f373f508f3b3d2c5e1c99862036c6679a3e94040023bd1d5e"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/jw_student_desk/v1.0.0/373146926809485312/page.js",
+      "sizeBytes": 24940,
+      "sha256": "bc0e0394195ad1601c5fd819a316a8be6a293992e719a63b7936c53e965efe62"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/jw_student_desk/v1.0.0/373146926809485312/remoteEntry.js",
+      "sizeBytes": 299,
+      "sha256": "3c71a7167bac61661d676a6763e583a3f6980dca0fa7ecdb014b96cdd295b7ad"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/list/v1.0.0/373147489047547904/page.css",
+      "sizeBytes": 5666,
+      "sha256": "75c514c2346046dd4e86a9d6dffb3bed5e6b923cda0c0ca213b0950bae04162a"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/list/v1.0.0/373147489047547904/page.js",
+      "sizeBytes": 24262,
+      "sha256": "e22708f38a007a7104d6e295bc6081337154eaf893153eaf0250a1116f2edcbb"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/list/v1.0.0/373147489047547904/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/workbench_373145371720945664/v1.0.0/373145484811964416/page.css",
+      "sizeBytes": 6159,
+      "sha256": "e9e83c354d11e81a7647c7c0ef73ee9156d0630f6a019ef57c31c24f9e7b953b"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/workbench_373145371720945664/v1.0.0/373145484811964416/page.js",
+      "sizeBytes": 59685,
+      "sha256": "9a1f8c3d0ad7fae7e4128630ca0b5e795be1b6cbd48822e43d200566968d7831"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/workbench_373145371720945664/v1.0.0/373145484811964416/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "f9fa69cb3b9b4a0658bc90287c700460eba6d7e6c0ad78dee154d6f3ebf86d9b"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/workbench_373145371720945664/v1.0.1/373149142903558144/page.css",
+      "sizeBytes": 6159,
+      "sha256": "e9e83c354d11e81a7647c7c0ef73ee9156d0630f6a019ef57c31c24f9e7b953b"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/workbench_373145371720945664/v1.0.1/373149142903558144/page.js",
+      "sizeBytes": 59685,
+      "sha256": "9a1f8c3d0ad7fae7e4128630ca0b5e795be1b6cbd48822e43d200566968d7831"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/workbench_373145371720945664/v1.0.1/373149142903558144/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "484181ca04279868f222a71eb6627496593e53011a26b34f0a61c3ace8e0b435"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/wp_373145373792931840/v1.0.0/373145485508218880/page.css",
+      "sizeBytes": 7222,
+      "sha256": "4c6577ffa73984d4c1d8a746876991fe112ab9dd0683702f95896dd7dd343b94"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/wp_373145373792931840/v1.0.0/373145485508218880/page.js",
+      "sizeBytes": 55240,
+      "sha256": "f0f64a1f7c128e4679f879d96bfda9580954d2bbd84d106dbec4a0aae1f11d40"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student/wp_373145373792931840/v1.0.0/373145485508218880/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "81467cf0c560ffc6a89832d2bac2edc84726f709a9ca6a40007f79f3fa4d44c9"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student_change/form/v1.0.0/373147490486194176/page.css",
+      "sizeBytes": 8063,
+      "sha256": "65ce51c2aa1772478860716789b9a4884b9e7000c0a76bd4619004d22799061e"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student_change/form/v1.0.0/373147490486194176/page.js",
+      "sizeBytes": 25744,
+      "sha256": "7b8a9436af11554a8efd502f3925ac857835306519b0fd2d95735b76bd4e07e2"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student_change/form/v1.0.0/373147490486194176/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student_change/jw_change_audit/v1.0.0/373146927761592320/page.css",
+      "sizeBytes": 6744,
+      "sha256": "a7d4077858c5cb6b91dc9b0a849c925411667f4262f1198d49fc807ebf46d590"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student_change/jw_change_audit/v1.0.0/373146927761592320/page.js",
+      "sizeBytes": 24689,
+      "sha256": "1cb7afe4eba5f23c440f5b8870ae466636ea1b8c3db4c970f2be69fcd768fdaa"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student_change/jw_change_audit/v1.0.0/373146927761592320/remoteEntry.js",
+      "sizeBytes": 299,
+      "sha256": "1c05727e97a2a2292fb8cf3bbbfde07af2a80b69abb4fe340e72663f6e40784c"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student_change/list/v1.0.0/373147490054180864/page.css",
+      "sizeBytes": 5666,
+      "sha256": "88242b7ea3d905158e4fb72f5aaf808565bfbfbf10587466e0fe67bbb57f9a8c"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student_change/list/v1.0.0/373147490054180864/page.js",
+      "sizeBytes": 22536,
+      "sha256": "7780ec4f12e674bd06c30c46dbabd78bbca3a7e80cdc27f9058084c19d1f0447"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_student_change/list/v1.0.0/373147490054180864/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_supervise/form/v1.0.0/373147576553312256/page.css",
+      "sizeBytes": 8063,
+      "sha256": "6704c4c50b5b0a7402b82ba41e4038a04570ab8ba3e4f0b381f625dc72073d5e"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_supervise/form/v1.0.0/373147576553312256/page.js",
+      "sizeBytes": 20265,
+      "sha256": "c846e9243ecf34c0eb3c68120baeedfec051922f6879cbd0d8bf400ca7339898"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_supervise/form/v1.0.0/373147576553312256/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_supervise/jw_supervise_desk/v1.0.0/373146933214187520/page.css",
+      "sizeBytes": 6744,
+      "sha256": "6153210513ac6a6d2fac2387fcc69ca20f96e51995f838eaba379e1b50c56acc"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_supervise/jw_supervise_desk/v1.0.0/373146933214187520/page.js",
+      "sizeBytes": 24406,
+      "sha256": "1843359dec9fc60bcb3c5df733ad26ea522c13d1526c1f5e6642189e829a432a"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_supervise/jw_supervise_desk/v1.0.0/373146933214187520/remoteEntry.js",
+      "sizeBytes": 301,
+      "sha256": "f3ee38181aaa672337096bd7e6cf601d9cf389ddb9243be868958a4c3781282d"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_supervise/list/v1.0.0/373147576100327424/page.css",
+      "sizeBytes": 5666,
+      "sha256": "d832f1f11e6675c9e218e65e84c67b0310fdd1a084b197b54f8882733fc52f5b"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_supervise/list/v1.0.0/373147576100327424/page.js",
+      "sizeBytes": 16524,
+      "sha256": "558fc3b733052a10ac5dc599b625bfcc28c87fd27be4e44b331b54590e1b4074"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_supervise/list/v1.0.0/373147576100327424/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_teacher/form/v1.0.0/373147491597684736/page.css",
+      "sizeBytes": 8063,
+      "sha256": "45d9cab59b8e7e1fe0b4b217efc8ed5a0bc7128fcf1fe3a4d02606c3cf578319"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_teacher/form/v1.0.0/373147491597684736/page.js",
+      "sizeBytes": 23503,
+      "sha256": "66fb11c14ec4d51adf26e6bbf4bb8cf57e38d16d9d967f35a4999b1a8e93551f"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_teacher/form/v1.0.0/373147491597684736/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_teacher/list/v1.0.0/373147491077591040/page.css",
+      "sizeBytes": 5666,
+      "sha256": "c398e1b94b80f015d9ef2880d254239d89a8c5c59737fa0b720915416d7e957b"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_teacher/list/v1.0.0/373147491077591040/page.js",
+      "sizeBytes": 21540,
+      "sha256": "546aaddbe3d813ea5a882a22148c23a4ffd48273346a0285885c133464548ef1"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_teacher/list/v1.0.0/373147491077591040/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_warning/form/v1.0.0/373147560363298816/page.css",
+      "sizeBytes": 8063,
+      "sha256": "c9f3ab2c85e0aedb3ddac29e24ef732517de9fcc94aebf03cda9af814c6bda65"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_warning/form/v1.0.0/373147560363298816/page.js",
+      "sizeBytes": 20190,
+      "sha256": "3ac9842010d96036f0b0cf45bdf22a58509306feb3604a24298757f52a45cc97"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_warning/form/v1.0.0/373147560363298816/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_warning/list/v1.0.0/373147560006782976/page.css",
+      "sizeBytes": 5666,
+      "sha256": "e522b163fb736591c04e4c1f5b3054a348b5f8a6472db0430ac33961fb562c80"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_warning/list/v1.0.0/373147560006782976/page.js",
+      "sizeBytes": 22874,
+      "sha256": "9dd1dcd3d74fdfbd19deaf031ba59efb53f7205fa7d6ffbdaa0075867131c97b"
+    },
+    {
+      "path": "frontend/modules/dajkla/mobile/lc_jw_warning/list/v1.0.0/373147560006782976/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "manual/高校教务管理系统使用手册.docx",
+      "sizeBytes": 16040888,
+      "sha256": "94285088c30756dcecd52b510ce8f6c48c006e0ccf58ff2c95d8d57b706a39fa"
+    },
+    {
+      "path": "package/dajkla-app.zip",
+      "sizeBytes": 6739233,
+      "sha256": "94879e1e0f21f3bdce45e0704841212ee4d9df612e75a90aec2320a18e2d705d"
+    },
+    {
+      "path": "screenshots/01-jw_student_board.jpg",
+      "sizeBytes": 145169,
+      "sha256": "0d5829de5268beb6d5055404f14a0e641e3c8509b7aae481c3ee460218b911a6"
+    },
+    {
+      "path": "screenshots/01-jw_student_desk.jpg",
+      "sizeBytes": 138492,
+      "sha256": "7d30128a95e577e12351a2ce22330d68366ac0e9dc7305beed89874198c0e4a5"
+    },
+    {
+      "path": "screenshots/02-jw_schedule_desk.jpg",
+      "sizeBytes": 130243,
+      "sha256": "b00531e10c9c0c7121a85120631ee48c82768df026436007d62ee30a1fea50bf"
+    },
+    {
+      "path": "screenshots/02-jw_smart_schedule.jpg",
+      "sizeBytes": 124559,
+      "sha256": "bfd315d7d1eedeaba4095b249a88e601b9eb82ab7a58e3d715d9434e413e8205"
+    },
+    {
+      "path": "screenshots/03-jw_enroll_desk.jpg",
+      "sizeBytes": 131824,
+      "sha256": "b4f6ef18bd4e66c9d9552be66743c2b59003e03bf799fb75163a957463913591"
+    },
+    {
+      "path": "screenshots/03-jw_score_board.jpg",
+      "sizeBytes": 126283,
+      "sha256": "8d3628e3128502775fd95e7cfb9c86a3f149f97d2c4125500703c3b8f4e49fcf"
+    },
+    {
+      "path": "screenshots/04-jw_exam_desk.jpg",
+      "sizeBytes": 132160,
+      "sha256": "e066d65b63e70f4b24d515d00b82a73ea3b5eca9d093a9320931ea6c48095bdb"
+    },
+    {
+      "path": "screenshots/04-jw_graduate_audit.jpg",
+      "sizeBytes": 133910,
+      "sha256": "ede0c9e41e6539e8a3a065ef678fba3693162bbaa45eb5f563594e2ada99b54c"
+    },
+    {
+      "path": "screenshots/05-jw_eval_board.jpg",
+      "sizeBytes": 123291,
+      "sha256": "36f3493ec4b6ba2cee2bb223446c1947f73faf1355fae954ce4103754f9a738d"
+    },
+    {
+      "path": "screenshots/05-jw_supervise_desk.jpg",
+      "sizeBytes": 130961,
+      "sha256": "b60c3f34b1987f0a46a87dc69e8462bc568f0b030556827d409664930ecc4f89"
+    },
+    {
+      "path": "screenshots/06-visitor-jw-home.jpg",
+      "sizeBytes": 126714,
+      "sha256": "0d4a17a18684bd190f82ae7881e19bbe46ec9235f1bcc19bb6608b7f9f40be08"
+    },
+    {
+      "path": "screenshots/06-visitor-jw-notice.jpg",
+      "sizeBytes": 103054,
+      "sha256": "860eb3b7ce7c461ac674cba2498d534177282d18be0775c20319310046444f53"
+    },
+    {
+      "path": "screenshots/_manifest.json",
+      "sizeBytes": 797,
+      "sha256": "7030c035d4af80f034f285e070d6f7a5f048848855c30190f3382d9ed61a2a8c"
+    },
+    {
+      "path": "凭证清理报告.json",
+      "sizeBytes": 1350,
+      "sha256": "1374dec1d5a120fe53320008e75e24057b8382db2eedae015186d987c2f9de61"
+    },
+    {
+      "path": "部署说明.md",
+      "sizeBytes": 4224,
+      "sha256": "24af943e653601ea2d373af04c71f1969a1e24be21b8b7a63606536f267eec14"
+    },
+    {
+      "path": "项目信息.json",
+      "sizeBytes": 3446,
+      "sha256": "495ef8e0886ec80f92afad275964c6599743b4fbef2a50dbeacbb8a4c5cfb8c9"
+    }
+  ]
+}

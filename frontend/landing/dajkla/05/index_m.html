@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-terminal="mobile-native">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<meta name="terminal-marker" content="mobile-native">
+<meta name="theme-color" content="#061A3A">
+<title>AI 高校教务管理系统 · 教学质量与评价｜慧点点</title>
+<meta name="keywords" content="教学质量与评价,评教,督导听课,教学检查,质量报告,匿名评教,整改闭环">
+<meta name="description" content="评教、督导与教学检查汇成一张教学质量画像，评教匿名可信、督导闭环、报告可公开。">
+<style>
+/* 慧点点 · 子系统手机版宣传落地页样式（tools/build_landing_mobile.py 内联使用）
+   基线：《10-5b/10-6b 子系统手机版落地页》——手机原生、单列、零图片、零外链。
+   与 landing-kit/scaffold.css 无复用：不复用任何一个类名、断点与组件。
+   硬口径：根字号 clamp(15px,4.2vw,17px)；正文 ≥14px；可点区 ≥44×44px；
+           无 hover-only 交互（:active 必须有反馈）；零图片标签、零外链资源、零内嵌二进制。 */
+
+*{box-sizing:border-box}
+:root{--blue:#1A5CFF;--ink:#0B1B33;--line:#DCE7FB;--bg:#F5F9FF;--deep:#061A3A;--deep-2:#0B3D91;
+  --muted:#5B6B85;--warn:#C2410C;--ok:#0E7C4A;--r:12px;--sh:0 6px 18px rgba(16, 42, 86, .07);--tap:44px}
+html{font-size:clamp(15px,4.2vw,17px);scroll-padding-top:56px}
+html,body{overflow-x:hidden;margin:0}
+body{padding-top:52px}
+body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+body {
+  color: var(--ink);
+  background: #fff;
+  font: 15px/1.65 "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans SC", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+body.lock{overflow:hidden}
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, h4, p, figure { margin: 0; }
+button { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+
+/* 单列容器：手机上满宽，≥768 居中 680px（仍单列，不做 PC 双栏） */
+.m-wrap { width: 100%; max-width: 680px; margin: 0 auto; padding: 0 18px; }
+
+/* ============ 固定顶栏（52px，深蓝玻璃） ============ */
+.topbar {
+  position:fixed;top:0;height:52px;z-index:60;left:0;right:0;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 12px 0 14px;
+  background: linear-gradient(90deg, rgba(6, 26, 58, .96), rgba(11, 61, 145, .94));
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, .10);
+  color: #fff; font-size: 15px; font-weight: 600;
+}
+.tb-brand { display: inline-flex; align-items: center; gap: 8px; min-height: var(--tap); }
+.tb-logo {
+  width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 14px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #1A5CFF, #00D4FF); color: #fff;
+}
+.tb-brand b { font-size: 15px; letter-spacing: .02em; }
+/* 36×36 的图形，padding 补足到 44×44 可点（content-box 保图形尺寸不被压小） */
+#navBtn {
+  width:36px;height:36px;padding:4px;box-sizing:content-box;
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  border: 0; border-radius: 10px; background: rgba(255, 255, 255, .10); cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+#navBtn i { display: block; width: 18px; height: 2px; border-radius: 2px; background: #fff; }
+#navBtn:active { background: rgba(255, 255, 255, .26); transform: scale(.96); }
+
+/* ============ 右侧抽屉 + 遮罩 ============ */
+.drawer {
+  position: fixed; top: 0; right: 0; bottom: 0; z-index: 80;
+  width: 78%; max-width: 340px;
+  display: flex; flex-direction: column; gap: 6px;
+  padding: 14px 14px calc(18px + env(safe-area-inset-bottom));
+  background: #fff; box-shadow: -18px 0 48px rgba(6, 26, 58, .22);
+  transform:translateX(100%);transition:transform 280ms ease;
+  overflow-y: auto; overscroll-behavior: contain;
+}
+.drawer.open { transform: translateX(0); }
+.drawer-hd { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.drawer-hd b { font-size: 15px; }
+.drawer-x {
+  width: var(--tap); height: var(--tap); flex: 0 0 44px; border: 1px solid var(--line);
+  border-radius: 10px; background: #fff; font-size: 20px; line-height: 1; cursor: pointer;
+}
+.drawer-x:active { background: var(--bg); }
+.drawer-nav { display: flex; flex-direction: column; }
+.drawer-nav a {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  min-height: 48px; padding: 0 4px; border-bottom: 1px solid #EEF4FF;
+  font-size: 15px; color: var(--ink);
+}
+.drawer-nav a i { width: 6px; height: 6px; border-top: 2px solid #B9D0FA; border-right: 2px solid #B9D0FA; transform: rotate(45deg); }
+.drawer-nav a:active { background: var(--bg); }
+.drawer-cta { margin-top: 10px; }
+.drawer-mask {
+  position: fixed; inset: 0; z-index: 79; background: rgba(4, 18, 40, .52);
+  opacity: 0; pointer-events: none; transition: opacity 280ms ease;
+}
+.drawer-mask.open { opacity: 1; pointer-events: auto; }
+
+/* ============ 竖排 HERO（深蓝渐变 + 网格纹） ============ */
+.m-hero {
+  position: relative; overflow: hidden; color: #fff;
+  padding: 30px 0 34px;
+  background:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, .055) 0 1px, transparent 1px 34px),
+    repeating-linear-gradient(180deg, rgba(255, 255, 255, .05) 0 1px, transparent 1px 34px),
+    radial-gradient(120% 80% at 82% 6%, rgba(0, 176, 255, .30), transparent 62%),
+    linear-gradient(160deg, #061A3A 0%, #0B3D91 58%, #0A2C6B 100%);
+}
+.m-hero-grid {
+  position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(60% 42% at 50% 0%, rgba(0, 212, 255, .18), transparent 70%);
+}
+.m-hero-in { position: relative; display: flex; flex-direction: column; gap: 10px; }
+.m-badge {
+  align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: .04em;
+  padding: 5px 10px; border-radius: 999px; color: #CFE4FF;
+  border: 1px solid rgba(140, 190, 255, .38); background: rgba(255, 255, 255, .08);
+}
+.m-hero h1 { font-size:clamp(26px,7.6vw,32px);line-height:1.25;font-weight: 700; letter-spacing: -.01em; }
+.m-slogan { font-size: 16px; font-weight: 600; color: #D8E8FF; }
+.m-triple { display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.m-triple span {
+  display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; color: #E6F1FF;
+  padding: 4px 9px; border-radius: 8px; background: rgba(255, 255, 255, .10);
+}
+.m-triple span i { width: 5px; height: 5px; border-radius: 50%; background: #5CE1FF; }
+.m-desc { font-size: 14.5px; color: #C6DAF7; }
+.type-line {
+  min-height: 22px; font-size: 14px; color: #9FE0FF; font-weight: 600;
+  display: flex; align-items: center; gap: 2px;
+}
+.type-line .caret {
+  display: inline-block; width: 2px; height: 15px; background: #8FC2FF;
+  animation: m-blink 1s steps(1, end) infinite;
+}
+@keyframes m-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+.m-cta { display: flex; gap: 10px; margin-top: 6px; }
+.m-cta .m-btn { flex: 1 1 0; }
+
+/* ============ 按钮（≥48px，:active 必有反馈） ============ */
+.m-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 48px; padding: 0 18px; border: 0; border-radius: 10px; cursor: pointer;
+  font-size: 15px; font-weight: 600; line-height: 1.2; text-align: center;
+  -webkit-tap-highlight-color: transparent; transition: transform .14s ease, background .14s ease;
+}
+.m-btn--pri {
+  color: #fff; background: linear-gradient(135deg, #1A5CFF, #00A0E9);
+  box-shadow: 0 8px 20px rgba(26, 92, 255, .30);
+}
+.m-btn--pri:active { transform: scale(.98); box-shadow: 0 3px 10px rgba(26, 92, 255, .34); }
+.m-btn--line { color: #fff; background: rgba(255, 255, 255, .12); border: 1px solid rgba(255, 255, 255, .34); }
+.m-btn--line:active { background: rgba(255, 255, 255, .24); }
+.m-btn--ghost { color: var(--blue); background: #EEF4FF; border: 1px solid #C9DCFF; }
+.m-btn--ghost:active { background: #DCE9FF; }
+.m-btn--full { display: flex; width: 100%; }
+
+/* ============ 区块通用 ============ */
+.m-sec { padding:56px 0; }
+.m-sec--tint { background: var(--bg); }
+.m-sec-hd { display: flex; flex-direction: column; gap: 8px; margin-bottom: 22px; }
+.m-kicker {
+  align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: .08em;
+  color: var(--blue); background: #EAF2FF; border-radius: 999px; padding: 4px 10px;
+}
+.m-sec h2 { font-size: 22px; line-height: 1.35; font-weight: 700; letter-spacing: -.01em; }
+.m-sub { font-size: 14px; color: var(--muted); }
+.m-card {
+  border:1px solid var(--line);border-radius:12px; background: #fff;
+  box-shadow: var(--sh); padding: 16px 15px;
+}
+.m-card h3 { font-size: 16px; line-height: 1.4; margin-bottom: 6px; }
+.m-card p { font-size: 14px; color: var(--muted); }
+.m-cards { display: flex; flex-direction: column; gap: 12px; }
+.m-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.m-grid .m-card { padding: 14px 13px; }
+.m-grid .m-card h3 { font-size: 15px; }
+
+/* 竖排时间轴 */
+.m-steps { list-style: none; margin: 0; padding: 0; position: relative; }
+.m-step { position: relative; display: flex; gap: 12px; padding: 0 0 20px 0; }
+.m-step:last-child { padding-bottom: 0; }
+.m-step::before {
+  content: ""; position: absolute; left: 15px; top: 30px; bottom: 2px;
+  width: 2px; background: linear-gradient(180deg, #B9D0FA, #E8F1FF);
+}
+.m-step:last-child::before { display: none; }
+.m-step-no {
+  position: relative; z-index: 1; flex: 0 0 32px; width: 32px; height: 32px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 12.5px; font-weight: 700; color: #fff;
+  background: linear-gradient(135deg, #1A5CFF, #00A0E9);
+  box-shadow: 0 4px 10px rgba(26, 92, 255, .28);
+}
+.m-step-body { flex: 1 1 auto; min-width: 0; padding-top: 3px; }
+.m-step-body h3 { font-size: 15.5px; margin-bottom: 4px; }
+.m-step-body p { font-size: 14px; color: var(--muted); }
+.m-step-body .m-step-note { margin-top: 4px; font-size: 13px; color: #8A9BB8; }
+.m-note { margin-top: 6px; font-size: 13px; color: #8A9BB8; }
+
+/* 证据 / 对账行（label + value + note 三列折行） */
+.m-ev { display: flex; flex-direction: column; gap: 10px; }
+.m-ev-row {
+  display: grid; grid-template-columns: 1fr auto; gap: 4px 10px;
+  border: 1px solid var(--line); border-radius: 10px; background: #fff;
+  padding: 12px 13px; box-shadow: 0 2px 8px rgba(16, 42, 86, .05);
+}
+.m-ev-l { font-size: 15px; font-weight: 600; }
+.m-ev-v { font-size: 20px; font-weight: 700; color: var(--blue); line-height: 1.1; text-align: right; }
+.m-ev-n { grid-column: 1 / -1; font-size: 14px; color: var(--muted); }
+
+/* 折叠块：summary ≥48px，+/- 由伪元素画，展开 ≤240ms */
+details.fold {
+  border: 1px solid var(--line); border-radius: var(--r); background: #fff;
+  box-shadow: var(--sh); overflow: hidden;
+}
+details.fold + details.fold { margin-top: 12px; }
+/* 折叠卡自身定位：summary::after 的 +/− 标记必须相对本卡，否则会逃到视口右上角叠成一团 */
+details.fold { position: relative; }
+details.fold summary {
+  position: relative;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  min-height:48px; padding: 0 44px 0 15px; cursor: pointer; list-style: none;
+  font-size: 15px; font-weight: 600;
+}
+details.fold summary::-webkit-details-marker { display: none; }
+details.fold summary::after {
+  content: "+"; position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+  width: 24px; height: 24px; line-height: 22px; text-align: center; border-radius: 50%;
+  font-size: 18px; font-weight: 500; color: var(--blue); background: #EEF4FF;
+}
+details.fold[open] summary::after { content: "-"; }
+details.fold summary:active { background: #F7FAFF; }
+.fold-body { padding: 2px 15px 16px; font-size: 14px; color: var(--muted); animation: m-unfold 220ms ease; }
+@keyframes m-unfold { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+
+/* ============ 演示台（浅色通栏 + 单列假后台） ============ */
+#demo.sec--stage { background: var(--bg); padding: 56px 0 52px; }
+.stage-hd { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+.stage-hd h2 { font-size: 22px; line-height: 1.35; }
+.stage-kicker { align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: .08em; color: var(--blue); }
+.stage-tabs {
+  display: flex; gap: 8px; margin: 0 -18px 14px; padding: 2px 18px 4px;
+  overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.stage-tabs::-webkit-scrollbar { display: none; }
+.stage-tab {
+  flex: 0 0 auto; min-height:44px; padding: 0 16px; scroll-snap-align: start;
+  border: 1px solid #C9DCFF; border-radius: 999px; background: #fff; color: #23406B;
+  font-size: 14px; font-weight: 600; cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.stage-tab.on { color: #fff; border-color: transparent; background: linear-gradient(135deg, #1A5CFF, #00A0E9); box-shadow: 0 6px 14px rgba(26, 92, 255, .26); }
+.stage-tab:active { transform: scale(.97); }
+.stage-frame {
+  border: 1px solid var(--line); border-radius:12px; background: #fff;
+  box-shadow: 0 10px 30px rgba(16, 42, 86, .10); overflow: hidden;
+}
+.stage-bar {
+  display: flex; align-items: center; gap: 8px; min-height: 46px;
+  padding: 0 10px; border-bottom: 1px solid #EEF4FF; background: #FBFDFF;
+}
+.dots { display: inline-flex; gap: 4px; flex: 0 0 auto; }
+.dots i { width: 7px; height: 7px; border-radius: 50%; background: #D7E3F7; }
+.dots i:first-child { background: #FF7A6B; }
+.dots i:nth-child(2) { background: #FFC24B; }
+.dots i:last-child { background: #47D18B; }
+.stage-url {
+  flex: 1 1 auto; min-width: 0; font-size: 12px; color: #7A8CAB;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.stage-tools { display: inline-flex; gap: 4px; flex: 0 0 auto; }
+.stage-tools button {
+  min-height: var(--tap); min-width: var(--tap); padding: 0 8px;
+  border: 1px solid var(--line); border-radius: 8px; background: #fff;
+  font-size: 12.5px; color: #23406B; cursor: pointer;
+}
+.stage-tools button:active { background: #EAF2FF; }
+.stage-body { padding: 12px; }
+.stage-panel { display: flex; flex-direction: column; gap: 10px; }
+.sv-crumb { font-size: 13px; color: #7A8CAB; }
+.sv-acts { display: flex; gap: 6px; flex-wrap: wrap; }
+.sv-acts b {
+  font-size: 12.5px; font-weight: 600; padding: 5px 9px; border-radius: 7px;
+  color: #23406B; background: #F1F6FF; border: 1px solid #E1EBFB;
+}
+.sv-acts b.pri { color: #fff; background: linear-gradient(135deg, #1A5CFF, #00A0E9); border-color: transparent; }
+.sv-kpi { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.sv-card {
+  border: 1px solid var(--line); border-radius: 10px; background: linear-gradient(180deg, #FFF, #F7FAFF);
+  padding: 11px 12px;
+}
+.sv-card span { display: block; font-size: 13px; color: #6B7E9E; }
+.sv-card b { display: block; font-size: 22px; line-height: 1.2; color: var(--ink); }
+.sv-card em { display: block; font-style: normal; font-size: 12px; color: #8A9BB8; }
+.sv-rows { display: flex; flex-direction: column; gap: 8px; }
+.sv-row {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px;
+  border: 1px solid #E7EFFB; border-radius: 10px; background: #fff; padding: 10px 11px;
+}
+.sv-row b { font-size: 14px; font-weight: 600; }
+.sv-row span { font-size: 14px; color: var(--muted); }
+.sv-tag {
+  margin-left: auto; font-style: normal; font-size: 12.5px; font-weight: 600;
+  padding: 2px 8px; border-radius: 999px; color: #0E5A36; background: #E6F7EE;
+}
+.sv-tag.warn { color: #9A3412; background: #FFEEDF; }
+.sv-path { display: flex; flex-wrap: wrap; gap: 6px; }
+.sv-path b {
+  font-size: 12.5px; font-weight: 600; padding: 4px 9px; border-radius: 7px;
+  color: #23406B; background: #F1F6FF; border: 1px solid #E1EBFB;
+}
+.sv-path b.pri { color: #fff; background: linear-gradient(135deg, #1A5CFF, #00A0E9); border-color: transparent; }
+.sv-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.sv-chip {
+  font-style: normal; font-size: 12.5px; color: #9A3412; padding: 3px 9px;
+  border-radius: 999px; background: #FFF4E8; border: 1px dashed #F3C79A;
+}
+.sv-foot {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 10px;
+  margin-top: 2px; padding: 8px 10px; border-radius: 8px; background: #F4F8FF;
+  font-size: 13px; color: #5B6B85;
+}
+.sv-foot b { color: var(--ink); }
+.stage-foot { padding: 10px 12px 12px; border-top: 1px solid #EEF4FF; background: #FBFDFF; }
+.prog { height:4px; border-radius: 2px; background: #E3EDFF; overflow: hidden; }
+.prog i { display: block; height: 100%; width: 0; border-radius: 2px; background: linear-gradient(90deg, #1A5CFF, #00A0E9); transition: width .3s ease; }
+.stage-count { display: block; margin-top: 6px; font-size: 13px; color: #6B7E9E; }
+
+/* ============ 智能体两卡 ============ */
+.m-agents { display: flex; flex-direction: column; gap: 12px; }
+.m-agent {
+  border: 1px solid #C9DCFF; border-radius: var(--r); background: linear-gradient(180deg, #F7FAFF, #FFF);
+  box-shadow: var(--sh); padding: 16px 15px;
+}
+.m-agent h3 { font-size: 16px; margin-bottom: 6px; display: flex; gap: 8px; align-items: center; }
+.m-agent h3 i {
+  font-style: normal; font-size: 11px; font-weight: 700; color: #fff; padding: 3px 7px;
+  border-radius: 6px; background: linear-gradient(135deg, #1A5CFF, #00D4FF);
+}
+.m-agent p { font-size: 14px; color: var(--muted); }
+.m-agent .m-agent-audit { margin-top: 8px; font-size: 14px; color: #23406B; }
+
+/* ============ 号召区 + 页脚 + 固定底条 ============ */
+.cta {
+  padding: 44px 0 40px; color: #fff;
+  background:
+    radial-gradient(90% 70% at 10% 0%, rgba(0, 212, 255, .22), transparent 60%),
+    linear-gradient(150deg, #061A3A, #0B3D91 70%, #0A2C6B);
+}
+.cta h2 { font-size: 22px; line-height: 1.35; margin-bottom: 8px; }
+.cta p { font-size: 14px; color: #C6DAF7; margin-bottom: 6px; }
+.cta .cta-note { font-size: 13px; color: #93B4DE; }
+.cta .m-btn { margin-top: 16px; }
+.cta-link { display: flex; align-items: center; justify-content: center; min-height: var(--tap); margin-top: 6px; font-size: 14px; color: #CFE4FF; }
+.cta-link:active { opacity: .72; }
+.m-foot { padding: 24px 0 26px; background: #F7FAFF; border-top: 1px solid var(--line); }
+.m-foot p { font-size:12.5px;color:#5B6B85;line-height: 1.8; text-align: center; }
+.m-foot .m-foot-brand b { color: #41526E; font-weight: 600; }
+.m-foot .m-foot-brand i { font-style: normal; color: #7C8CA6; }
+.m-foot a { color: #5B6B85; text-decoration: underline; text-underline-offset: 2px; }
+.m-bar {
+  position:fixed;bottom:0;height:64px;left:0;right:0;z-index:70;
+  display: flex; align-items: center; gap: 10px;
+  padding: 0 14px;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: rgba(255, 255, 255, .96);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid var(--line);
+  box-shadow: 0 -6px 20px rgba(16, 42, 86, .08);
+}
+.m-bar .m-btn { flex: 0 0 60%; width:60%; }
+.m-bar .m-bar-link {
+  flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center;
+  min-height: var(--tap); font-size: 14px; font-weight: 600; color: #23406B;
+}
+.m-bar .m-bar-link:active { color: var(--blue); }
+
+/* ============ 申请体验模态 ============ */
+.m-modal {
+  position: fixed; inset: 0; z-index: 95; display: flex; align-items: center; justify-content: center;
+  padding: 16px;
+}
+.m-modal-mask { position: absolute; inset: 0; background: rgba(4, 18, 40, .58); }
+.m-modal-card {
+  position: relative; z-index: 1; width: 100%; max-width: 420px; max-height: 88vh; overflow-y: auto;
+  background: #fff; border-radius: 14px; box-shadow: 0 24px 60px rgba(4, 18, 40, .34);
+  padding: 16px 16px calc(16px + env(safe-area-inset-bottom));
+}
+.m-modal-hd { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+.m-modal-hd b { font-size: 17px; }
+.m-modal-x {
+  width: var(--tap); height: var(--tap); flex: 0 0 44px; border: 1px solid var(--line);
+  border-radius: 10px; background: #fff; font-size: 22px; line-height: 1; cursor: pointer;
+}
+.m-modal-x:active { background: var(--bg); }
+.m-field { display: block; margin-bottom: 12px; }
+.m-field span { display: block; font-size: 13.5px; font-weight: 600; color: #23406B; margin-bottom: 6px; }
+.m-field span em { font-style: normal; color: var(--warn); margin-left: 2px; }
+.m-field input, .m-field select, .m-field textarea {
+  width: 100%; min-height: var(--tap); padding: 0 12px; border: 1px solid var(--line);
+  border-radius: 10px; background: #FBFDFF; color: var(--ink); font-size: 16px; line-height: 1.4;
+  -webkit-appearance: none; appearance: none;
+}
+.m-field select {
+  background-image: linear-gradient(45deg, transparent 50%, #7A8CAB 50%), linear-gradient(135deg, #7A8CAB 50%, transparent 50%);
+  background-position: calc(100% - 18px) 50%, calc(100% - 13px) 50%;
+  background-size: 5px 5px, 5px 5px; background-repeat: no-repeat;
+}
+.m-field textarea { padding: 11px 12px; min-height: 92px; resize: vertical; }
+.m-field input:focus, .m-field select:focus, .m-field textarea:focus { border-color: #9BBBFA; background: #fff; outline: none; }
+.m-form-err { font-size: 14px; color: var(--warn); margin: 0 0 10px; }
+.m-form-ok { font-size: 14px; color: var(--ok); margin: 0 0 10px; }
+.m-modal-ft { display: flex; gap: 10px; margin-top: 4px; }
+.m-modal-ft .m-btn { flex: 1 1 0; }
+.m-modal-ft .m-btn--line { color: #23406B; background: #fff; border: 1px solid var(--line); }
+.m-modal-ft .m-btn--line:active { background: var(--bg); }
+
+/* 返回顶部：出现时不与 .m-bar 重叠（底距 = 64px 底条 + 安全区 + 间距） */
+.to-top {
+  position: fixed; right: 12px; bottom: calc(84px + env(safe-area-inset-bottom)); z-index: 65;
+  width: var(--tap); height: var(--tap); display: none; align-items: center; justify-content: center;
+  border: 1px solid var(--line); border-radius: 50%; background: #fff; color: var(--blue);
+  font-size: 18px; box-shadow: 0 6px 18px rgba(16, 42, 86, .16); cursor: pointer;
+}
+.to-top.on { display: inline-flex; }
+.to-top:active { background: #EAF2FF; }
+
+/* ============ 平板：容器居中 680px，仍单列（不做 PC 双栏） ============ */
+@media (min-width: 768px) {
+  .m-wrap { max-width: 680px; padding: 0 24px; }
+  .m-hero { padding: 40px 0 44px; }
+  .stage-tabs { margin: 0 0 16px; padding: 2px 0 4px; }
+  .m-sec, #demo.sec--stage { padding: 64px 0; }
+  .m-cards { gap: 14px; }
+  .m-modal-card { max-width: 440px; }
+  .to-top { right: calc(50% - 340px + 12px); }
+}
+
+/* ============ 减弱动效：关动画，保手动可用 ============ */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+  .type-line .caret { animation: none !important; opacity: 1; }
+}
+/* ==========================================================================
+   宣传落地页 v3 组件（六区块 / 六卡 / AI 工作台 / 产品架构 / 页签 / 案例）
+   只在 body[data-landing-version="v3"] 下生效，v2 页面零影响。
+   ========================================================================== */
+
+/* ---------- HERO 下方六卡（压住 HERO 下沿） ---------- */
+.hero{padding-bottom:0;}
+.hero-cards{position:relative;z-index:20;display:grid;grid-template-columns:repeat(6,1fr);gap:14px;
+  max-width:1200px;margin:-54px auto 0;padding:0 40px;}
+.hero-cards .hc{display:flex;flex-direction:column;gap:6px;background:#fff;border-radius:10px;
+  padding:16px 16px 18px;box-shadow:0 10px 28px rgba(10,31,68,.14);text-decoration:none;
+  transition:transform .2s,box-shadow .2s;}
+.hero-cards .hc::before{content:"";width:22px;height:22px;border-radius:6px;
+  background:linear-gradient(135deg,#1A5CFF,#00D4FF);}
+.hero-cards .hc b{font-size:16px;color:#0F172A;}
+.hero-cards .hc span{font-size:12.5px;line-height:1.5;color:#5A6C8C;}
+.hero-cards .hc:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(10,31,68,.2);}
+@media (max-width:1100px){
+  .hero-cards{display:flex;overflow-x:auto;gap:10px;padding:0 20px;margin-top:-40px;
+    scrollbar-width:thin;-webkit-overflow-scrolling:touch;}
+  .hero-cards .hc{flex:0 0 150px;}
+}
+
+/* ---------- HERO 右列：AI 工作台模拟窗（PC 沿用白窗契约类名；手机版用 .m-wb） ---------- */
+.wb-window .mock-body{grid-template-columns:104px 1fr;}
+.wb-window .mock-side-item.on{background:#E6F0FF;color:#1A5CFF;font-weight:600;}
+.wb-tabs .mock-tab{font-size:12px;}
+.wb-window .mock-main{padding:14px;min-height:300px;}
+.wb-screen{display:flex;flex-direction:column;gap:10px;}
+.wb-screen[hidden]{display:none;}
+.wb-who{font-size:11.5px;color:#7B8CA8;letter-spacing:.02em;}
+.wb-screen .tool-card span{color:#7B8CA8;}
+.wb-screen .tool-card b{color:#0A1F44;}
+.wb-note{font-size:11.5px;color:#8A4B00;background:#FFF6EC;border:1px solid #FFE0BF;border-radius:8px;
+  padding:6px 9px;line-height:1.5;}
+@media (prefers-reduced-motion:reduce){.hero-cards .hc{transition:none;}}
+
+/* ---------- 产品架构 ---------- */
+.sec--arch{position:relative;}
+.arch-tabs{margin:0 auto 22px;}
+.tabs-h{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;}
+.tab-h{height:44px;padding:0 22px;border-radius:999px;border:1px solid #DCE7FB;background:#EFF4FF;
+  color:#3D4E68;font-size:15px;cursor:pointer;transition:.18s;}
+.tab-h:hover{background:#E5EEFF;}
+.tab-h[aria-selected="true"]{background:#1A5CFF;border-color:#1A5CFF;color:#fff;font-weight:600;
+  box-shadow:0 6px 14px rgba(26,92,255,.24);}
+.arch-panel[hidden]{display:none;}
+.arch-diagram{display:flex;flex-direction:column;gap:12px;background:#F8FBFF;border:1px solid #E3ECFF;
+  border-radius:12px;padding:20px;}
+.arch-layer{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:start;
+  background:#fff;border:1px solid #E8F0FD;border-radius:10px;padding:14px 16px;}
+.arch-tag{font-size:12.5px;font-weight:700;color:#1A5CFF;background:#EAF1FF;border-radius:6px;
+  padding:6px 8px;text-align:center;line-height:1.4;}
+.arch-chips{display:flex;flex-wrap:wrap;gap:8px;}
+.arch-chip{font-size:13px;color:#2A4A7F;background:#F2F7FF;border:1px solid #E1EBFB;border-radius:999px;
+  padding:5px 12px;line-height:1.4;}
+.arch-mid{grid-template-columns:1fr 1.6fr 1fr;}
+.arch-col{min-width:0;}
+.arch-col b{display:block;font-size:13px;color:#0F172A;margin-bottom:8px;}
+.arch-col .arch-chip{font-size:12.5px;}
+.arch-core .mod{border:1px solid #E3ECFF;border-radius:8px;padding:8px 10px;margin-bottom:8px;background:#FBFDFF;}
+.arch-core .mod b{font-size:12.5px;color:#12233F;margin-bottom:4px;}
+.arch-core .mod span{font-size:11.5px;color:#5A6C8C;line-height:1.5;}
+.arch-stats{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px;}
+.arch-stats li{font-size:12.5px;color:#3D4E68;background:#F8FAFF;border-left:3px solid #1A5CFF;
+  border-radius:4px;padding:6px 9px;}
+.arch-platforms{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;background:transparent;
+  border:0;padding:0;}
+.pf-card{background:#fff;border:1px solid #E3ECFF;border-radius:10px;padding:14px 16px;
+  box-shadow:0 6px 18px rgba(59,81,124,.06);}
+.pf-card h4{margin:0 0 4px;font-size:15px;color:#0F172A;}
+.pf-card p{margin:0 0 10px;font-size:12px;color:#7B8CA8;line-height:1.5;}
+.pf-card .arch-chips{gap:6px;}
+.pf-card .arch-chip{font-size:11.5px;padding:4px 9px;}
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.value-card{background:#fff;border:1px solid #E8F0FD;border-radius:10px;padding:20px;
+  box-shadow:0 6px 18px rgba(59,81,124,.06);}
+.value-card i{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;
+  border-radius:8px;background:#EAF1FF;color:#1A5CFF;font-style:normal;font-size:13px;font-weight:700;
+  margin-bottom:10px;}
+.value-card b{display:block;font-size:16px;color:#0F172A;margin-bottom:6px;}
+.value-card p{margin:0;font-size:13px;line-height:1.6;color:#565E6D;}
+.lifecycle{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+.lc-step{position:relative;background:#fff;border:1px solid #E8F0FD;border-radius:10px;padding:16px 16px 18px;
+  box-shadow:0 6px 18px rgba(59,81,124,.06);}
+.lc-step em{font-style:normal;font-size:12px;font-weight:700;color:#1A5CFF;}
+.lc-step b{display:block;font-size:14.5px;color:#0F172A;margin:6px 0 4px;}
+.lc-step p{margin:0;font-size:12.5px;line-height:1.55;color:#5A6C8C;}
+.lc-step::after{content:"";position:absolute;right:-9px;top:50%;width:8px;height:2px;background:#C7D8FA;}
+.lc-step:nth-child(4n)::after,.lc-step:last-child::after{display:none;}
+
+/* ---------- 产品功能：横向页签 ---------- */
+.feat-tabs{margin:0 auto 24px;}
+.feat-panel[hidden]{display:none;}
+.feat-panel{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:start;}
+.feat-copy h3{margin:0 0 8px;font-size:24px;line-height:1.35;color:#0F172A;}
+.feat-copy>p{margin:0 0 18px;font-size:14.5px;line-height:1.7;color:#565E6D;}
+.feat-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.feat-cards .card{padding:16px 18px;box-shadow:0 4px 10px #E9EEFA;}
+.feat-cards .card h4{margin:0 0 6px;font-size:15px;color:#0F172A;}
+.feat-cards .card p{margin:0;font-size:12.5px;line-height:1.55;color:#5A6C8C;}
+
+/* ---------- 纵向页签（产品亮点 / 客户案例） ---------- */
+.tabs-v{display:grid;grid-template-columns:280px 1fr;gap:28px;align-items:start;}
+.vt-list{display:flex;flex-direction:column;gap:10px;}
+.vt-btn{text-align:left;border:1px solid #E3ECFF;background:#F8FBFF;border-radius:10px;padding:14px 16px;
+  cursor:pointer;transition:.18s;}
+.vt-btn b{display:block;font-size:15px;color:#0F172A;margin-bottom:4px;}
+.vt-btn span{font-size:12.5px;color:#7B8CA8;line-height:1.5;}
+.vt-btn:hover{background:#EFF4FF;}
+.vt-btn[aria-selected="true"]{background:#fff;border-color:#F0B27A;box-shadow:0 10px 24px rgba(15,23,42,.08);}
+.vt-btn[aria-selected="true"] b{color:#C2410C;}
+.vt-body{background:#fff;border:1px solid #E8F0FD;border-radius:12px;padding:26px 28px;
+  box-shadow:0 10px 30px rgba(59,81,124,.08);min-height:300px;}
+.vt-panel[hidden]{display:none;}
+.vt-panel h3{margin:0 0 8px;font-size:22px;line-height:1.35;color:#0F172A;}
+.vt-panel>p{margin:0 0 16px;font-size:14px;line-height:1.7;color:#4B5A70;}
+.vt-points{list-style:none;margin:0 0 14px;padding:0;}
+.vt-points li{position:relative;padding-left:20px;font-size:13px;line-height:1.7;color:#3D4E68;}
+.vt-points li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;
+  background:#1A5CFF;}
+.vt-metric{display:inline-flex;align-items:baseline;gap:6px;font-size:13px;color:#7B8CA8;
+  background:#F5F9FF;border-radius:8px;padding:8px 12px;}
+.vt-metric b{font-size:22px;color:#1A5CFF;font-variant-numeric:tabular-nums;}
+.case-tags{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;}
+.case-tags div{background:#F8FBFF;border:1px solid #E8F0FD;border-radius:8px;padding:10px 12px;
+  font-size:12.5px;line-height:1.55;color:#3D4E68;}
+.case-tags b{display:block;font-size:12px;color:#1A5CFF;margin-bottom:3px;}
+
+/* ---------- 常见咨询 ---------- */
+.sec--faq{background:#fff;}
+.faq-list{max-width:920px;margin:0 auto;display:flex;flex-direction:column;gap:10px;}
+.faq-item{border:1px solid #E3ECFF;border-radius:10px;background:#F8FBFF;padding:0 18px;}
+.faq-item[open]{background:#fff;box-shadow:0 8px 22px rgba(59,81,124,.08);}
+.faq-item summary{cursor:pointer;list-style:none;padding:16px 0;font-size:15.5px;font-weight:600;color:#0F172A;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{content:"+";font-size:20px;color:#1A5CFF;font-weight:400;line-height:1;}
+.faq-item[open] summary::after{content:"−";}
+.faq-item p{margin:0 0 16px;font-size:13.5px;line-height:1.75;color:#4B5A70;}
+
+@media (max-width:1100px){
+  .feat-panel{grid-template-columns:1fr;}
+  .tabs-v{grid-template-columns:1fr;}
+  .vt-list{flex-direction:row;overflow-x:auto;padding-bottom:6px;}
+  .vt-btn{flex:0 0 200px;}
+  .value-grid{grid-template-columns:1fr 1fr;}
+  .lifecycle{grid-template-columns:1fr 1fr;}
+  .arch-mid{grid-template-columns:1fr;}
+  .arch-platforms{grid-template-columns:1fr;}
+}
+
+/* ==========================================================================
+   手机版（m- 前缀，只在 index_m.html 出现）
+   ========================================================================== */
+.m-hero{padding-bottom:64px;}
+.m-hero .m-hero-actions,.m-hero .m-cta{margin-bottom:0;}
+.m-wb-tabs{display:flex;gap:6px;margin-bottom:8px;}
+.m-wb-tab{flex:1;border:1px solid #DCE7FB;background:#EFF4FF;color:#3D4E68;border-radius:999px;padding:6px 4px;font-size:12px;}
+.m-wb-tab.on{background:#1A5CFF;border-color:#1A5CFF;color:#fff;font-weight:600;}
+.m-wb[hidden]{display:none;}
+.m-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:-34px 16px 0;position:relative;z-index:20;}
+.m-cards a{background:#fff;border-radius:12px;padding:12px 12px 14px;box-shadow:0 8px 22px rgba(10,31,68,.12);
+  text-decoration:none;color:#0F172A;font-size:13.5px;font-weight:600;display:flex;flex-direction:column;gap:4px;}
+.m-cards a::before{content:"";width:18px;height:18px;border-radius:5px;background:linear-gradient(135deg,#1A5CFF,#00D4FF);}
+.m-cards a span{font-weight:400;font-size:11.5px;color:#7B8CA8;line-height:1.45;}
+.m-wb{margin:16px 16px 0;background:#fff;border-radius:14px;box-shadow:0 10px 26px rgba(10,31,68,.12);padding:14px;}
+.m-wb h4{margin:0 0 10px;font-size:13px;color:#0A1F44;display:flex;align-items:center;gap:6px;}
+.m-wb h4 i{width:8px;height:8px;border-radius:50%;background:#28C840;font-style:normal;}
+.m-wb .chat{font-size:12px;line-height:1.55;border-radius:9px;padding:8px 10px;margin-bottom:8px;}
+.m-wb .u{background:#1A5CFF;color:#fff;margin-left:auto;max-width:82%;}
+.m-wb .b{background:#F1F5FF;color:#22304A;}
+.m-wb .tools{display:flex;gap:6px;margin-bottom:8px;}
+.m-wb .tools b{flex:1;text-align:center;font-size:11px;font-weight:500;background:#F8FAFF;border:1px solid #E3ECFF;
+  border-radius:8px;padding:6px 4px;color:#3D4E68;}
+.m-wb .ok{display:flex;justify-content:space-between;align-items:center;background:#FFF6EC;border:1px solid #FFE0BF;
+  color:#8A4B00;border-radius:8px;padding:7px 10px;font-size:11.5px;}
+.m-wb .ok b{background:#FF8A3D;color:#fff;border-radius:5px;padding:2px 8px;font-size:11px;}
+.m-sec--arch .m-tabs,.m-sec--feat .m-tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:14px;
+  scrollbar-width:none;}
+.m-sec--arch .m-tabs::-webkit-scrollbar,.m-sec--feat .m-tabs::-webkit-scrollbar{display:none;}
+.m-tab{flex:0 0 auto;border:1px solid #DCE7FB;background:#EFF4FF;color:#3D4E68;border-radius:999px;
+  padding:8px 14px;font-size:13px;}
+.m-tab[aria-selected="true"]{background:#1A5CFF;border-color:#1A5CFF;color:#fff;font-weight:600;}
+.m-arch-part{background:#fff;border:1px solid #E8F0FD;border-radius:12px;padding:14px;margin-bottom:10px;}
+.m-arch-part>b{display:block;font-size:13px;color:#1A5CFF;margin-bottom:8px;}
+.m-chips{display:flex;flex-wrap:wrap;gap:6px;}
+.m-chips span{font-size:12px;color:#2A4A7F;background:#F2F7FF;border:1px solid #E1EBFB;border-radius:999px;
+  padding:4px 9px;}
+.m-pf{background:#FBFDFF;border:1px solid #E3ECFF;border-radius:10px;padding:12px;margin-bottom:8px;}
+.m-pf b{font-size:13px;color:#0F172A;}
+.m-pf p{margin:4px 0 8px;font-size:11.5px;color:#7B8CA8;line-height:1.5;}
+.m-value{display:grid;grid-template-columns:1fr;gap:8px;}
+.m-value div{background:#fff;border:1px solid #E8F0FD;border-radius:10px;padding:12px 14px;}
+.m-value b{display:block;font-size:13.5px;color:#0F172A;margin-bottom:3px;}
+.m-value span{font-size:12px;line-height:1.55;color:#5A6C8C;}
+.m-flow{display:grid;grid-template-columns:1fr;gap:8px;}
+.m-flow div{display:flex;gap:10px;background:#fff;border:1px solid #E8F0FD;border-radius:10px;padding:10px 12px;}
+.m-flow em{font-style:normal;font-size:12px;font-weight:700;color:#1A5CFF;flex:0 0 22px;}
+.m-flow b{font-size:13px;color:#0F172A;display:block;margin-bottom:2px;}
+.m-flow span{font-size:12px;color:#5A6C8C;line-height:1.5;}
+.m-faq details{background:#F8FBFF;border:1px solid #E3ECFF;border-radius:10px;margin-bottom:8px;padding:0 14px;}
+.m-faq details[open]{background:#fff;}
+.m-faq summary{cursor:pointer;list-style:none;padding:13px 0;font-size:14px;font-weight:600;color:#0F172A;}
+.m-faq summary::-webkit-details-marker{display:none;}
+.m-faq p{margin:0 0 12px;font-size:12.5px;line-height:1.7;color:#4B5A70;}
+.m-case-tags{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;}
+.m-case-tags div{background:#F8FBFF;border:1px solid #E8F0FD;border-radius:8px;padding:8px 10px;
+  font-size:11.5px;line-height:1.5;color:#3D4E68;}
+.m-case-tags b{display:block;font-size:11px;color:#1A5CFF;margin-bottom:2px;}
+
+.feat-visual .shot{aspect-ratio:auto;min-height:300px;}
+.shot-li{display:flex;align-items:flex-start;gap:8px;padding:7px 0;border-bottom:1px dashed #EDF2FA;font-size:11.5px;line-height:1.45;color:#4B5A70;}
+.shot-li i{flex:none;width:22px;height:9px;border-radius:3px;background:#DCE9FF;margin-top:3px;}
+.shot-li span{min-width:0;}
+
+.m-head{display:flex;flex-direction:column;gap:8px;margin-bottom:20px;}
+.m-head h2{font-size:22px;line-height:1.35;font-weight:700;color:#0F172A;margin:0;overflow-wrap:anywhere;}
+.m-head p{margin:0;font-size:13px;line-height:1.6;color:#5A6C8C;}
+.m-sec{overflow-x:clip;}
+
+.m-sec--feat .m-desc,.m-sec--arch .m-desc,.m-sec .m-feat-panel .m-desc{color:#4B5A70;font-size:13.5px;line-height:1.7;}
+.m-feat-panel .m-desc{margin:0 0 12px;}
+
+/* ==========================================================================
+   v3.1 修正：六卡独立区 / 功能架构表格 / 业务全流程环形 / 统一模板
+   ========================================================================== */
+
+/* 六卡独立成段，不再压 hero */
+.sec--cards{padding:32px 0 36px;background:#fff;border-bottom:1px solid #EFF3FB;}
+.hero-cards{margin:0;padding:0;grid-template-columns:repeat(6,1fr);gap:14px;}
+.hero-cards .hc{padding:16px 16px 18px;gap:8px;box-shadow:0 6px 18px rgba(59,81,124,.08);border:1px solid #E8F0FD;}
+.hero-cards .hc::before{display:none;}
+.hero-cards .hc b{display:flex;align-items:center;gap:8px;font-size:16px;color:#0F172A;font-weight:700;}
+.hero-cards .hc b i{flex:none;width:22px;height:22px;border-radius:6px;
+  background:linear-gradient(135deg,#1A5CFF,#00D4FF);}
+.hero-cards .hc span{font-size:12.5px;line-height:1.5;color:#5A6C8C;}
+
+/* ---------- 功能架构：参考页表格版式 ---------- */
+.ar-board{display:grid;grid-template-columns:84px 1fr;grid-template-rows:auto 1fr auto;gap:10px;
+  background:#F7FAFF;border:1px solid #E3ECFF;border-radius:8px;padding:12px;}
+.ar-label{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  color:#fff;border-radius:4px;font-size:14px;font-weight:700;line-height:1.25;text-align:center;}
+.ar-l1{background:#7EB2F2;}.ar-l2{background:#2F6FD0;}.ar-l3{background:#2B3A55;}
+.ar-row1,.ar-row2{display:flex;flex-direction:column;gap:8px;min-width:0;}
+.ar-banner{background:#EAF4FF;border:1px solid #CFE3FA;border-radius:4px;text-align:center;padding:6px;
+  font-size:14px;color:#2C3E57;font-weight:600;}
+.ar-roles{display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+.ar-role{flex:1;min-width:110px;text-align:center;border:1px solid #CFE3FA;background:#fff;border-radius:4px;
+  padding:8px 6px;font-size:13px;color:#22304A;}
+.ar-arrow{color:#9DB8DC;font-size:13px;}
+.ar-cols{display:grid;grid-template-columns:1fr 2.3fr 1fr .95fr;gap:10px;align-items:start;}
+.ar-col{border:1px solid #D9E6F7;border-radius:4px;background:#F2F8FF;padding:8px;
+  display:flex;flex-direction:column;gap:6px;min-width:0;}
+.ar-col-hd{font-size:13px;color:#2C3E57;text-align:center;background:#DCEBFF;border-radius:3px;
+  padding:5px 4px;font-weight:600;display:block;}
+.ar-green{background:#3AAE7E;color:#fff;border-radius:3px;padding:5px 4px;text-align:center;font-size:12.5px;}
+.ar-mods{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:transparent;border:0;padding:0;}
+.ar-mod{border:1px solid #D9E6F7;background:#F2F8FF;border-radius:4px;padding:7px;min-width:0;}
+.ar-mod-hd{display:block;background:#DCEBFF;color:#2C3E57;text-align:center;font-size:13px;
+  border-radius:3px;padding:5px;margin-bottom:6px;font-weight:600;}
+.ar-item{display:block;background:#fff;border:1px solid #DCE7F6;border-radius:3px;text-align:center;
+  font-size:12.5px;color:#33415C;padding:6px 4px;margin-bottom:5px;}
+.ar-item:last-child{margin-bottom:0;}
+.ar-util{display:flex;flex-wrap:wrap;gap:6px;align-items:center;}
+.ar-util-hd{background:#DCEBFF;border-radius:3px;padding:5px 8px;font-size:12.5px;color:#2C3E57;font-weight:600;}
+.ar-pill{background:#EAF4FF;border:1px solid #CFE3FA;border-radius:3px;padding:5px 10px;font-size:12.5px;color:#33415C;}
+.ar-row3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+.ar-pf{border:1px solid #D9E6F7;border-radius:4px;background:#F2F8FF;padding:8px;min-width:0;}
+.ar-pf-hd{background:#DCEBFF;border-radius:3px;text-align:center;padding:5px;font-size:13px;
+  font-weight:600;color:#2C3E57;margin-bottom:6px;}
+.ar-pf-items{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;}
+.ar-pf-items .ar-item{margin:0;font-size:11.5px;padding:5px 3px;}
+.ar-pf-note{font-size:11.5px;color:#6B7FA8;margin-top:6px;text-align:center;}
+
+/* ---------- 业务全流程：参考页环形 ---------- */
+.lf-wrap{display:grid;grid-template-columns:170px 1fr 170px;gap:8px;align-items:center;
+  background:#fff;border:1px solid #EDF3FE;border-radius:10px;padding:18px 10px;}
+.lf-left{display:flex;flex-direction:column;gap:12px;align-items:center;position:relative;}
+.lf-tech{width:96px;height:96px;border-radius:50%;background:#3E7BFA;color:#fff;font-size:13px;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 8px 18px rgba(62,123,250,.25);}
+.lf-ar{position:absolute;right:-14px;top:50%;width:0;height:0;border-left:14px solid #4D8DF6;
+  border-top:9px solid transparent;border-bottom:9px solid transparent;transform:translateY(-50%);}
+.lf-ar.right{position:static;transform:none;align-self:center;}
+.lf-mid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);
+  gap:4px;min-height:430px;}
+.lf-center{grid-area:2/2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  width:132px;height:132px;border-radius:50%;background:linear-gradient(135deg,#1A5CFF,#4D8DF6);color:#fff;
+  justify-self:center;align-self:center;box-shadow:0 12px 28px rgba(26,92,255,.28);}
+.lf-center b{font-size:15px;}.lf-center em{font-style:normal;font-size:11px;opacity:.85;}
+.lf-node{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:0;}
+.lf-node b{font-size:12.5px;font-weight:600;text-align:center;}
+.lf-ico{width:64px;height:64px;border-radius:50%;background:#EAF1FF;position:relative;flex:none;}
+.lf-ico::before,.lf-ico::after{content:"";position:absolute;bottom:18px;width:7px;border-radius:2px 2px 0 0;background:#2F6FD0;}
+.lf-ico::before{left:20px;height:14px;box-shadow:11px -6px 0 #2F6FD0,22px -12px 0 #2F6FD0;}
+.lf-ico.big{width:44px;height:44px;background:rgba(255,255,255,.22);}
+.lf-ico.big::before,.lf-ico.big::after{background:#fff;bottom:12px;}
+.lf-ico.big::before{left:13px;height:10px;box-shadow:8px -4px 0 #fff,16px -8px 0 #fff;}
+.lf-node.n1{grid-area:1/2;}.lf-node.n2{grid-area:1/3;}.lf-node.n3{grid-area:2/3;}
+.lf-node.n4{grid-area:3/3;}.lf-node.n5{grid-area:3/2;}.lf-node.n6{grid-area:3/1;}
+.lf-node.n7{grid-area:2/1;}.lf-node.n8{grid-area:1/1;}
+.lf-right{display:flex;flex-direction:column;gap:9px;align-items:center;position:relative;}
+.lf-right::before{content:"";position:absolute;left:-16px;top:50%;width:0;height:0;border-left:14px solid #4D8DF6;
+  border-top:9px solid transparent;border-bottom:9px solid transparent;transform:translateY(-50%);}
+.lf-pill{width:120px;text-align:center;background:#1A5CFF;color:#fff;border-radius:999px;padding:8px 6px;
+  font-size:12.5px;box-shadow:0 6px 14px rgba(26,92,255,.22);}
+
+/* 手机：六卡独立段 + 表格版式简化 */
+.m-sec--cards{padding:20px 0 22px;background:#fff;border-bottom:1px solid #EFF3FB;}
+.m-cards{margin:0;grid-template-columns:1fr 1fr;gap:10px;position:static;}
+.m-cards a{box-shadow:0 4px 14px rgba(59,81,124,.08);border:1px solid #E8F0FD;}
+.m-cards a::before{display:none;}
+.m-cards b{display:flex;align-items:center;gap:7px;font-size:13.5px;}
+.m-cards b i{flex:none;width:18px;height:18px;border-radius:5px;background:linear-gradient(135deg,#1A5CFF,#00D4FF);}
+.m-cards span{font-size:11.5px;color:#7B8CA8;line-height:1.45;}
+
+/* 侧栏两列，压缩中区高度；表头跨列 */
+.ar-side{display:grid;grid-template-columns:1fr 1fr;gap:6px;align-content:start;}
+.ar-side .ar-col-hd{grid-column:1/-1;}
+.ar-util{align-self:start;}
+
+/* 手机流程条：只外层卡片有边框 */
+.m-flow > div{display:flex;gap:10px;background:#fff;border:1px solid #E8F0FD;border-radius:10px;padding:12px 14px;}
+.m-flow > div > div{background:transparent;border:0;border-radius:0;padding:0;display:block;min-width:0;}
+.m-flow em{flex:0 0 24px;}
+
+/* 区块头收敛：架构去掉头部；功能只留标题；优势/案例/咨询固定标题 */
+.sec-head--solo{display:block;text-align:center;margin-bottom:30px;}
+.sec-head--solo .sec-title{margin:0;}
+.sec--arch{padding-top:56px;}
+.sec--features{padding-top:56px;}
+.sec--features .sec-head--solo{margin-bottom:24px;}
+.sec--highlights,.sec--cases,.sec--faq{padding-top:72px;}
+.m-sec--arch .m-head{margin-bottom:12px;}
+.m-sec--feat .m-head{margin-bottom:14px;}
+.sec-head--solo .sec-title{text-align:center;}
+
+/* v3.3 间距与中部区域收敛 */
+.sec--stage{padding-top:44px;}
+.sec--arch{padding-top:28px;}
+.arch-tabs{margin:0 auto 24px;}
+.sec--features{padding-top:48px;}
+.sec--highlights{padding-top:26px;}
+.sec--cases{padding-top:64px;}
+.sec--faq{padding-top:26px;}
+.sec-head--solo{margin-bottom:26px;}
+.ar-mid{border:1px solid #D9E6F7;background:#F2F8FF;border-radius:4px;padding:8px;
+  display:flex;flex-direction:column;gap:8px;}
+.ar-mid .ar-col{background:#fff;}
+.ar-util{padding-top:2px;}
+
+/* v3.4 中部左右结构：左侧 基础数据/模块/统计 + 底部提醒行；右侧 数字化组件/系统接口 */
+.ar-mid{display:grid;grid-template-columns:1fr 232px;gap:10px;align-items:stretch;
+  border:0;background:transparent;padding:0;}
+.ar-main{border:1px solid #D9E6F7;background:#fff;border-radius:4px;padding:8px;
+  display:flex;flex-direction:column;gap:8px;min-width:0;}
+.ar-main .ar-cols{grid-template-columns:1fr 2.3fr 1fr;}
+.ar-main .ar-col{background:#F2F8FF;}
+.ar-util{margin-top:auto;border-top:1px dashed #DCE7F6;padding-top:8px;}
+.ar-side{border:1px solid #D9E6F7;background:#F2F8FF;border-radius:4px;padding:8px;
+  display:grid;grid-template-columns:1fr 1fr;gap:6px;align-content:start;}
+
+/* 提醒行单行不折行 */
+.ar-util{gap:4px;flex-wrap:nowrap;}
+.ar-util .ar-pill{padding:4px 7px;font-size:12px;white-space:nowrap;}
+.ar-util .ar-util-hd{padding:4px 7px;font-size:12px;white-space:nowrap;}
+
+/* 提醒行左右铺满 */
+.ar-util{display:flex;flex-wrap:nowrap;gap:10px;align-items:center;}
+.ar-util .ar-pill,.ar-util .ar-util-hd{flex:1 1 0;min-width:0;text-align:center;white-space:nowrap;
+  padding:6px 8px;font-size:12.5px;}
+
+/* 提醒行：12 项等分铺满，不溢出 */
+.ar-util{gap:6px;}
+.ar-util .ar-pill,.ar-util .ar-util-hd{flex:1 1 0;font-size:11.5px;padding:5px 4px;letter-spacing:0;}
+
+/* 提醒行铺满：覆盖早前的 align-self:start */
+.ar-util{align-self:stretch;width:100%;}
+
+/* 产品功能：右侧模拟页面加蓝色高亮边框 */
+.feat-visual .shot{border:2px solid #1A5CFF;
+  box-shadow:0 0 0 5px rgba(26,92,255,.10),0 18px 40px rgba(26,92,255,.18);
+  border-radius:12px;overflow:hidden;}
+.feat-visual .shot .shot-bar{background:#EAF1FF;border-bottom:1px solid #CFE0FF;}
+
+/* 产品演示：去掉 kicker 与右侧链接，标题上下间距相等 */
+.sec--stage{padding-top:24px;}
+.sec--stage .stage-hd{margin-bottom:22px;}
+.stage-hd h2{margin:0;}
+
+</style>
+</head>
+<body id="top" data-hero-archetype="M1" data-body-archetype="V3-M" data-terminal="mobile-native" data-subsystem="教学质量与评价" data-landing-version="v3">
+<header class="topbar">
+  <a class="tb-brand" href="http://www.ccunc.com/m-index.html" title="苏柏亚 · 公司官网手机版"><i class="tb-logo" aria-hidden="true">苏</i><b>苏柏亚</b></a>
+  <button id="navBtn" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
+</header>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="站内目录" aria-hidden="true">
+  <div class="drawer-hd"><b>苏柏亚 · 慧点点</b><button class="drawer-x" type="button" data-drawer-close aria-label="关闭菜单">×</button></div>
+  <nav class="drawer-nav"><a href="#demo"><span>真界面演示</span><i aria-hidden="true"></i></a><a href="#agents"><span>智能体边界</span><i aria-hidden="true"></i></a><a href="#apply"><span>申请体验</span><i aria-hidden="true"></i></a></nav>
+  <button class="m-btn m-btn--pri drawer-cta" type="button" data-apply>申请体验</button>
+</aside>
+<div class="drawer-mask" id="drawerMask" aria-hidden="true"></div>
+<section class="m-hero" id="top">
+  <div class="m-hero-grid" aria-hidden="true"></div>
+  <div class="m-wrap m-hero-in">
+    <span class="m-badge">教学质量与评价 · 子系统 05</span>
+    <h1>AI 高校教务管理系统 · 教学质量与评价</h1>
+    <p class="m-slogan">评教督导检查，一张质量画像</p>
+    <div class="m-triple"><span><i aria-hidden="true"></i>评教可信</span><span><i aria-hidden="true"></i>督导闭环</span><span><i aria-hidden="true"></i>报告可公开</span></div>
+    <p class="m-desc">评教、督导与检查汇成一张教学质量画像</p>
+    <p class="m-desc">评教流于形式、督导意见断链、质量报告难产，这三个断点做成可回查的控制点。</p>
+    <p class="type-line" data-type aria-live="off"><span>这门课评教均分与评语，当场列清</span><i class="caret" aria-hidden="true"></i></p>
+    <div class="m-cta">
+      <a class="m-btn m-btn--pri" href="https://gitee.com/ccunc-hdd/dajkla" target="_blank" rel="noopener noreferrer">gitee源码</a>
+      <a class="m-btn m-btn--line" href="https://github.com/ccunc-hdd/dajkla" target="_blank" rel="noopener noreferrer">github源码</a>
+    </div>
+  </div>
+</section>
+<section class="m-sec m-sec--cards" aria-label="内容导航"><div class="m-wrap"><div class="m-cards"><a class="mc" href="#demo"><b><i aria-hidden="true"></i>产品演示</b><span>看一屏怎么干活</span></a>
+<a class="mc" href="#architecture"><b><i aria-hidden="true"></i>产品架构</b><span>三个视角看这套系统</span></a>
+<a class="mc" href="#features"><b><i aria-hidden="true"></i>产品功能</b><span>按模块逐项看</span></a>
+<a class="mc" href="#highlights"><b><i aria-hidden="true"></i>产品优势</b><span>选它的四个理由</span></a>
+<a class="mc" href="#cases"><b><i aria-hidden="true"></i>客户案例</b><span>三个同行的做法</span></a>
+<a class="mc" href="#faq"><b><i aria-hidden="true"></i>常见咨询</b><span>问得最多的几条</span></a></div></div></section>
+<div class="m-wb-wrap" aria-label="AI 工作台演示"><div class="m-wb-tabs" role="tablist"><button class="m-wb-tab on" type="button" data-wbtab="0" aria-selected="true">人人</button><button class="m-wb-tab" type="button" data-wbtab="1" aria-selected="false">岗位</button><button class="m-wb-tab" type="button" data-wbtab="2" aria-selected="false">部门</button></div><div class="m-wb" data-wbscreen="0"><h4><i aria-hidden="true"></i>人人 · 教学质量与评价工位</h4><div class="chat u">这门课评教均分与评语，当场列清</div><div class="chat b">评教、督导与检查汇成一张教学质量画像</div><div class="tools"><b>评教可信</b><b>督导闭环</b><b>报告可公开</b></div><div class="ok"><span>2 条待确认</span><b>确认</b></div></div><div class="m-wb" data-wbscreen="1" hidden><h4><i aria-hidden="true"></i>岗位 · 业务看板</h4><div class="chat u">督导意见整改到哪一步，一眼看清</div><div class="chat b">评教流于形式、督导意见断链、质量报告难产，这三个断点做成可回查的控制点。</div><div class="tools"><b>按角色</b><b>按模块</b><b>按状态</b></div><div class="ok"><span>待复核 1 条</span><b>确认</b></div></div><div class="m-wb" data-wbscreen="2" hidden><h4><i aria-hidden="true"></i>部门 · 审核工位</h4><div class="chat u">质量报告按学院发布，随时回查</div><div class="chat b">关键节点由人确认后回写，操作全程留痕。</div><div class="tools"><b>待办</b><b>已办</b><b>留痕</b></div><div class="ok"><span>分派给责任人</span><b>确认</b></div></div></div>
+<section class="sec--stage" id="demo" data-demo="stage">
+  <div class="m-wrap">
+    <div class="stage-hd"><h2>产品演示：从一次匿名评教，到一份全校质量报告</h2></div>
+    <div class="stage-tabs" role="tablist" aria-label="演示场景">
+<button class="stage-tab on" type="button" role="tab" id="tab-1" aria-selected="true" aria-controls="scene-1" data-scene="scene-1">评教分析看</button>
+<button class="stage-tab" type="button" role="tab" id="tab-2" aria-selected="false" aria-controls="scene-2" data-scene="scene-2">督导听课工</button>
+<button class="stage-tab" type="button" role="tab" id="tab-3" aria-selected="false" aria-controls="scene-3" data-scene="scene-3">质量报告中</button>
+<button class="stage-tab" type="button" role="tab" id="tab-4" aria-selected="false" aria-controls="scene-4" data-scene="scene-4">AI 接手</button>
+    </div>
+    <div class="stage-frame" id="stageFrame">
+      <div class="stage-bar">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="stage-url" data-url>demo.sbaiya.local/scene-1</span>
+        <span class="stage-tools">
+          <button type="button" data-replay aria-label="重播">重播</button>
+          <button type="button" data-pause aria-pressed="true" aria-label="暂停自动轮播">暂停</button>
+          <button type="button" data-full aria-label="放大演示台">放大</button>
+        </span>
+      </div>
+      <div class="stage-body">
+  <div class="stage-panel sv-app" data-scene="scene-1" role="tabpanel">
+    <div class="sv-crumb">工作台 / 教学质量与评价 / 评教分析看</div>
+    <div class="sv-acts"><b>刷新</b><b>导出</b><b class="pri">批量处理</b></div>
+    <div class="sv-kpi">
+<div class="sv-card sk2"><span>评教记录</span><b>12</b><em>模拟数据</em></div><div class="sv-card sk2"><span>课程</span><b>6</b><em>按课程统计</em></div><div class="sv-card sk2"><span>本屏评教</span><b>6</b><em>本屏 6 条</em></div><div class="sv-card sk2"><span>处理中</span><b>6</b><em>本屏待处理</em></div>
+    </div>
+    <div class="sv-rows">
+<div class="sv-row"><b>高等数学</b><span>理学院</span><span>4.6</span><i class="sv-tag">已发布</i></div><div class="sv-row"><b>大学语文</b><span>文学院</span><span>4.8</span><i class="sv-tag">已发布</i></div><div class="sv-row"><b>计算机基础</b><span>信息学院</span><span>4.3</span><i class="sv-tag warn">待汇总</i></div><div class="sv-row"><b>基础医学</b><span>医学院</span><span>4.7</span><i class="sv-tag">已发布</i></div><div class="sv-row"><b>管理学</b><span>商学院</span><span>4.5</span><i class="sv-tag warn">待汇总</i></div><div class="sv-row"><b>设计基础</b><span>艺术学院</span><span>4.9</span><i class="sv-tag">已发布</i></div>
+    </div>
+    <div class="sv-path"><b class="pri">发任务</b><b>学生评教</b><b>汇总分</b><b>看画像</b></div>
+    <div class="sv-chips"><em class="sv-chip">待确认 2 条</em><em class="sv-chip">分项打分与评语匿名提交，按课程学院汇总</em><em class="sv-chip">智能体给出异常评分与评语候选</em></div>
+    <div class="sv-foot"><span>已加载 <b>6</b> 条</span><span>待确认 <b>2</b> 条</span><span>同步 09:20</span><span>第 1 / 4 屏</span></div>
+  </div>
+  <div class="stage-panel sv-app" data-scene="scene-2" role="tabpanel" hidden>
+    <div class="sv-crumb">工作台 / 教学质量与评价 / 督导听课工</div>
+    <div class="sv-acts"><b>刷新</b><b>导出</b><b class="pri">批量处理</b></div>
+    <div class="sv-kpi">
+<div class="sv-card sk2"><span>听课记录</span><b>12</b><em>模拟数据</em></div><div class="sv-card sk2"><span>整改项</span><b>9</b><em>需跟踪</em></div><div class="sv-card sk2"><span>本屏听课</span><b>6</b><em>本屏 6 条</em></div><div class="sv-card sk2"><span>处理中</span><b>6</b><em>本屏待处理</em></div>
+    </div>
+    <div class="sv-rows">
+<div class="sv-row"><b>张老师</b><span>高等数学</span><span>板书偏快</span><i class="sv-tag">已整改</i></div><div class="sv-row"><b>李老师</b><span>大学语文</span><span>互动不足</span><i class="sv-tag">整改中</i></div><div class="sv-row"><b>王老师</b><span>计算机基础</span><span>课件更新</span><i class="sv-tag warn">待反馈</i></div><div class="sv-row"><b>赵老师</b><span>基础医学</span><span>节奏偏紧</span><i class="sv-tag">已整改</i></div><div class="sv-row"><b>陈老师</b><span>管理学</span><span>案例偏旧</span><i class="sv-tag">整改中</i></div><div class="sv-row"><b>刘老师</b><span>设计基础</span><span>实操偏少</span><i class="sv-tag warn">待反馈</i></div>
+    </div>
+    <div class="sv-path"><b class="pri">听课</b><b>记问题</b><b>提建议</b><b>跟整改</b></div>
+    <div class="sv-chips"><em class="sv-chip">待确认 2 条</em><em class="sv-chip">课堂问题与建议记录后跟踪整改闭环</em><em class="sv-chip">智能体给出问题归类与整改候选</em></div>
+    <div class="sv-foot"><span>已加载 <b>6</b> 条</span><span>待确认 <b>2</b> 条</span><span>同步 09:40</span><span>第 2 / 4 屏</span></div>
+  </div>
+  <div class="stage-panel sv-app" data-scene="scene-3" role="tabpanel" hidden>
+    <div class="sv-crumb">工作台 / 教学质量与评价 / 质量报告中</div>
+    <div class="sv-acts"><b>刷新</b><b>导出</b><b class="pri">批量处理</b></div>
+    <div class="sv-kpi">
+<div class="sv-card sk2"><span>报告</span><b>12</b><em>模拟数据</em></div><div class="sv-card sk2"><span>学院</span><b>6</b><em>覆盖 6 个学院</em></div><div class="sv-card sk2"><span>本屏报告</span><b>6</b><em>本屏 6 条</em></div><div class="sv-card sk2"><span>处理中</span><b>6</b><em>本屏待处理</em></div>
+    </div>
+    <div class="sv-rows">
+<div class="sv-row"><b>本科教学质量报告</b><span>学校</span><span>生师比 18:1</span><i class="sv-tag">已公开</i></div><div class="sv-row"><b>评教分析报告</b><span>理学院</span><span>均分 4.6</span><i class="sv-tag">已公开</i></div><div class="sv-row"><b>督导整改报告</b><span>文学院</span><span>整改率 90%</span><i class="sv-tag warn">待审核</i></div><div class="sv-row"><b>考试分析简报</b><span>信息学院</span><span>及格率 92%</span><i class="sv-tag">已公开</i></div><div class="sv-row"><b>课堂教学报告</b><span>医学院</span><span>均分 4.7</span><i class="sv-tag">草稿</i></div><div class="sv-row"><b>年度报告</b><span>学校</span><span>综合画像</span><i class="sv-tag warn">待发布</i></div>
+    </div>
+    <div class="sv-path"><b class="pri">选周期</b><b>汇数据</b><b>成稿</b><b>发布</b></div>
+    <div class="sv-chips"><em class="sv-chip">待确认 2 条</em><em class="sv-chip">汇总生师比、评教均分与及格率成稿发布</em><em class="sv-chip">智能体给出指标异常与草稿候选</em></div>
+    <div class="sv-foot"><span>已加载 <b>6</b> 条</span><span>待确认 <b>2</b> 条</span><span>同步 10:05</span><span>第 3 / 4 屏</span></div>
+  </div>
+  <div class="stage-panel sv-app" data-scene="scene-4" role="tabpanel" hidden>
+    <div class="sv-crumb">工作台 / 教学质量与评价 / AI 接手</div>
+    <div class="sv-acts"><b>刷新</b><b>导出</b><b class="pri">批量处理</b></div>
+    <div class="sv-kpi">
+<div class="sv-card sk2"><span>待核项</span><b>9</b><em>智能体已查</em></div><div class="sv-card sk2"><span>已核对</span><b>6</b><em>本屏 4 条</em></div><div class="sv-card sk2"><span>待确认</span><b>2</b><em>退回 1</em></div><div class="sv-card sk2"><span>处理中</span><b>6</b><em>本屏待处理</em></div>
+    </div>
+    <div class="sv-rows">
+<div class="sv-row"><b>评教样本</b><span>应评实评一致</span><span>评教任务</span><i class="sv-tag">已核对</i></div><div class="sv-row"><b>匿名性</b><span>不记录身份</span><span>评教记录</span><i class="sv-tag">已核对</i></div><div class="sv-row"><b>督导整改</b><span>问题有结论</span><span>听课记录</span><i class="sv-tag warn">待确认</i></div><div class="sv-row"><b>检查结论</b><span>口径一致</span><span>教学检查</span><i class="sv-tag">已核对</i></div><div class="sv-row"><b>报告指标</b><span>与源数据一致</span><span>质量报告</span><i class="sv-tag warn">待确认</i></div><div class="sv-row"><b>发布范围</b><span>限期可见</span><span>报告中心</span><i class="sv-tag">已核对</i></div>
+    </div>
+    <div class="sv-path"><b class="pri">智能体查</b><b>智能体校</b><b>成稿</b><b>人确认</b></div>
+    <div class="sv-chips"><em class="sv-chip">待确认 2 条</em><em class="sv-chip">既能查询比对，也能调用 MCP 工具起草报告与回写</em><em class="sv-chip">写库与发布由人确认</em></div>
+    <div class="sv-foot"><span>已加载 <b>6</b> 条</span><span>待确认 <b>2</b> 条</span><span>同步 10:12</span><span>第 4 / 4 屏</span></div>
+  </div>
+      </div>
+      <div class="stage-foot">
+        <div class="prog"><i data-prog style="width:0%"></i></div>
+        <span class="stage-count" data-count>场景 1 / 4 · 自动轮播中</span>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="m-sec m-sec--arch" id="architecture" data-arch>
+  <div class="m-wrap">
+  <div class="m-tabs" role="tablist">
+    <button class="m-tab" type="button" data-arch-tab="arch" aria-selected="true">功能架构</button>
+    <button class="m-tab" type="button" data-arch-tab="value" aria-selected="false">作用价值</button>
+    <button class="m-tab" type="button" data-arch-tab="flow" aria-selected="false">业务全流程</button>
+  </div>
+  <div class="m-arch-panel" data-arch-panel="arch"><div class="m-arch-part"><b>核心业务角色</b><div class="m-chips"><span class="arch-chip">质量管理员</span><span class="arch-chip">督导专家</span><span class="arch-chip">学院教务员</span><span class="arch-chip">校领导</span></div></div><div class="m-arch-part"><b>基础数据</b><div class="m-chips"><span class="arch-chip">课程与任课</span><span class="arch-chip">评教任务与记录</span><span class="arch-chip">督导听课记录</span><span class="arch-chip">教学检查结论</span></div></div><div class="m-arch-part"><b>核心档案</b><div class="m-chips"></div></div><div class="m-arch-part"><b>业务办理</b><div class="m-chips"></div></div><div class="m-arch-part"><b>结果与分析</b><div class="m-chips"></div></div><div class="m-arch-part"><b>统计分析</b><div class="m-chips"><span class="arch-chip">评教均分</span><span class="arch-chip">整改闭环率</span><span class="arch-chip">报告公开数</span></div></div><div class="m-pf"><b>慧点点智能开发平台</b><p>十大引擎 · 三大资产 · 七阶段 SOP</p><div class="m-chips"><span class="arch-chip">表单引擎</span><span class="arch-chip">页面模板</span><span class="arch-chip">流程引擎</span><span class="arch-chip">规则引擎</span><span class="arch-chip">消息引擎</span><span class="arch-chip">报表引擎</span><span class="arch-chip">大屏引擎</span><span class="arch-chip">业务模型</span><span class="arch-chip">集成中心</span><span class="arch-chip">数据中心</span><span class="arch-chip">模型资产</span><span class="arch-chip">页面资产</span><span class="arch-chip">套件资产</span></div></div><div class="m-pf"><b>AI 工作台</b><p>伴随式 · 源生 · 人机共决</p><div class="m-chips"><span class="arch-chip">伴随式入口</span><span class="arch-chip">源生入口</span><span class="arch-chip">三栏作业</span><span class="arch-chip">四阶段 SOP</span><span class="arch-chip">人机共决</span><span class="arch-chip">会话回放</span><span class="arch-chip">SOP 自定义</span><span class="arch-chip">系统挂接</span></div></div><div class="m-pf"><b>AI 中台</b><p>五库 · MCP 工具 · 全程可审计</p><div class="m-chips"><span class="arch-chip">知识库</span><span class="arch-chip">技能库</span><span class="arch-chip">提示词库</span><span class="arch-chip">MCP 工具库</span><span class="arch-chip">SOP 库</span><span class="arch-chip">四层架构</span><span class="arch-chip">八项机制</span><span class="arch-chip">审批与审计</span></div></div></div>
+  <div class="m-arch-panel" data-arch-panel="value" hidden><div class="m-value"></div></div>
+  <div class="m-arch-panel" data-arch-panel="flow" hidden><div class="m-flow"></div></div>
+  </div></section>
+<section class="m-sec m-sec--feat" id="features">
+  <div class="m-wrap"><div class="m-head"><h2>产品功能：按业务分门，逐项看能力</h2></div>
+  <div class="m-tabs" role="tablist"><button class="m-tab" type="button" data-feat-tab="0" aria-selected="true">核心档案</button><button class="m-tab" type="button" data-feat-tab="1" aria-selected="false">业务办理</button><button class="m-tab" type="button" data-feat-tab="2" aria-selected="false">结果与分析</button><button class="m-tab" type="button" data-feat-tab="3" aria-selected="false">AI 智能体</button></div>
+  <div class="m-feat-panel" data-feat-panel="0"><p class="m-desc">按课程设置评教窗口与应评人数，学生分项打分并填写评语，匿名提交后按课程学院汇总。</p><div class="m-card"><h4>评教任务</h4><p>课程设置窗口</p></div><div class="m-card"><h4>匿名提交</h4><p>不记录学生身份</p></div><div class="m-card"><h4>分项打分</h4><p>按指标逐项评</p></div><div class="m-card"><h4>汇总画像</h4><p>按课程学院聚合</p></div></div><div class="m-feat-panel" data-feat-panel="1" hidden><p class="m-desc">督导记录课堂问题与建议，跟踪整改到闭环；教学检查按批次登记结论，未达标项进队列。</p><div class="m-card"><h4>听课记录</h4><p>问题建议同条</p></div><div class="m-card"><h4>整改跟踪</h4><p>状态逐条推进</p></div><div class="m-card"><h4>教学检查</h4><p>按批次登记</p></div><div class="m-card"><h4>闭环确认</h4><p>结论由督导点</p></div></div><div class="m-feat-panel" data-feat-panel="2" hidden><p class="m-desc">汇总生师比、评教均分与及格率生成质量报告，按范围与期限发布，公开页面供访客查看。</p><div class="m-card"><h4>指标汇总</h4><p>生师比均分及格率</p></div><div class="m-card"><h4>报告成稿</h4><p>按周期自动汇</p></div><div class="m-card"><h4>限期公开</h4><p>按范围与期限</p></div><div class="m-card"><h4>报告留档</h4><p>历史可回查</p></div></div><div class="m-feat-panel" data-feat-panel="3" hidden><p class="m-desc">评教异常、督导整改与报告指标助手挂在对应页面，能查询比对，也能调用 MCP 工具起草报告与回写，发布由人确认。</p><div class="m-card"><h4>评教异常助手</h4><p>识别异常评分评语</p></div><div class="m-card"><h4>报告指标助手</h4><p>指标与源数据核对</p></div><div class="m-card"><h4>可查可写</h4><p>调用工具起草与回写</p></div><div class="m-card"><h4>人工确认点</h4><p>发布与结论由人点</p></div></div>
+  </div></section>
+<section class="m-sec m-faq" id="highlights"><div class="m-wrap"><div class="m-head"><h2>产品优势</h2></div><details open><summary>智能自动</summary><p class="m-desc">AI 工作台与 AI 中台把候选清单、逐项核对与差异归类先做一遍，结果摆在页面上，人只做确认那一下。</p><ul class="vt-points"><li>候选清单自动出</li><li>核对表自动出</li><li>差异归类自动出</li></ul></details><details><summary>智能整合</summary><p class="m-desc">伴随式 AI 入口嵌在教学质量与评价的重点页面上，问完就在本页办，口径与业务数据一致。</p><ul class="vt-points"><li>入口在业务页</li><li>口径一致</li><li>确认后回写</li></ul></details><details><summary>灵活强大</summary><p class="m-desc">慧点点智能开发平台十大引擎加上工作台对话增补，登记项、审批环节与判定口径改配置即可，发布后当天生效。</p><ul class="vt-points"><li>字段可增</li><li>流程可调</li><li>口径可换</li></ul></details><details><summary>双交付</summary><p class="m-desc">一次交付两份源码：应用系统源码与 AI 智能开发平台完整底座源码。教学质量与评价换一个登记项、改一个审批环节，都在自己的底座上改，不必回原厂。既交付应用，也交付能力；既满足现实需求，也扩展未来场景。</p><ul class="vt-points"><li>应用源码全量交付</li><li>底座源码完整交付</li><li>底座上自定义扩展</li></ul></details></div></section>
+<section class="m-sec m-faq" id="cases"><div class="m-wrap"><div class="m-head"><h2>客户案例</h2></div><details open><summary>本科院校 · 质量办</summary><p class="m-desc">评教流于形式，学生不愿写真实评语。</p><div class="m-case-tags"><div><b>场景</b>评教流于形式，学生不愿写真实评语。</div><div><b>做法</b>匿名提交加分项指标，异常评分由助手核查。</div><div><b>成效</b>评教参与率与有效性提升，画像可引用。</div><div><b>可复制</b>匿名口径跨课程复用</div></div></details><details><summary>高职院校 · 督导室</summary><p class="m-desc">督导意见口头转达，整改无跟踪。</p><div class="m-case-tags"><div><b>场景</b>督导意见口头转达，整改无跟踪。</div><div><b>做法</b>听课记录问题与建议，整改状态逐条推进。</div><div><b>成效</b>整改有结论有回查，督导闭环。</div><div><b>可复制</b>整改流程按学院配置</div></div></details><details><summary>民办高校 · 校办</summary><p class="m-desc">年度报告靠人工汇总，发布慢。</p><div class="m-case-tags"><div><b>场景</b>年度报告靠人工汇总，发布慢。</div><div><b>做法</b>指标自动汇总成稿，按范围限期公开。</div><div><b>成效</b>报告按时发布，历史可回查。</div><div><b>可复制</b>报告口径按周期配置</div></div></details></div></section>
+<section class="m-sec m-faq" id="faq"><div class="m-wrap"><div class="m-head"><h2>常见咨询</h2></div><details open><summary>评教真的匿名吗？</summary><p>学生分项打分与评语匿名提交，页面不向任课教师呈现学生身份，汇总只到课程与学院口径。</p></details><details><summary>督导意见会断链吗？</summary><p>督导问题、建议与整改状态同条跟踪，整改结论由督导确认，闭环可回查。</p></details><details><summary>质量报告能公开吗？</summary><p>可以按范围与期限发布到公开页面，历史报告留档可查。</p></details><details><summary>智能体会自己发报告吗？</summary><p>智能体既具备查询比对能力，也能调用工具起草与回写，但发布与结论由人在页面上确认。</p></details><details><summary>评教指标能改吗？</summary><p>指标、窗口与报告口径在配置里改，发布后当天生效。</p></details></div></section>
+<footer class="m-foot" id="foot"><div class="m-wrap">
+    <p class="m-foot-brand"><b>北京苏柏亚科技有限公司</b> <i>AI 驱动的软件生产与运营平台</i></p>
+    <p class="m-foot-beian">京公网安备 11011502006198号 · 京ICP备14033798号</p>
+    <p class="m-foot-tel">010-60935298 · 4006630810</p>
+  </div></footer>
+<nav class="m-bar" aria-label="快速入口">
+  <button class="m-btn m-btn--pri" type="button" data-apply>申请体验</button>
+  <a class="m-bar-link" href="#demo">观看完整演示</a>
+</nav>
+<button class="to-top" id="toTop" type="button" aria-label="返回顶部">↑</button>
+<div class="m-modal" id="applyModal" hidden>
+  <div class="m-modal-mask" data-close-modal aria-hidden="true"></div>
+  <div class="m-modal-card" role="dialog" aria-modal="true" aria-label="申请体验">
+    <div class="m-modal-hd"><b>申请体验</b><button class="m-modal-x" type="button" data-close-modal aria-label="关闭">×</button></div>
+    <form id="applyForm" novalidate data-subsystem="教学质量与评价">
+      <label class="m-field"><span>姓名<em>*</em></span><input name="name" type="text" placeholder="怎么称呼您" autocomplete="name"></label>
+      <label class="m-field"><span>手机号<em>*</em></span><input name="mobile" type="tel" inputmode="numeric" maxlength="11" placeholder="11 位手机号" autocomplete="tel"></label>
+      <label class="m-field"><span>公司名称<em>*</em></span><input name="company" type="text" placeholder="单位全称" autocomplete="organization"></label>
+      <label class="m-field"><span>所属行业</span><select name="industry"><option value="请选择">请选择</option><option value="本科院校">本科院校</option><option value="高职院校">高职院校</option><option value="民办高校">民办高校</option><option value="教育主管部门">教育主管部门</option><option value="其他">其他</option></select></label>
+      <label class="m-field"><span>企业规模</span><select name="scale"><option value="请选择">请选择</option><option value="5000 人以下">5000 人以下</option><option value="5000~15000 人">5000~15000 人</option><option value="15000~30000 人">15000~30000 人</option><option value="30000 人以上">30000 人以上</option></select></label>
+      <label class="m-field"><span>业务场景与需求</span><textarea name="scene" rows="3" placeholder="学校类型、专业班级规模与当前最费人力的教务环节"></textarea></label>
+      <p class="m-form-err" id="applyErr" role="alert" hidden></p>
+      <p class="m-form-ok" id="applyOk" role="status" hidden>您的申请已提交，工作人员会尽快和您联系</p>
+      <div class="m-modal-ft">
+        <button class="m-btn m-btn--pri" id="applySubmit" type="submit">提交申请</button>
+        <button class="m-btn m-btn--line" type="button" data-close-modal>取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+<script>
+/* 慧点点 · 子系统手机版落地页交互（tools/build_landing_mobile.py 内联进 index_m.html）
+   与 landing-kit/scaffold.css 里的脚本无复用；纯原生 JS，无外部依赖、无外链。
+   构建时按 token 替换："http://sopia.cc/prod-api/api/lc/data-service/visitor_lc_sqsy_submit" / "kxltki" / "【教学质量与评价】" / ["这门课评教均分与评语，当场列清", "督导意见整改到哪一步，一眼看清", "质量报告按学院发布，随时回查"]。
+   覆盖：抽屉开合（遮罩 / Esc / 锁滚动）、演示台页签 + 6s 轮播 + 暂停继续 + 重播 +
+   本屏进度（切页签归零）、申请体验模态（必填校验 + 提交 + 失败保留）、返回顶部、
+   打字机（prefers-reduced-motion 时停）。 */
+(function () {
+  'use strict';
+  var d = document;
+  var ENDPOINT = "http://sopia.cc/prod-api/api/lc/data-service/visitor_lc_sqsy_submit";
+  var APP_ID = "kxltki";
+  var PREFIX = "【教学质量与评价】";
+  var LINES = ["这门课评教均分与评语，当场列清", "督导意见整改到哪一步，一眼看清", "质量报告按学院发布，随时回查"];
+  var reduce = false;
+  try { reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); } catch (e) {}
+
+  function each(list, fn) { for (var i = 0; i < list.length; i += 1) { fn(list[i], i); } }
+  function on(el, type, fn) { if (el && el.addEventListener) { el.addEventListener(type, fn); } }
+  function $all(sel, root) { return [].slice.call((root || d).querySelectorAll(sel)); }
+  function val(form, name) { var el = form ? form.elements[name] : null; return el && el.value ? String(el.value).trim() : ''; }
+
+  var state = { drawer: false, modal: false };
+  var body = d.body;
+  function syncLock() { body.classList.toggle('lock', state.drawer || state.modal); }
+
+  /* ---- 抽屉：遮罩 / Esc / 锁滚动 ---- */
+  var navBtn = d.getElementById('navBtn');
+  var drawer = d.getElementById('drawer');
+  var mask = d.getElementById('drawerMask');
+  function setDrawer(open) {
+    state.drawer = !!open;
+    if (drawer) {
+      drawer.classList.toggle('open', state.drawer);
+      drawer.setAttribute('aria-hidden', state.drawer ? 'false' : 'true');
+    }
+    if (mask) { mask.classList.toggle('open', state.drawer); }
+    if (navBtn) { navBtn.setAttribute('aria-expanded', state.drawer ? 'true' : 'false'); }
+    syncLock();
+  }
+  on(navBtn, 'click', function () { setDrawer(!state.drawer); });
+  on(mask, 'click', function () { setDrawer(false); });
+  each($all('[data-drawer-close], .drawer-nav a, .drawer .drawer-cta'), function (el) {
+    on(el, 'click', function () { setDrawer(false); });
+  });
+
+  /* ---- 申请体验模态 ---- */
+  var modal = d.getElementById('applyModal');
+  var form = d.getElementById('applyForm');
+  var errEl = d.getElementById('applyErr');
+  var okEl = d.getElementById('applyOk');
+  var submitBtn = d.getElementById('applySubmit');
+  var posting = false;
+
+  function showErr(msg) {
+    if (!errEl) { return; }
+    if (msg) { errEl.textContent = msg; errEl.hidden = false; }
+    else { errEl.hidden = true; errEl.textContent = ''; }
+  }
+  function openModal() {
+    if (!modal) { return; }
+    state.modal = true;
+    modal.hidden = false;
+    if (okEl) { okEl.hidden = true; }
+    showErr('');
+    syncLock();
+    try { var f = form && form.elements.name; if (f && !reduce) { f.focus(); } } catch (e) {}
+  }
+  function closeModal() {
+    if (!modal) { return; }
+    state.modal = false;
+    modal.hidden = true;
+    showErr('');
+    syncLock();
+  }
+  each($all('[data-apply]'), function (el) {
+    on(el, 'click', function (e) {
+      if (e && e.preventDefault) { e.preventDefault(); }
+      setDrawer(false);
+      openModal();
+    });
+  });
+  each($all('[data-close-modal]'), function (el) { on(el, 'click', closeModal); });
+
+  on(form, 'submit', function (e) {
+    if (e && e.preventDefault) { e.preventDefault(); }
+    if (posting) { return; }
+    if (!form) { return; }
+    var data = {
+      name: val(form, 'name'), mobile: val(form, 'mobile'), company: val(form, 'company'),
+      industry: val(form, 'industry'), scale: val(form, 'scale'), scene: val(form, 'scene')
+    };
+    if (!data.name) { showErr('请填写姓名'); return; }
+    if (!/^1\d{10}$/.test(data.mobile)) { showErr('请填写 11 位手机号'); return; }
+    if (!data.company) { showErr('请填写公司名称'); return; }
+    if (!window.fetch) { showErr('当前浏览器不支持在线提交，请致电 010-60935298'); return; }
+    var payload = {
+      name: data.name, mobile: data.mobile, company: data.company,
+      industry: data.industry, scale: data.scale,
+      summary: PREFIX + (data.scene || '未填写业务场景')
+    };
+    posting = true;
+    showErr('');
+    if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = '提交中…'; }
+    var done = function (ok) {
+      posting = false;
+      if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = '提交申请'; }
+      if (ok) {
+        if (okEl) { okEl.hidden = false; }
+        if (form) { form.reset(); }
+      } else {
+        showErr('提交未成功，请稍后再试，或致电 010-60935298');
+      }
+    };
+    window.fetch(ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-App-Id': APP_ID },
+      body: JSON.stringify(payload)
+    }).then(function (res) {
+      return res.text();
+    }).then(function (text) {
+      var data2 = {};
+      try { data2 = JSON.parse(text) || {}; } catch (e2) { data2 = {}; }
+      done(Number(data2.code) === 200);
+    }).catch(function () { done(false); });
+  });
+
+  /* ---- 演示台：页签 / 6s 轮播 / 暂停继续 / 重播 / 进度 ---- */
+  var stage = d.getElementById('demo');
+  if (stage) {
+    var tabs = $all('.stage-tab', stage);
+    var panels = $all('.stage-panel', stage);
+    var prog = stage.querySelector('[data-prog]');
+    var countEl = stage.querySelector('[data-count]');
+    var urlEl = stage.querySelector('[data-url]');
+    var pauseBtn = stage.querySelector('[data-pause]');
+    var frame = stage.querySelector('.stage-frame');
+    var idx = 0, timer = null, playing = false;
+
+    function setPlaying(v) {
+      playing = !!v;
+      if (pauseBtn) {
+        pauseBtn.textContent = playing ? '暂停' : '继续';
+        pauseBtn.setAttribute('aria-pressed', playing ? 'true' : 'false');
+        pauseBtn.setAttribute('aria-label', playing ? '暂停自动轮播' : '继续自动轮播');
+      }
+    }
+    function clearTimer() { if (timer) { window.clearInterval(timer); timer = null; } }
+    function resetProg() {
+      if (!prog) { return; }
+      prog.style.transition = 'none';
+      prog.style.width = '0%';
+      void prog.offsetWidth; /* 强制回流，让下一次过渡从 0 开始 */
+    }
+    function fillProg(ms) {
+      if (!prog || ms <= 0) { return; }
+      resetProg();
+      prog.style.transition = 'width ' + ms + 'ms linear';
+      prog.style.width = '100%';
+    }
+    function freezeProg() {
+      if (!prog) { return; }
+      var box = prog.parentNode ? prog.parentNode.getBoundingClientRect() : null;
+      var total = box ? box.width : 0;
+      var now = prog.getBoundingClientRect().width;
+      prog.style.transition = 'none';
+      prog.style.width = (total > 0 ? (now / total * 100) : 0) + '%';
+    }
+    function paint() {
+      each(tabs, function (tab, k) {
+        tab.classList.toggle('on', k === idx);
+        tab.setAttribute('aria-selected', k === idx ? 'true' : 'false');
+      });
+      each(panels, function (panel, k) { panel.hidden = k !== idx; });
+      if (urlEl && tabs[idx]) { urlEl.textContent = 'demo.sbaiya.local/' + (tabs[idx].getAttribute('data-scene') || ('scene-' + (idx + 1))); }
+      if (countEl) { countEl.textContent = '场景 ' + (idx + 1) + ' / ' + tabs.length + (playing ? ' · 自动轮播中' : ' · 已暂停'); }
+    }
+    function next() {
+      if (!tabs.length) { return; }
+      idx = (idx + 1) % tabs.length;
+      resetProg();
+      paint();
+      fillProg(6000);
+    }
+    function play() {
+      clearTimer();
+      if (reduce || !tabs.length) { setPlaying(false); resetProg(); paint(); return; }
+      setPlaying(true);
+      fillProg(6000);
+      timer = window.setInterval(next, 6000);
+      paint();
+    }
+    function pause() { clearTimer(); setPlaying(false); freezeProg(); paint(); }
+    function show(k) {
+      if (!tabs.length) { return; }
+      idx = ((k % tabs.length) + tabs.length) % tabs.length;
+      clearTimer();
+      setPlaying(false);
+      resetProg();
+      paint();
+    }
+    each(tabs, function (tab, k) { on(tab, 'click', function () { show(k); }); });
+    on(stage.querySelector('[data-replay]'), 'click', function () { show(0); play(); });
+    on(pauseBtn, 'click', function () { if (playing) { pause(); } else { play(); } });
+    on(stage.querySelector('[data-full]'), 'click', function () {
+      if (!frame) { return; }
+      if (d.fullscreenElement) { if (d.exitFullscreen) { d.exitFullscreen(); } return; }
+      if (frame.requestFullscreen) { try { frame.requestFullscreen(); } catch (e3) {} }
+    });
+    paint();
+    play();
+  }
+
+  /* ---- 打字机（减弱动效时不打） ---- */
+  var typeEl = d.querySelector('[data-type]');
+  if (typeEl) {
+    var span = typeEl.querySelector('span') || typeEl;
+    if (LINES && LINES.length) {
+      span.textContent = LINES[0];
+      if (!reduce) {
+        var li = 0, ci = LINES[0].length, del = true;
+        var tick = function () {
+          var line = LINES[li] || '';
+          if (del) {
+            ci -= 1;
+            span.textContent = line.slice(0, Math.max(0, ci));
+            if (ci <= 0) { del = false; li = (li + 1) % LINES.length; ci = 0; }
+            window.setTimeout(tick, 26);
+          } else {
+            ci += 1;
+            span.textContent = (LINES[li] || '').slice(0, ci);
+            if (ci >= (LINES[li] || '').length) { del = true; ci = (LINES[li] || '').length; window.setTimeout(tick, 1500); return; }
+            window.setTimeout(tick, 64);
+          }
+        };
+        window.setTimeout(tick, 1600);
+      }
+    }
+  }
+
+  /* ---- 返回顶部：>600px 出现，底距避开 .m-bar ---- */
+  var toTop = d.getElementById('toTop');
+  function syncTop() {
+    var y = window.pageYOffset || (d.documentElement && d.documentElement.scrollTop) || 0;
+    if (toTop) { toTop.classList.toggle('on', y > 600); }
+  }
+  on(window, 'scroll', syncTop);
+  on(toTop, 'click', function () {
+    try { window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); }
+    catch (e4) { window.scrollTo(0, 0); }
+  });
+
+  /* ---- Esc：关抽屉与模态 ---- */
+  on(d, 'keydown', function (e) {
+    if (e && (e.key === 'Escape' || e.keyCode === 27)) { setDrawer(false); closeModal(); }
+  });
+
+  syncTop();
+}());
+</script>
+<script>
+/* 宣传落地页 v3 交互：六卡锚点 / AI 工作台三档 / 架构三页签 / 功能横页签 / 纵页签 / 常见咨询 */
+(function () {
+  var body = document.body;
+  if (!body || body.getAttribute('data-landing-version') !== 'v3') return;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function each(list, fn) { Array.prototype.forEach.call(list || [], fn); }
+  function show(panel, on) { if (panel) panel.hidden = !on; }
+
+  /* 1) AI 工作台三档：人人 / 岗位 / 部门 */
+  (function () {
+    var win = document.getElementById('mockWindow');
+    if (!win) return;
+    var tabs = win.querySelectorAll('[data-wb]');
+    var screens = win.querySelectorAll('.wb-screen');
+    var url = win.querySelector('[data-wb-url]');
+    var prog = win.querySelector('[data-mock-prog]');
+    var play = document.getElementById('mockPlay');
+    var at = 0, timer = null, paused = false;
+    function paint() {
+      each(tabs, function (b, k) { b.classList.toggle('on', k === at); });
+      each(screens, function (p, k) { show(p, k === at); });
+      if (url) url.textContent = 'dsh.subaiya.cn/workbench/' + (tabs[at] ? tabs[at].getAttribute('data-wb') : '');
+      if (prog) prog.style.width = Math.round((at + 1) / Math.max(1, screens.length) * 100) + '%';
+    }
+    function go(n) { at = (n + screens.length) % screens.length; paint(); }
+    function start() { if (reduce || paused) return; stop(); timer = setInterval(function () { go(at + 1); }, 5200); }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    each(tabs, function (b, k) {
+      b.addEventListener('click', function () { go(k); stop(); start(); });
+    });
+    if (play) play.addEventListener('click', function () {
+      paused = !paused;
+      play.setAttribute('aria-pressed', paused ? 'true' : 'false');
+      play.setAttribute('aria-label', paused ? '继续演示' : '暂停演示');
+      if (paused) stop(); else start();
+    });
+    win.addEventListener('mouseenter', stop);
+    win.addEventListener('mouseleave', start);
+    paint(); start();
+  }());
+
+  /* 1b) 手机版 AI 工作台三档 */
+  each(document.querySelectorAll('.m-wb-tabs [data-wbtab]'), function (btn) {
+    btn.addEventListener('click', function () {
+      var wrap = btn.closest('.m-wb-wrap');
+      if (!wrap) return;
+      var n = parseInt(btn.getAttribute('data-wbtab'), 10) || 0;
+      each(wrap.querySelectorAll('.m-wb-tab'), function (b, k) { b.classList.toggle('on', k === n); });
+      each(wrap.querySelectorAll('[data-wbscreen]'), function (p, k) { show(p, k === n); });
+    });
+  });
+
+  /* 2) 产品架构三页签（功能架构 / 作用价值 / 业务全流程），6 秒自动轮播 */
+  (function () {
+    var box = document.querySelector('[data-arch]');
+    if (!box) return;
+    var tabs = box.querySelectorAll('[data-arch-tab]');
+    var panels = box.querySelectorAll('[data-arch-panel]');
+    var at = 0, timer = null;
+    function paint() {
+      each(tabs, function (b, k) { b.setAttribute('aria-selected', k === at ? 'true' : 'false'); });
+      each(panels, function (p, k) { show(p, k === at); });
+    }
+    function go(n) { at = (n + tabs.length) % tabs.length; paint(); }
+    function start() { if (reduce) return; stop(); timer = setInterval(function () { go(at + 1); }, 6000); }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    each(tabs, function (b, k) { b.addEventListener('click', function () { go(k); stop(); start(); }); });
+    box.addEventListener('mouseenter', stop);
+    box.addEventListener('mouseleave', start);
+    paint(); start();
+  }());
+
+  /* 3) 产品功能：横向页签 + 7 秒自动轮播 */
+  (function () {
+    var box = document.querySelector('[data-tabs="features"]');
+    if (!box) return;
+    var wrap = box.closest('section') || box.parentNode;
+    var tabs = box.querySelectorAll('[data-feat-tab]');
+    var panels = wrap.querySelectorAll('[data-feat-panel]');
+    var at = 0, timer = null;
+    function paint() {
+      each(tabs, function (b, k) { b.setAttribute('aria-selected', k === at ? 'true' : 'false'); });
+      each(panels, function (p, k) { show(p, k === at); });
+    }
+    function go(n) { at = (n + tabs.length) % tabs.length; paint(); }
+    function start() { if (reduce || tabs.length > 6) return; stop(); timer = setInterval(function () { go(at + 1); }, 7000); }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    each(tabs, function (b, k) { b.addEventListener('click', function () { go(k); stop(); start(); }); });
+    wrap.addEventListener('mouseenter', stop);
+    wrap.addEventListener('mouseleave', start);
+    paint(); start();
+  }());
+
+  /* 4) 纵向页签：产品亮点 / 客户案例 */
+  each(document.querySelectorAll('[data-vtabs]'), function (box) {
+    var tabs = box.querySelectorAll('[data-vt]');
+    var panels = box.querySelectorAll('[data-vt-panel]');
+    function paint(n) {
+      each(tabs, function (b, k) { b.setAttribute('aria-selected', k === n ? 'true' : 'false'); });
+      each(panels, function (p, k) { show(p, k === n); });
+    }
+    each(tabs, function (b, k) { b.addEventListener('click', function () { paint(k); }); });
+    paint(0);
+  });
+
+  /* 5) 六卡：平滑滚动（CSS 已开 scroll-behavior，这里兜底补偿固定导航高度） */
+  each(document.querySelectorAll('.hero-cards a[href^="#"]'), function (a) {
+    a.addEventListener('click', function (ev) {
+      var id = a.getAttribute('href').slice(1);
+      var el = document.getElementById(id);
+      if (!el) return;
+      ev.preventDefault();
+      var top = el.getBoundingClientRect().top + window.pageYOffset - 72;
+      window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
+    });
+  });
+}());
+</script>
+</body>
+</html>
